@@ -169,3 +169,7 @@
 - `vocab_cards()` (minna_pages.py): thẻ từ VOCAB giữ id `v-...` (khi có ảnh thì tự có ảnh, không mất tiến độ ôn); thẻ từ `words` có id `w<số bài file>-<romaji>`; từ lặp ở bài sau không tạo thẻ mới. Tổng 2409 thẻ.
 - Cẩn thận khi đổi romaji của từ trong `words`: id thẻ chữ lấy từ romaji, đổi là mất tiến độ ôn của thẻ đó.
 - Service worker có thể giữ bản cũ: tải lại hai lần (hoặc xoá dữ liệu trang) mới thấy thẻ mới.
+
+## Câu Tatoeba bổ sung và cách đọc (2026-12-13)
+- `tatoeba_match.py ... --missing tools/tatoeba_ex.json` chỉ xét mục chưa có câu: 301 ứng viên, giữ 82 (mục một từ, đã đọc từng câu, loại câu khớp nhầm từ như 分かります cho かります, 歴史家 cho れきし, hoặc nghĩa khác). Tổng 931 mục.
+- Trường `kana` (cách đọc) do `tatoeba_add_reading.py` thêm: 737/846 câu có chữ Hán, chỉ khi cách đọc ghép từ từ vựng khoá học trùng SudachiPy; 109 câu không trùng thì để trống. `tatoeba_apply.py` hiển thị "Đọc: …" trước bản dịch. Cách ghép riêng từng từ gặp lỗi ở từ ghép/từ nhiều âm (下さい, 手紙, 何が, 君) nên bắt buộc có bước kiểm chéo.

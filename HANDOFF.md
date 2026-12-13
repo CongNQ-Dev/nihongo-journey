@@ -13,13 +13,14 @@ Nhánh: `claude/busy-hopper-o86n4r` (repo `CongNQ-Dev/nihongo-journey`), PR #6 v
 **Đối chiếu nguồn mở**
 - Kanji: 251 chữ so với KANJIDIC2 (On/Kun/Hán Việt/nghĩa), sửa 絵, 政, 中, 着.
 - Từ vựng: 1450 cặp (cách đọc, chữ viết) so với JMdict, 1386 khớp; 64 không khớp là tên riêng, viết tắt, câu giao tiếp, cụm đếm, vài dạng chia (không phải lỗi). Công cụ: `tools/verify_dict.py`.
-- Câu ví dụ: 882 mục dùng câu Tatoeba (CC BY 2.0 FR), đã đọc lại từng câu (xét khớp từ và nghĩa), chọn bằng `tools/tatoeba_match.py` vào `tools/tatoeba_ex.json`.
+- Câu ví dụ: 931 mục dùng câu Tatoeba (CC BY 2.0 FR), đã đọc lại từng câu (xét khớp từ và nghĩa), chọn bằng `tools/tatoeba_match.py` vào `tools/tatoeba_ex.json` (849 câu từ lượt đầu + 82 câu bổ sung bằng `--missing`, chỉ lấy mục một từ, bỏ mục nhiều từ và mục ngữ pháp).
+- Cách đọc (furigana dạng chữ) cho 737/846 câu có chữ Hán: chỉ ghi khi cách đọc ghép từ từ vựng khoá học trùng SudachiPy (`tools/tatoeba_add_reading.py`); 109 câu hai bên không trùng nên để trống.
 - Ghi nguồn: EDRDG (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Wikimedia Commons, Tatoeba ở trang ghi nguồn, README, NOTES.
 
 ## Chưa có nguồn hoặc chưa đối chiếu (nói rõ khi báo cáo với người học)
 
 - Đối chiếu từng bài với sách Minna: `tools/source_status.json` đang trống. Chỉ ghi `{"<bài Minna>": {"verified": "YYYY-MM-DD"}}` khi người học đã so xong bài đó.
-- Khoảng 1700 mục còn dùng câu ví dụ tự soạn. Câu Tatoeba chỉ có bản dịch tiếng Anh và chưa có furigana.
+- Khoảng 1650 mục còn dùng câu ví dụ tự soạn. Câu Tatoeba chỉ có bản dịch tiếng Anh; cách đọc chỉ có ở 737 câu, và hiển thị dạng "Đọc: ..." chứ chưa phải furigana trên chữ Hán.
 - Nghĩa tiếng Việt của từ vựng, hội thoại, giải thích ngữ pháp, việc chọn chữ Hán đưa vào bài: do người soạn tự viết.
 - Hán Việt của 着 ghi "(chưa xác minh)".
 - Mục "Nguồn nên đọc" của bài 11–50 mới chỉ trỏ tới mục lục Tae Kim.
@@ -29,10 +30,9 @@ Nhánh: `claude/busy-hopper-o86n4r` (repo `CongNQ-Dev/nihongo-journey`), PR #6 v
 ## Việc tiếp theo gợi ý
 
 1. Người học so từng bài với sách bằng `reference/doi-chieu/`, báo chỗ sai để sửa ở `tools/minna_*.py`, rồi ghi trạng thái vào `source_status.json`.
-2. Thêm câu Tatoeba cho các mục còn lại bằng cách nới bộ lọc, mỗi lần nới phải đọc lại kết quả bằng mắt.
-3. Thêm furigana cho chữ Hán trong câu Tatoeba.
-4. Tìm ảnh đúng nghĩa cho 104 từ còn thẻ chữ.
-5. Gộp PR #6 vào `main` khi bạn thấy đủ.
+2. Mục nhiều từ (có ／) và mục ngữ pháp (có ～) vẫn chưa có câu Tatoeba. Nếu thêm, phải đọc lại bằng mắt.
+3. Tìm ảnh đúng nghĩa cho 104 từ còn thẻ chữ.
+4. Gộp PR #6 vào `main` khi bạn thấy đủ.
 
 ## Quy trình sau mỗi thay đổi (theo `CLAUDE.md`)
 
@@ -45,5 +45,6 @@ Rồi mở thử các trang: không lỗi JS, không tràn ngang, không hỏng 
 ## Công cụ và nguồn
 - `tools/verify_dict.py DIR [kanji|words|all]`: DIR chứa `kanjidic2.xml` và `JMdict_e` (tải từ `https://www.edrdg.org/kanjidic/kanjidic2.xml.gz` và `https://www.edrdg.org/pub/Nihongo/JMdict_e.gz`, giải nén; không lưu vào repo).
 - `tools/tatoeba_match.py DIR OUT.json`: DIR chứa `jpn_sentences_detailed.tsv`, `jpn-eng_links.tsv`, `eng_sentences.tsv` (từ `downloads.tatoeba.org/exports/per_language/`).
+- `tools/tatoeba_add_reading.py FILE.json`: cần SudachiPy (`python3 -m venv ENV && ENV/bin/pip install sudachipy sudachidict_core`), chỉ là công cụ kiểm tra, không phải phụ thuộc của trang web.
 - Nguồn: JF Sentence Patterns (mẫu câu), MinnaNoDS (chỉ kiểm tra từ vựng), KANJIDIC2/JMdict (EDRDG), KanjiVG, Wikimedia Commons (ảnh), Tatoeba (câu ví dụ).
 - Môi trường cloud chặn Wikimedia (429); tải ảnh nên làm trên máy cá nhân.
