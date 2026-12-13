@@ -156,7 +156,7 @@
 ## Câu ví dụ Tatoeba (2026-11-24)
 - Chạy `tools/tatoeba_match.py` trên Mac: 1299 mục khớp, lọc tiếp bằng tay (bỏ mục có ～／ trong khoá, câu <5 chữ, kana ≤2 ký tự) còn **882** mục, rồi đọc lại toàn bộ bằng mắt và loại 33 câu khớp nhầm từ/nghĩa (つまみ↔おつまみ, かります↔分かります, やさしい↔優しい…), còn **849** mục trong `tools/tatoeba_ex.json`; `tatoeba_apply.py` thay câu tự soạn khi build.
 - Bản dịch chỉ có tiếng Anh, ghi "(Tatoeba #id, tác giả, CC BY 2.0 FR)". Furigana: `tools/tatoeba_furi.py DIR` (DIR chứa `jpn_transcriptions.tsv`, bunzip2 từ downloads.tatoeba.org/exports/per_language/jpn/) ghi trường `furi` vào `tatoeba_ex.json`; cả 849 câu khớp chữ 100%. Furigana do Tatoeba tạo tự động (không chuyên gia duyệt). Thẻ có thêm trường `exf` (HTML ruby) để hiện furigana ở mặt sau; `ex` giữ chữ thuần cho giọng đọc. Đã đọc cả 882 câu một lượt (chỉ xét khớp từ/nghĩa, không phải người Nhật kiểm).
-- Khoảng 1700 mục còn lại vẫn là câu tự soạn, chưa có nguồn.
+- 2026-12-13: bổ sung 82 mục một từ bằng `tatoeba_match.py ... --missing tools/tatoeba_ex.json` (301 ứng viên, đọc từng câu, giữ 82, loại khớp nhầm như 分かります↔かります, 歴史家↔れきし, 漫画家↔まんが); chạy lại `tatoeba_furi.py`, cả 931 câu khớp furigana. Tổng **931** mục có câu Tatoeba; khoảng 1650 mục còn lại vẫn là câu tự soạn, chưa có nguồn. Mục nhiều từ (／) và mục ngữ pháp (～) chưa có câu Tatoeba.
 
 ## Đối chiếu với giáo trình Minna (2026-11-24, người học yêu cầu: mọi thứ phải có nguồn uy tín và chuẩn Minna)
 - Không chép nội dung sách vào repo. Cách làm: `python3 -I tools/doi_chieu.py DIR` (DIR chứa `JMdict_e`) sinh `reference/doi-chieu/bai-NN.md` (từ, nghĩa VN của khoá, nghĩa EN từ JMdict tra tự động, cột trống để người học so với sách).

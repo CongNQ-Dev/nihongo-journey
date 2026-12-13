@@ -20,6 +20,13 @@
 "jp": "韓国人です。",
 "user": "small_snow"
 },
+"VOCAB|12|がくせい": {
+"en": "I'm in school.",
+"furi": "[学生|がく|せい]です。",
+"id": "10756859",
+"jp": "学生です。",
+"user": "small_snow"
+},
 "VOCAB|12|せんせい": {
 "en": "I am a teacher, too.",
 "furi": "[私|わたし]も[先生|せん|せい]です。",
@@ -209,6 +216,13 @@
 "jp": "食堂はどこですか。",
 "user": "small_snow"
 },
+"VOCAB|14|でんわ": {
+"en": "You are wanted on the phone.",
+"furi": "[電話|でん|わ]です。",
+"id": "124722",
+"jp": "電話です。",
+"user": "bunbuku"
+},
 "VOCAB|14|へや": {
 "en": "It's my room.",
 "furi": "[私|わたし]の[部屋|へ|や]です。",
@@ -356,6 +370,13 @@
 "jp": "バスが来ますよ。",
 "user": "small_snow"
 },
+"VOCAB|17|おちゃ": {
+"en": "It's tea.",
+"furi": "お[茶|ちゃ]です。",
+"id": "9611446",
+"jp": "お茶です。",
+"user": "small_snow"
+},
 "VOCAB|17|かいます": {
 "en": "I'll take it.",
 "furi": "これを[買|か]います。",
@@ -489,6 +510,13 @@
 "jp": "プレゼントをどうぞ。",
 "user": "bunbuku"
 },
+"VOCAB|19|あつい": {
+"en": "It's hot.",
+"furi": "[暑|あつ]いです。",
+"id": "429343",
+"jp": "暑いです。",
+"user": "blay_paul"
+},
 "VOCAB|19|いそがしい": {
 "en": "I'm busy.",
 "furi": "[私|わたし]は[忙|いそが]しい。",
@@ -503,12 +531,54 @@
 "jp": "この魚おいしい。",
 "user": "tommy_san"
 },
+"VOCAB|19|おおきい": {
+"en": "It's big.",
+"furi": "[大|おお]きいね。",
+"id": "13063899",
+"jp": "大きいね。",
+"user": "small_snow"
+},
+"VOCAB|19|きれい": {
+"en": "The moon is beautiful.",
+"furi": "[月|つき]がきれいよ。",
+"id": "8634780",
+"jp": "月がきれいよ。",
+"user": "small_snow"
+},
+"VOCAB|19|さむい": {
+"en": "It's cold.",
+"furi": "[寒|さむ]いです。",
+"id": "945288",
+"jp": "寒いです。",
+"user": "Quazel"
+},
+"VOCAB|19|しずか": {
+"en": "It's quiet now.",
+"furi": "[今|いま]は、[静|しず]かです。",
+"id": "9378984",
+"jp": "今は、静かです。",
+"user": "small_snow"
+},
 "VOCAB|19|たかい": {
 "en": "It's expensive though.",
 "furi": "でも[高|たか]いよ。",
 "id": "202087",
 "jp": "でも高いよ。",
 "user": "bunbuku"
+},
+"VOCAB|19|ちいさい": {
+"en": "That book is small.",
+"furi": "その[本|ほん]は[小|ちい]さい。",
+"id": "633064",
+"jp": "その本は小さい。",
+"user": "arihato"
+},
+"VOCAB|19|ふるい": {
+"en": "My desk is old.",
+"furi": "[私|わたし]の[机|つくえ]は[古|ふる]い。",
+"id": "163877",
+"jp": "私の机は古い。",
+"user": "small_snow"
 },
 "VOCAB|19|シャンハイ": {
 "en": "I'm Shanghainese.",
@@ -775,6 +845,13 @@
 "id": "3196466",
 "jp": "シンガポールから来ました。",
 "user": "tommy_san"
+},
+"VOCAB|23|ホテル": {
+"en": "I'm at the hotel.",
+"furi": "[今|いま]、ホテル。",
+"id": "3366884",
+"jp": "今、ホテル。",
+"user": "arnab"
 },
 "VOCAB|23|ホンコン": {
 "en": "I'm in Hong Kong right now.",
@@ -1469,6 +1546,13 @@
 "jp": "警官みたいですね。",
 "user": "e4zh1nmcz"
 },
+"VOCAB|48|どろぼう": {
+"en": "The thief ran away.",
+"furi": "[泥棒|どろ|ぼう]が[逃|に]げた。",
+"id": "125376",
+"jp": "泥棒が逃げた。",
+"user": "small_snow"
+},
 "VOCAB|48|ポルトガル": {
 "en": "She speaks Portuguese.",
 "furi": "[彼女|かの|じょ]はポルトガル[語|ご]を[話|はな]します。",
@@ -1524,6 +1608,13 @@
 "id": "137485",
 "jp": "大人２枚ください。",
 "user": "bunbuku"
+},
+"VOCAB|50|かじ": {
+"en": "We often have fires in winter.",
+"furi": "[冬|ふゆ]は[火事|か|じ]が[多|おお]い。",
+"id": "124353",
+"jp": "冬は火事が多い。",
+"user": "tommy__san"
 },
 "VOCAB|50|じこ": {
 "en": "I had an accident.",
@@ -1938,6 +2029,13 @@
 "jp": "違いますか？",
 "user": "arnab"
 },
+"words|13|どうぞ": {
+"en": "Here it is.",
+"furi": "はいどうぞ。",
+"id": "198337",
+"jp": "はいどうぞ。",
+"user": "arnab"
+},
 "words|14|いくら": {
 "en": "How much is it?",
 "furi": "いくらですか？",
@@ -2063,6 +2161,13 @@
 "id": "1879941",
 "jp": "来週帰ります。",
 "user": "small_snow"
+},
+"words|16|きます": {
+"en": "Will you come?",
+"furi": "[来|き]ますか。",
+"id": "4561566",
+"jp": "来ますか。",
+"user": "Kiraness"
 },
 "words|16|じてんしゃ": {
 "en": "Is this your bike?",
@@ -2281,12 +2386,33 @@
 "jp": "全然わかりません。",
 "user": "bunbuku"
 },
+"words|20|どうして": {
+"en": "Why?",
+"furi": "どうして？",
+"id": "778978",
+"jp": "どうして？",
+"user": "marloncori"
+},
 "words|20|のみもの": {
 "en": "Would you like to drink something?",
 "furi": "[何|なに]か[飲|の]み[物|もの]はいかが？",
 "id": "188053",
 "jp": "何か飲み物はいかが？",
 "user": "small_snow"
+},
+"words|20|はやく": {
+"en": "Hurry up already!",
+"furi": "もう[早|はや]く！",
+"id": "10699201",
+"jp": "もう早く！",
+"user": "small_snow"
+},
+"words|20|もしもし": {
+"en": "Hello!",
+"furi": "もしもし。",
+"id": "385517",
+"jp": "もしもし。",
+"user": "mookeee"
 },
 "words|20|わかります": {
 "en": "I can see that.",
@@ -2372,6 +2498,13 @@
 "jp": "どのくらい高い？",
 "user": "bunbuku"
 },
+"words|22|みんな": {
+"en": "I don't like any of them.",
+"furi": "みんな[嫌|ぎら]い。",
+"id": "194936",
+"jp": "みんな嫌い。",
+"user": "mookeee"
+},
 "words|22|りゅうがくせい": {
 "en": "We have a foreign student coming from China next month.",
 "furi": "[来月|らい|げつ][中国|ちゅう|ごく]から[留学生|りゅう|がく|せい]が[来|き]ます。",
@@ -2385,6 +2518,13 @@
 "id": "3642234",
 "jp": "新しいクラスはどう？",
 "user": "tommy_san"
+},
+"words|23|かんたん[な]": {
+"en": "It's so easy.",
+"furi": "[簡単|かん|たん]、[簡単|かん|たん]。",
+"id": "3506560",
+"jp": "簡単、簡単。",
+"user": "arnab"
 },
 "words|23|きせつ": {
 "en": "Spring is the season of flowers.",
@@ -2442,12 +2582,26 @@
 "jp": "来週、姉が結婚します。",
 "user": "small_snow"
 },
+"words|24|さびしい": {
+"en": "Are you lonely?",
+"furi": "[寂|さび]しいの？",
+"id": "8688914",
+"jp": "寂しいの？",
+"user": "small_snow"
+},
 "words|24|さんぽします": {
 "en": "My father takes a walk every day.",
 "furi": "[父|ちち]は[毎日|まい|にち][散歩|さん|ぽ]します。",
 "id": "84353",
 "jp": "父は毎日散歩します。",
 "user": "bunbuku"
+},
+"words|24|しゅうまつ": {
+"en": "See you on the weekend.",
+"furi": "[週末|しゅう|まつ]にね。",
+"id": "148134",
+"jp": "週末にね。",
+"user": "small_snow"
 },
 "words|24|たいへん[な]": {
 "en": "It is very cold today.",
@@ -2490,6 +2644,13 @@
 "id": "10657913",
 "jp": "手伝いますね。",
 "user": "small_snow"
+},
+"words|25|なまえ": {
+"en": "What is your name?",
+"furi": "[名前|な|まえ]は[何|なに]？",
+"id": "4002090",
+"jp": "名前は何？",
+"user": "oliviya"
 },
 "words|25|はじめます": {
 "en": "I am going to start a new job next week.",
@@ -2575,6 +2736,13 @@
 "jp": "今朝は特に寒い。",
 "user": "bunbuku"
 },
+"words|26|どくしん": {
+"en": "I'm single.",
+"furi": "[独身|どく|しん]です。",
+"id": "3488397",
+"jp": "独身です。",
+"user": "arnab"
+},
 "words|26|みなさん": {
 "en": "Are you bachelors?",
 "furi": "[皆|みな]さん、[独身|どく|しん]なんですか？",
@@ -2624,6 +2792,13 @@
 "jp": "私は来週、新しい仕事を始めます。",
 "user": "bunbuku"
 },
+"words|27|やめます": {
+"en": "I resign.",
+"furi": "[辞|や]めます。",
+"id": "3357767",
+"jp": "辞めます。",
+"user": "arnab"
+},
 "words|27|りゅうがくせい": {
 "en": "Are you an exchange student?",
 "furi": "[留学生|りゅう|がく|せい]の[方|かた]ですか？",
@@ -2637,6 +2812,27 @@
 "id": "772444",
 "jp": "日本人はアジア人です。",
 "user": "arihato"
+},
+"words|28|あぶない": {
+"en": "This isn't a safe place.",
+"furi": "ここは[危|あぶ]ないよ。",
+"id": "11597082",
+"jp": "ここは危ないよ。",
+"user": "small_snow"
+},
+"words|28|いたい": {
+"en": "My eyes hurt.",
+"furi": "[目|め]が[痛|いた]い。",
+"id": "79990",
+"jp": "目が痛い。",
+"user": "bunbuku"
+},
+"words|28|きんえん": {
+"en": "No smoking!",
+"furi": "[禁煙|きん|えん]です！",
+"id": "2583537",
+"jp": "禁煙です！",
+"user": "Hirashiki"
 },
 "words|28|しんぱい[な]": {
 "en": "No need to worry.",
@@ -2693,6 +2889,13 @@
 "id": "187577",
 "jp": "何を飲みますか。",
 "user": "bunbuku"
+},
+"words|28|２、３にち": {
+"en": "It's the third of October.",
+"furi": "[１０月|じゅうがつ][３日|みっか]です。",
+"id": "236068",
+"jp": "１０月３日です。",
+"user": "mookeee"
 },
 "words|29|あらいます": {
 "en": "I wash my face every morning.",
@@ -2764,6 +2967,13 @@
 "jp": "おかげさまで元気です。",
 "user": "bunbuku"
 },
+"words|30|おちゃ": {
+"en": "It's tea.",
+"furi": "お[茶|ちゃ]です。",
+"id": "9611446",
+"jp": "お茶です。",
+"user": "small_snow"
+},
 "words|30|しかし": {
 "en": "But I want a car.",
 "furi": "しかし、[車|くるま]は[欲|ほ]しい。",
@@ -2785,6 +2995,13 @@
 "jp": "調子はどう？",
 "user": "small_snow"
 },
+"words|30|つよい": {
+"en": "He's strong.",
+"furi": "[彼|かれ]は[強|つよ]い。",
+"id": "108389",
+"jp": "彼は強い。",
+"user": "bunbuku"
+},
 "words|30|とまります": {
 "en": "We'll stay at a hotel.",
 "furi": "ホテルに[泊|と]まります。",
@@ -2799,12 +3016,26 @@
 "jp": "いつ暇になりますか？",
 "user": "small_snow"
 },
+"words|30|ねむい": {
+"en": "Are you sleepy?",
+"furi": "[眠|ねむ]いですか？",
+"id": "81007",
+"jp": "眠いですか？",
+"user": "tommy__san"
+},
 "words|30|のぼります": {
 "en": "I'm going to climb a mountain with a friend this weekend.",
 "furi": "[週末|しゅう|まつ]、[友達|とも|だち]と[山|やま]に[登|のぼ]ります。",
 "id": "10918339",
 "jp": "週末、友達と山に登ります。",
 "user": "small_snow"
+},
+"words|30|むり［な］": {
+"en": "I can't stand it.",
+"furi": "もう[無理|む|り]。",
+"id": "9025165",
+"jp": "もう無理。",
+"user": "bunbuku"
 },
 "words|30|よわい": {
 "en": "My legs are weak.",
@@ -2904,12 +3135,26 @@
 "jp": "そう思います。",
 "user": "Ianagisacos"
 },
+"words|32|さいきん": {
+"en": "How have you been recently?",
+"furi": "[最近|さい|きん]どう？",
+"id": "3859916",
+"jp": "最近どう？",
+"user": "tommy_san"
+},
 "words|32|じどうしゃ": {
 "en": "This is my car.",
 "furi": "これは[私|わたし]の[自動車|じ|どう|しゃ]です。",
 "id": "4659110",
 "jp": "これは私の自動車です。",
 "user": "anhgosho"
+},
+"words|32|すごい": {
+"en": "It's raining a lot!",
+"furi": "すごい[雨|あめ]！",
+"id": "10914871",
+"jp": "すごい雨！",
+"user": "small_snow"
 },
 "words|32|そんなに": {
 "en": "How come you're so busy?",
@@ -2938,6 +3183,13 @@
 "id": "13885230",
 "jp": "物価がとても高い国です。",
 "user": "small_snow"
+},
+"words|32|もちろん": {
+"en": "Definitely!",
+"furi": "もちろん！",
+"id": "193396",
+"jp": "もちろん！",
+"user": "bunbuku"
 },
 "words|32|やくに たちます": {
 "en": "A little language goes a long way.",
@@ -3057,6 +3309,13 @@
 "id": "202051",
 "jp": "テレビが故障した。",
 "user": "KK_kaku_"
+},
+"words|34|さびしい": {
+"en": "Are you lonely?",
+"furi": "[寂|さび]しいの？",
+"id": "8688914",
+"jp": "寂しいの？",
+"user": "small_snow"
 },
 "words|34|たてもの": {
 "en": "That is a high building, is it not?",
@@ -3205,6 +3464,20 @@
 "jp": "明日荷物が着きます。",
 "user": "small_snow"
 },
+"words|36|もう いちど": {
+"en": "Again?",
+"furi": "もう[一度|いち|ど]？",
+"id": "4765273",
+"jp": "もう一度？",
+"user": "Doremi391"
+},
+"words|36|もしもし": {
+"en": "Hello!",
+"furi": "もしもし。",
+"id": "385517",
+"jp": "もしもし。",
+"user": "mookeee"
+},
 "words|36|グループ": {
 "en": "The group of students all walk together.",
 "furi": "[学生|がく|せい]のグループが[一緒|いっ|しょ]に[歩|ある]きます。",
@@ -3218,6 +3491,13 @@
 "id": "9687097",
 "jp": "もう一度チャンスをください。",
 "user": "bunbuku"
+},
+"words|37|こわい": {
+"en": "I'm scared.",
+"furi": "[私|わたし]、[怖|こわ]い！",
+"id": "3488403",
+"jp": "私、怖い！",
+"user": "arnab"
 },
 "words|37|こんど": {
 "en": "I'll try not to disappoint you next time.",
@@ -3387,6 +3667,13 @@
 "jp": "例えば、英語が好きですか。",
 "user": "Swift"
 },
+"words|38|だいすき［な］": {
+"en": "I really like him!",
+"furi": "[彼|かれ]が[大好|だい|す]き！",
+"id": "119670",
+"jp": "彼が大好き！",
+"user": "bunbuku"
+},
 "words|38|だいどころ": {
 "en": "Where's the kitchen?",
 "furi": "[台所|だい|どころ]はどこ？",
@@ -3435,6 +3722,13 @@
 "id": "8888550",
 "jp": "ドアが開きます。",
 "user": "mochico"
+},
+"words|38|ふしぎ［な］": {
+"en": "It is strange.",
+"furi": "[不思議|ふ|し|ぎ]ね。",
+"id": "11571953",
+"jp": "不思議ね。",
+"user": "small_snow"
 },
 "words|38|ほかの": {
 "en": "Isn't there anything else?",
@@ -3576,6 +3870,13 @@
 "jp": "昨日美容院へ行きました。",
 "user": "KK_kaku_"
 },
+"words|39|むりょう": {
+"en": "It's free of charge.",
+"furi": "[無料|む|りょう]です。",
+"id": "80876",
+"jp": "無料です。",
+"user": "bunbuku"
+},
 "words|39|ゲーム": {
 "en": "I lost the game.",
 "furi": "ゲームで[負|ま]けた。",
@@ -3674,6 +3975,13 @@
 "jp": "ポケットを確認して。",
 "user": "small_snow"
 },
+"words|41|うれしい": {
+"en": "I am happy.",
+"furi": "うれしい！",
+"id": "1557698",
+"jp": "うれしい！",
+"user": "brymck"
+},
 "words|41|おこさん": {
 "en": "How old are your children?",
 "furi": "お[子|こ]さんはおいくつですか？",
@@ -3723,6 +4031,13 @@
 "jp": "地球は丸い。",
 "user": "bunbuku"
 },
+"words|41|ちゅうしゃ": {
+"en": "Where can I park?",
+"furi": "どこに[駐車|ちゅう|しゃ]できますか。",
+"id": "200917",
+"jp": "どこに駐車できますか。",
+"user": "bunbuku"
+},
 "words|41|まるい": {
 "en": "The earth is round.",
 "furi": "[地球|ち|きゅう]は[丸|まる]い。",
@@ -3743,6 +4058,13 @@
 "id": "10630157",
 "jp": "私のリュック、とても重いですよ。",
 "user": "small_snow"
+},
+"words|42|うつくしい": {
+"en": "She is beautiful.",
+"furi": "[美|うつく]しいね。",
+"id": "13231300",
+"jp": "美しいね。",
+"user": "atitarev"
 },
 "words|42|おきゃく［さん］": {
 "en": "That shop has many customers.",
@@ -3856,6 +4178,13 @@
 "jp": "もうすぐで連休です。",
 "user": "small_snow"
 },
+"words|43|うるさい": {
+"en": "Hey you, shut up!",
+"furi": "うるさい！",
+"id": "551962",
+"jp": "うるさい！",
+"user": "furagwa"
+},
 "words|43|うんどうします": {
 "en": "I work out.",
 "furi": "[運動|うん|どう]します。",
@@ -3897,6 +4226,13 @@
 "id": "3459218",
 "jp": "心配ないよ。",
 "user": "arnab"
+},
+"words|43|じゅうぶん［な］": {
+"en": "That's enough.",
+"furi": "[十分|じゅう|ぶん]です。",
+"id": "13563750",
+"jp": "十分です。",
+"user": "kuwasiku"
 },
 "words|43|せんせい": {
 "en": "I am a teacher, too.",
@@ -3974,6 +4310,20 @@
 "id": "774830",
 "jp": "同じ意見です。",
 "user": "marloncori"
+},
+"words|44|かなしい": {
+"en": "Are you sad?",
+"furi": "[悲|かな]しいの？",
+"id": "2120189",
+"jp": "悲しいの？",
+"user": "bunbuku"
+},
+"words|44|きけん": {
+"en": "Is it dangerous?",
+"furi": "[危険|き|けん]なんですか？",
+"id": "8825917",
+"jp": "危険なんですか？",
+"user": "bunbuku"
 },
 "words|44|きそく": {
 "en": "I explained the rules to her.",
@@ -4080,6 +4430,20 @@
 "jp": "彼は約束を守ります。",
 "user": "bunbuku"
 },
+"words|44|むりょう": {
+"en": "It's free of charge.",
+"furi": "[無料|む|りょう]です。",
+"id": "80876",
+"jp": "無料です。",
+"user": "bunbuku"
+},
+"words|44|もっと": {
+"en": "I want more.",
+"furi": "もっと[欲|ほ]しい。",
+"id": "7486195",
+"jp": "もっと欲しい。",
+"user": "Ninja"
+},
 "words|44|もどります": {
 "en": "I will be back soon.",
 "furi": "すぐ[戻|もど]ります。",
@@ -4107,6 +4471,13 @@
 "id": "184226",
 "jp": "学生割引はありますか。",
 "user": "tommy_san"
+},
+"words|44|ファイト": {
+"en": "Go for it!",
+"furi": "ファイト！",
+"id": "13117682",
+"jp": "ファイト！",
+"user": "atitarev"
 },
 "words|44|マーク": {
 "en": "Mark's book is very interesting.",
@@ -4156,6 +4527,13 @@
 "id": "199083",
 "jp": "なべ物とはどんなものですか。",
 "user": "mookeee"
+},
+"words|45|にがい": {
+"en": "The medicine is bitter.",
+"furi": "[薬|くすり]は[苦|にが]い。",
+"id": "11825855",
+"jp": "薬は苦い。",
+"user": "small_snow"
 },
 "words|45|ゆうべ": {
 "en": "Did you call me last night?",
@@ -4234,6 +4612,13 @@
 "jp": "それなら、なんの問題もないじゃないですか。",
 "user": "nihonjin"
 },
+"words|46|ただしい": {
+"en": "Am I right?",
+"furi": "[私|わたし]、[正|ただ]しい？",
+"id": "3488251",
+"jp": "私、正しい？",
+"user": "arnab"
+},
 "words|46|たのしみ": {
 "en": "I am looking forward to the trip.",
 "furi": "[旅行|りょ|こう]が[楽|たの]しみです。",
@@ -4275,6 +4660,13 @@
 "id": "3506563",
 "jp": "ずいぶんと珍しいですね。",
 "user": "arnab"
+},
+"words|46|もっと": {
+"en": "I want more.",
+"furi": "もっと[欲|ほ]しい。",
+"id": "7486195",
+"jp": "もっと欲しい。",
+"user": "Ninja"
 },
 "words|46|やまのぼり": {
 "en": "I like climbing mountains.",
@@ -4458,6 +4850,13 @@
 "jp": "彼は一生懸命勉強した。",
 "user": "bunbuku"
 },
+"words|48|うつくしい": {
+"en": "She is beautiful.",
+"furi": "[美|うつく]しいね。",
+"id": "13231300",
+"jp": "美しいね。",
+"user": "atitarev"
+},
 "words|48|けいかん": {
 "en": "You look like a cop.",
 "furi": "[警官|けい|かん]みたいですね。",
@@ -4500,6 +4899,13 @@
 "jp": "石の多い土地ですね。",
 "user": "blay_paul"
 },
+"words|48|どろぼう": {
+"en": "The thief ran away.",
+"furi": "[泥棒|どろ|ぼう]が[逃|に]げた。",
+"id": "125376",
+"jp": "泥棒が逃げた。",
+"user": "small_snow"
+},
 "words|48|なかま": {
 "en": "Count me in.",
 "furi": "[私|わたし]も[仲間|なか|ま]に[入|い]れて。",
@@ -4513,6 +4919,13 @@
 "id": "8679659",
 "jp": "何語が話せますか？",
 "user": "mochico"
+},
+"words|48|ほんもの": {
+"en": "Is the flower real?",
+"furi": "[本物|ほん|もの]の[花|はな]？",
+"id": "11940212",
+"jp": "本物の花？",
+"user": "small_snow"
 },
 "words|48|みなさま": {
 "en": "How are you all doing?",
@@ -4626,6 +5039,13 @@
 "jp": "彼は性格がよい。",
 "user": "bunbuku"
 },
+"words|49|だいすき［な］": {
+"en": "I really like him!",
+"furi": "[彼|かれ]が[大好|だい|す]き！",
+"id": "119670",
+"jp": "彼が大好き！",
+"user": "bunbuku"
+},
 "words|49|でんげん": {
 "en": "I turned off my phone.",
 "furi": "[携帯|けい|たい]の[電源|でん|げん]は[切|き]りました。",
@@ -4647,6 +5067,13 @@
 "jp": "その箱、僕が運びますよ。",
 "user": "bunbuku"
 },
+"words|49|ふしぎ［な］": {
+"en": "It is strange.",
+"furi": "[不思議|ふ|し|ぎ]ね。",
+"id": "11571953",
+"jp": "不思議ね。",
+"user": "small_snow"
+},
 "words|49|ふたご": {
 "en": "I'm a twin.",
 "furi": "[私|わたし]は[双子|ふた|ご]です。",
@@ -4660,6 +5087,13 @@
 "id": "2192113",
 "jp": "方法はありません。",
 "user": "acbarbosa"
+},
+"words|49|やさしい": {
+"en": "He is kind.",
+"furi": "[優|やさ]しい[人|ひと]です。",
+"id": "79426",
+"jp": "優しい人です。",
+"user": "bunbuku"
 },
 "words|49|ゆびわ": {
 "en": "My ring is gone.",
@@ -4688,6 +5122,13 @@
 "id": "137485",
 "jp": "大人２枚ください。",
 "user": "bunbuku"
+},
+"words|50|きたない": {
+"en": "Is it dirty?",
+"furi": "[汚|きたな]いかな？",
+"id": "10967393",
+"jp": "汚いかな？",
+"user": "small_snow"
 },
 "words|50|じゃま［な］": {
 "en": "You're in the way.",
@@ -4785,6 +5226,13 @@
 "furi": "[運転|うん|てん][手|しゅ]がドアを[開|あ]けた。",
 "id": "12593302",
 "jp": "運転手がドアを開けた。",
+"user": "small_snow"
+},
+"words|51|きけん［な］": {
+"en": "Fire is dangerous.",
+"furi": "[火|ひ]は[危険|き|けん]です。",
+"id": "12202886",
+"jp": "火は危険です。",
 "user": "small_snow"
 },
 "words|51|きゅうに": {
@@ -4913,6 +5361,13 @@
 "jp": "おもちゃ、直して。",
 "user": "small_snow"
 },
+"words|52|かわいい": {
+"en": "How lovely!",
+"furi": "かわいい！",
+"id": "3488316",
+"jp": "かわいい！",
+"user": "arnab"
+},
 "words|52|きょうみ": {
 "en": "Are you interested in music?",
 "furi": "[音楽|おん|がく]に[興味|きょう|み]ある？",
@@ -4996,6 +5451,13 @@
 "id": "3506563",
 "jp": "ずいぶんと珍しいですね。",
 "user": "arnab"
+},
+"words|52|やさしい": {
+"en": "He is kind.",
+"furi": "[優|やさ]しい[人|ひと]です。",
+"id": "79426",
+"jp": "優しい人です。",
+"user": "bunbuku"
 },
 "words|52|やります": {
 "en": "Will you do it?",
@@ -5158,12 +5620,26 @@
 "jp": "ベートーベンのお父さんは、歌手でした。",
 "user": "small_snow"
 },
+"words|54|うまい": {
+"en": "You are a good cook, aren't you?",
+"furi": "[料理|りょう|り]うまいね。",
+"id": "77955",
+"jp": "料理うまいね。",
+"user": "mookeee"
+},
 "words|54|かいいん": {
 "en": "I was a member.",
 "furi": "[私|わたし]は[会員|かい|いん]でした。",
 "id": "3552071",
 "jp": "私は会員でした。",
 "user": "arnab"
+},
+"words|54|しあわせ［な］": {
+"en": "I am happy.",
+"furi": "[幸|しあわ]せです。",
+"id": "5869869",
+"jp": "幸せです。",
+"user": "eirik174"
 },
 "words|54|しゅうにゅう": {
 "en": "How much money does a teacher make?",
@@ -5192,6 +5668,13 @@
 "id": "536773",
 "jp": "庭にはばらがありません。",
 "user": "tomkun01"
+},
+"words|54|やさしい": {
+"en": "He is kind.",
+"furi": "[優|やさ]しい[人|ひと]です。",
+"id": "79426",
+"jp": "優しい人です。",
+"user": "bunbuku"
 },
 "words|54|りゆう": {
 "en": "There are many reasons.",
@@ -5235,6 +5718,20 @@
 "jp": "これはDVDです。",
 "user": "OrangeTart"
 },
+"words|55|あつい": {
+"en": "This book is very thick.",
+"furi": "この[本|ほん]はとても[厚|あつ]い。",
+"id": "1278238",
+"jp": "この本はとても厚い。",
+"user": "mandel59"
+},
+"words|55|あんしん［な］": {
+"en": "Set your mind at ease.",
+"furi": "[安心|あん|しん]して。",
+"id": "11040345",
+"jp": "安心して。",
+"user": "small_snow"
+},
 "words|55|あんぜん［な］": {
 "en": "Drive safely.",
 "furi": "[安全|あん|ぜん][運転|うん|てん]してね。",
@@ -5248,6 +5745,13 @@
 "id": "9524695",
 "jp": "うまくいかないよ。",
 "user": "bunbuku"
+},
+"words|55|きけん［な］": {
+"en": "Fire is dangerous.",
+"furi": "[火|ひ]は[危険|き|けん]です。",
+"id": "12202886",
+"jp": "火は危険です。",
+"user": "small_snow"
 },
 "words|55|くうき": {
 "en": "There is no air on the moon.",
@@ -5431,6 +5935,13 @@
 "jp": "具合悪いの？",
 "user": "tommy_san"
 },
+"words|57|げんいん": {
+"en": "What's the cause?",
+"furi": "[何|なに]が[原因|げん|いん]ですか。",
+"id": "187972",
+"jp": "何が原因ですか。",
+"user": "bunbuku"
+},
 "words|57|こちら": {
 "en": "This is my mother.",
 "furi": "こちらは[母|はは]です。",
@@ -5543,6 +6054,20 @@
 "jp": "彼女は化粧が濃い。",
 "user": "mookeee"
 },
+"words|58|こわい": {
+"en": "I'm scared.",
+"furi": "[私|わたし]、[怖|こわ]い！",
+"id": "3488403",
+"jp": "私、怖い！",
+"user": "arnab"
+},
+"words|58|さんせい": {
+"en": "I agree.",
+"furi": "[賛成|さん|せい]です。",
+"id": "5070",
+"jp": "賛成です。",
+"user": "bunbuku"
+},
 "words|58|しらべ": {
 "en": "I will look it up in the dictionary.",
 "furi": "[辞書|じ|しょ]で[調|しら]べます。",
@@ -5571,6 +6096,13 @@
 "jp": "天気予報はどうですか？",
 "user": "atitarev"
 },
+"words|58|どうも": {
+"en": "Hi, how are you?",
+"furi": "どうも、[元気|げん|き]か？",
+"id": "1680680",
+"jp": "どうも、元気か？",
+"user": "aka_aj"
+},
 "words|58|ながいき": {
 "en": "She lived a long life.",
 "furi": "[彼女|かの|じょ]は[長生|なが|い]きした。",
@@ -5584,6 +6116,13 @@
 "id": "1525406",
 "jp": "この製品を発表するときが来た。",
 "user": "bunbuku"
+},
+"words|58|はんたい": {
+"en": "I disagree.",
+"furi": "[反対|はん|たい]です。",
+"id": "5254853",
+"jp": "反対です。",
+"user": "daichan"
 },
 "words|58|ひどい": {
 "en": "What horrible weather!",
@@ -5605,6 +6144,13 @@
 "id": "202437",
 "jp": "データはまだまとめていません。",
 "user": "bunbuku"
+},
+"words|59|うつくしい": {
+"en": "She is beautiful.",
+"furi": "[美|うつく]しいね。",
+"id": "13231300",
+"jp": "美しいね。",
+"user": "atitarev"
 },
 "words|59|えいぎょう": {
 "en": "How many years have you been selling cars?",
@@ -5633,6 +6179,13 @@
 "id": "110462",
 "jp": "彼はよい生徒です。",
 "user": "bunbuku"
+},
+"words|59|ひさしぶり": {
+"en": "Long time, no see.",
+"furi": "[久|ひさ]しぶり。",
+"id": "417007",
+"jp": "久しぶり。",
+"user": "mookeee"
 },
 "words|59|ふつうの": {
 "en": "Is this normal?",
@@ -5837,6 +6390,20 @@
 "jp": "これをいただきます。",
 "user": "small_snow"
 },
+"words|61|うかがいます": {
+"en": "We'll visit you.",
+"furi": "[伺|うかが]います。",
+"id": "11257893",
+"jp": "伺います。",
+"user": "small_snow"
+},
+"words|61|うつくしい": {
+"en": "She is beautiful.",
+"furi": "[美|うつく]しいね。",
+"id": "13231300",
+"jp": "美しいね。",
+"user": "atitarev"
+},
 "words|61|おたく": {
 "en": "I'll pay you a visit at your house tomorrow.",
 "furi": "[明日|あした]お[宅|たく]に[伺|うかが]います。",
@@ -5906,6 +6473,13 @@
 "id": "150103",
 "jp": "自然に治りますよ。",
 "user": "bunbuku"
+},
+"words|61|ただいま": {
+"en": "I'm back.",
+"furi": "ただいま。",
+"id": "1178930",
+"jp": "ただいま。",
+"user": "treskro3"
 },
 "words|61|はんとし": {
 "en": "I studied in England for six months when I was a student.",

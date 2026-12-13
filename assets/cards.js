@@ -1466,10 +1466,11 @@ window.CARDS = [
   "kanji": "学生",
   "romaji": "gakusei",
   "meaning": "học sinh, sinh viên",
-  "ex": "わたしは がくせいです。",
-  "exvn": "Tôi là sinh viên.",
+  "ex": "学生です。",
+  "exvn": "I'm in school. (Tatoeba #10756859, small_snow, CC BY 2.0 FR)",
   "img": "img/v-gakusei.jpg",
-  "credit": "Tungsten · Public domain"
+  "credit": "Tungsten · Public domain",
+  "exf": "<ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。"
  },
  {
   "id": "v-kaishain",
@@ -1858,10 +1859,11 @@ window.CARDS = [
   "kanji": "電話",
   "romaji": "denwa",
   "meaning": "điện thoại",
-  "ex": "でんわは どこですか。",
-  "exvn": "Điện thoại ở đâu ạ?",
+  "ex": "電話です。",
+  "exvn": "You are wanted on the phone. (Tatoeba #124722, bunbuku, CC BY 2.0 FR)",
   "img": "img/v-denwa.jpg",
-  "credit": "Berthold Werner · CC BY-SA 4.0"
+  "credit": "Berthold Werner · CC BY-SA 4.0",
+  "exf": "<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>です。"
  },
  {
   "id": "v-kutsu",
@@ -2643,10 +2645,11 @@ window.CARDS = [
   "kanji": "大きい",
   "romaji": "ookii",
   "meaning": "to, lớn",
-  "ex": "かまくらの だいぶつは おおきいです。",
-  "exvn": "Tượng Đại Phật ở Kamakura rất to.",
+  "ex": "大きいね。",
+  "exvn": "It's big. (Tatoeba #13063899, small_snow, CC BY 2.0 FR)",
   "img": "img/v-ookii.jpg",
-  "credit": "Alexandar Vujadinovic · CC BY-SA 4.0"
+  "credit": "Alexandar Vujadinovic · CC BY-SA 4.0",
+  "exf": "<ruby>大<rt>おお</rt></ruby>きいね。"
  },
  {
   "id": "v-chiisai",
@@ -2656,10 +2659,11 @@ window.CARDS = [
   "kanji": "小さい",
   "romaji": "chiisai",
   "meaning": "nhỏ, bé",
-  "ex": "この ねこは ちいさいです。",
-  "exvn": "Con mèo này nhỏ.",
+  "ex": "その本は小さい。",
+  "exvn": "That book is small. (Tatoeba #633064, arihato, CC BY 2.0 FR)",
   "img": "img/v-chiisai.jpg",
-  "credit": "A S M Jobaer · CC BY-SA 4.0"
+  "credit": "A S M Jobaer · CC BY-SA 4.0",
+  "exf": "その<ruby>本<rt>ほん</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さい。"
  },
  {
   "id": "v-furui",
@@ -2669,10 +2673,11 @@ window.CARDS = [
   "kanji": "古い",
   "romaji": "furui",
   "meaning": "cũ, cổ",
-  "ex": "この うちは ふるいです。",
-  "exvn": "Căn nhà này cũ.",
+  "ex": "私の机は古い。",
+  "exvn": "My desk is old. (Tatoeba #163877, small_snow, CC BY 2.0 FR)",
   "img": "img/v-furui.jpg",
-  "credit": "Tyuvc · CC BY-SA 3.0"
+  "credit": "Tyuvc · CC BY-SA 3.0",
+  "exf": "<ruby>私<rt>わたし</rt></ruby>の<ruby>机<rt>つくえ</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い。"
  },
  {
   "id": "v-atsui",
@@ -2682,10 +2687,11 @@ window.CARDS = [
   "kanji": "暑い",
   "romaji": "atsui",
   "meaning": "nóng (thời tiết)",
-  "ex": "ベトナムは とても あついです。",
-  "exvn": "Việt Nam rất nóng.",
+  "ex": "暑いです。",
+  "exvn": "It's hot. (Tatoeba #429343, blay_paul, CC BY 2.0 FR)",
   "img": "img/v-atsui.jpg",
-  "credit": "John Dinan/J P Treggett · CC BY-SA 4.0"
+  "credit": "John Dinan/J P Treggett · CC BY-SA 4.0",
+  "exf": "<ruby>暑<rt>あつ</rt></ruby>いです。"
  },
  {
   "id": "v-samui",
@@ -2695,10 +2701,11 @@ window.CARDS = [
   "kanji": "寒い",
   "romaji": "samui",
   "meaning": "lạnh (thời tiết)",
-  "ex": "ほっかいどうは さむいです。",
-  "exvn": "Hokkaido lạnh.",
+  "ex": "寒いです。",
+  "exvn": "It's cold. (Tatoeba #945288, Quazel, CC BY 2.0 FR)",
   "img": "img/v-samui.jpg",
-  "credit": "掬茶 · CC BY-SA 4.0"
+  "credit": "掬茶 · CC BY-SA 4.0",
+  "exf": "<ruby>寒<rt>さむ</rt></ruby>いです。"
  },
  {
   "id": "v-takai",
@@ -2736,10 +2743,11 @@ window.CARDS = [
   "kanji": "静か",
   "romaji": "shizuka",
   "meaning": "yên tĩnh",
-  "ex": "きょうとは しずかな まちです。",
-  "exvn": "Kyoto là thành phố yên tĩnh.",
+  "ex": "今は、静かです。",
+  "exvn": "It's quiet now. (Tatoeba #9378984, small_snow, CC BY 2.0 FR)",
   "img": "img/v-shizuka.jpg",
-  "credit": "DXR · CC BY-SA 4.0"
+  "credit": "DXR · CC BY-SA 4.0",
+  "exf": "<ruby>今<rt>いま</rt></ruby>は、<ruby>静<rt>しず</rt></ruby>かです。"
  },
  {
   "id": "v-nigiyaka",
@@ -2762,10 +2770,11 @@ window.CARDS = [
   "kanji": "",
   "romaji": "kirei",
   "meaning": "đẹp; sạch",
-  "ex": "この にわは きれいですね。",
-  "exvn": "Khu vườn này đẹp nhỉ.",
+  "ex": "月がきれいよ。",
+  "exvn": "The moon is beautiful. (Tatoeba #8634780, small_snow, CC BY 2.0 FR)",
   "img": "img/v-kirei.jpg",
-  "credit": "King of Hearts · CC BY-SA 4.0"
+  "credit": "King of Hearts · CC BY-SA 4.0",
+  "exf": "<ruby>月<rt>つき</rt></ruby>がきれいよ。"
  },
  {
   "id": "v-isogashii",
@@ -3314,10 +3323,11 @@ window.CARDS = [
   "kanji": "",
   "romaji": "hoteru",
   "meaning": "khách sạn",
-  "ex": "ホテルは たかかったです。",
-  "exvn": "Khách sạn đã đắt.",
+  "ex": "今、ホテル。",
+  "exvn": "I'm at the hotel. (Tatoeba #3366884, arnab, CC BY 2.0 FR)",
   "img": "img/v-hoteru.jpg",
-  "credit": "Matti Blume · CC BY-SA 4.0"
+  "credit": "Matti Blume · CC BY-SA 4.0",
+  "exf": "<ruby>今<rt>いま</rt></ruby>、ホテル。"
  },
  {
   "id": "v-kuukou",
@@ -5537,8 +5547,9 @@ window.CARDS = [
   "kanji": "泥棒",
   "romaji": "dorobou",
   "meaning": "kẻ trộm",
-  "ex": "どろぼうに さいふを とられました。",
-  "exvn": "Tôi bị trộm lấy mất ví."
+  "ex": "泥棒が逃げた。",
+  "exvn": "The thief ran away. (Tatoeba #125376, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>泥<rt>どろ</rt></ruby><ruby>棒<rt>ぼう</rt></ruby>が<ruby>逃<rt>に</rt></ruby>げた。"
  },
  {
   "id": "v-keikan",
@@ -5919,10 +5930,11 @@ window.CARDS = [
   "kanji": "火事",
   "romaji": "kaji",
   "meaning": "hoả hoạn",
-  "ex": "かじの ニュースを みて、こわかったです。",
-  "exvn": "Xem tin hoả hoạn tôi sợ.",
+  "ex": "冬は火事が多い。",
+  "exvn": "We often have fires in winter. (Tatoeba #124353, tommy__san, CC BY 2.0 FR)",
   "img": "img/v-kaji.jpg",
-  "credit": "U.S. Air Force photo by Senior Airman Vi · Public domain"
+  "credit": "U.S. Air Force photo by Senior Airman Vi · Public domain",
+  "exf": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>火<rt>か</rt></ruby><ruby>事<rt>じ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い。"
  },
  {
   "id": "v-jiko",
@@ -7942,10 +7954,11 @@ window.CARDS = [
   "kanji": "お茶",
   "romaji": "ocha",
   "meaning": "trà",
-  "ex": "おちゃを のみます。",
-  "exvn": "Tôi uống trà.",
+  "ex": "お茶です。",
+  "exvn": "It's tea. (Tatoeba #9611446, small_snow, CC BY 2.0 FR)",
   "img": "img/v-ocha.jpg",
-  "credit": "Douglas P Perkins · CC BY 3.0"
+  "credit": "Douglas P Perkins · CC BY 3.0",
+  "exf": "お<ruby>茶<rt>ちゃ</rt></ruby>です。"
  },
  {
   "id": "v-bideo",
@@ -9697,8 +9710,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "douzo",
   "meaning": "xin mời (khi đưa vật gì)",
-  "ex": "これ、どうぞ。",
-  "exvn": "Cái này, xin mời."
+  "ex": "はいどうぞ。",
+  "exvn": "Here it is. (Tatoeba #198337, arnab, CC BY 2.0 FR)"
  },
  {
   "id": "w13-doumoarigatougozaimasu",
@@ -10469,8 +10482,9 @@ window.CARDS = [
   "kanji": "来ます",
   "romaji": "kimasu",
   "meaning": "đến (về phía người nói)",
-  "ex": "きょねん にほんへ きました。",
-  "exvn": "Năm ngoái tôi đã đến Nhật."
+  "ex": "来ますか。",
+  "exvn": "Will you come? (Tatoeba #4561566, Kiraness, CC BY 2.0 FR)",
+  "exf": "<ruby>来<rt>き</rt></ruby>ますか。"
  },
  {
   "id": "w16-kaerimasu",
@@ -11783,8 +11797,9 @@ window.CARDS = [
   "kanji": "早く",
   "romaji": "hayaku",
   "meaning": "sớm, nhanh",
-  "ex": "きょうは はやく かえります。",
-  "exvn": "Hôm nay tôi về sớm."
+  "ex": "もう早く！",
+  "exvn": "Hurry up already! (Tatoeba #10699201, small_snow, CC BY 2.0 FR)",
+  "exf": "もう<ruby>早<rt>はや</rt></ruby>く！"
  },
  {
   "id": "w20-doushite",
@@ -11794,8 +11809,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "doushite",
   "meaning": "tại sao",
-  "ex": "どうして にほんごを べんきょうしますか。",
-  "exvn": "Tại sao bạn học tiếng Nhật?"
+  "ex": "どうして？",
+  "exvn": "Why? (Tatoeba #778978, marloncori, CC BY 2.0 FR)"
  },
  {
   "id": "w20-zannendesu",
@@ -11927,8 +11942,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "moshimoshi",
   "meaning": "A lô (khi nghe điện thoại)",
-  "ex": "もしもし、ナムです。",
-  "exvn": "A lô, tôi là Nam."
+  "ex": "もしもし。",
+  "exvn": "Hello! (Tatoeba #385517, mookeee, CC BY 2.0 FR)"
  },
  {
   "id": "w20-ozawaseiji",
@@ -12407,8 +12422,9 @@ window.CARDS = [
   "kanji": "",
   "romaji": "minna",
   "meaning": "mọi người, tất cả",
-  "ex": "みんなで ごにんです。",
-  "exvn": "Tất cả là năm người."
+  "ex": "みんな嫌い。",
+  "exvn": "I don't like any of them. (Tatoeba #194936, mookeee, CC BY 2.0 FR)",
+  "exf": "みんな<ruby>嫌<rt>ぎら</rt></ruby>い。"
  },
  {
   "id": "w22-iiotenkidesune",
@@ -12495,8 +12511,9 @@ window.CARDS = [
   "kanji": "簡単",
   "romaji": "kantan",
   "meaning": "đơn giản, dễ",
-  "ex": "にほんごの しけんは かんたんでした。",
-  "exvn": "Bài thi tiếng Nhật đã dễ."
+  "ex": "簡単、簡単。",
+  "exvn": "It's so easy. (Tatoeba #3506560, arnab, CC BY 2.0 FR)",
+  "exf": "<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>、<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>。"
  },
  {
   "id": "w23-chikaitooi",
@@ -12900,8 +12917,9 @@ window.CARDS = [
   "kanji": "週末",
   "romaji": "shuumatsu",
   "meaning": "cuối tuần",
-  "ex": "しゅうまつは どこかへ いきたいです。",
-  "exvn": "Cuối tuần tôi muốn đi đâu đó."
+  "ex": "週末にね。",
+  "exvn": "See you on the weekend. (Tatoeba #148134, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>週<rt>しゅう</rt></ruby><ruby>末<rt>まつ</rt></ruby>にね。"
  },
  {
   "id": "w24-oshougatsu",
@@ -12999,8 +13017,9 @@ window.CARDS = [
   "kanji": "寂しい",
   "romaji": "sabishii",
   "meaning": "cô đơn, buồn",
-  "ex": "ともだちが いませんから、さびしいです。",
-  "exvn": "Vì không có bạn nên tôi cô đơn."
+  "ex": "寂しいの？",
+  "exvn": "Are you lonely? (Tatoeba #8688914, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>寂<rt>さび</rt></ruby>しいの？"
  },
  {
   "id": "w24-keizai",
@@ -13222,8 +13241,9 @@ window.CARDS = [
   "kanji": "名前",
   "romaji": "namae",
   "meaning": "tên",
-  "ex": "ここに なまえを かいて ください。",
-  "exvn": "Hãy viết tên vào đây."
+  "ex": "名前は何？",
+  "exvn": "What is your name? (Tatoeba #4002090, oliviya, CC BY 2.0 FR)",
+  "exf": "<ruby>名<rt>な</rt></ruby><ruby>前<rt>まえ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>？"
  },
  {
   "id": "w25-mondaikotae",
@@ -13481,8 +13501,9 @@ window.CARDS = [
   "kanji": "独身",
   "romaji": "dokushin",
   "meaning": "độc thân",
-  "ex": "あには まだ どくしんです。",
-  "exvn": "Anh trai tôi vẫn còn độc thân."
+  "ex": "独身です。",
+  "exvn": "I'm single. (Tatoeba #3488397, arnab, CC BY 2.0 FR)",
+  "exf": "<ruby>独<rt>どく</rt></ruby><ruby>身<rt>しん</rt></ruby>です。"
  },
  {
   "id": "w26-omoidashimasu",
@@ -13617,8 +13638,9 @@ window.CARDS = [
   "kanji": "辞めます",
   "romaji": "yamemasu",
   "meaning": "nghỉ, bỏ (かいしゃを やめます)",
-  "ex": "かいしゃを やめて、にほんへ きました。",
-  "exvn": "Tôi bỏ công ty rồi đến Nhật."
+  "ex": "辞めます。",
+  "exvn": "I resign. (Tatoeba #3357767, arnab, CC BY 2.0 FR)",
+  "exf": "<ruby>辞<rt>や</rt></ruby>めます。"
  },
  {
   "id": "w27-iremasuoshimasu",
@@ -14018,8 +14040,9 @@ window.CARDS = [
   "kanji": "痛い",
   "romaji": "itai",
   "meaning": "đau (あたまが いたいです)",
-  "ex": "あたまが いたいです。",
-  "exvn": "Tôi đau đầu."
+  "ex": "目が痛い。",
+  "exvn": "My eyes hurt. (Tatoeba #79990, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>目<rt>め</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>い。"
  },
  {
   "id": "w28-madeni",
@@ -14074,8 +14097,9 @@ window.CARDS = [
   "kanji": "危ない",
   "romaji": "abunai",
   "meaning": "nguy hiểm",
-  "ex": "ここで はしらないで ください。あぶないです。",
-  "exvn": "Xin đừng chạy ở đây. Nguy hiểm."
+  "ex": "ここは危ないよ。",
+  "exvn": "This isn't a safe place. (Tatoeba #11597082, small_snow, CC BY 2.0 FR)",
+  "exf": "ここは<ruby>危<rt>あぶ</rt></ruby>ないよ。"
  },
  {
   "id": "w28-kinen",
@@ -14085,8 +14109,9 @@ window.CARDS = [
   "kanji": "禁煙",
   "romaji": "kin'en",
   "meaning": "cấm hút thuốc",
-  "ex": "ここは きんえんです。",
-  "exvn": "Ở đây cấm hút thuốc."
+  "ex": "禁煙です！",
+  "exvn": "No smoking! (Tatoeba #2583537, Hirashiki, CC BY 2.0 FR)",
+  "exf": "<ruby>禁<rt>きん</rt></ruby><ruby>煙<rt>えん</rt></ruby>です！"
  },
  {
   "id": "w28-uwagishitagi",
@@ -14107,8 +14132,9 @@ window.CARDS = [
   "kanji": "２、３日",
   "romaji": "ni-san nichi",
   "meaning": "hai ba ngày",
-  "ex": "２、３にち ゆっくり やすんで ください。",
-  "exvn": "Hãy nghỉ ngơi thong thả vài ngày."
+  "ex": "１０月３日です。",
+  "exvn": "It's the third of October. (Tatoeba #236068, mookeee, CC BY 2.0 FR)",
+  "exf": "<ruby>１０月<rt>じゅうがつ</rt></ruby><ruby>３日<rt>みっか</rt></ruby>です。"
  },
  {
   "id": "w28-nisan",
@@ -14448,8 +14474,9 @@ window.CARDS = [
   "kanji": "眠い",
   "romaji": "nemui",
   "meaning": "buồn ngủ",
-  "ex": "きょうは とても ねむいです。",
-  "exvn": "Hôm nay tôi rất buồn ngủ."
+  "ex": "眠いですか？",
+  "exvn": "Are you sleepy? (Tatoeba #81007, tommy__san, CC BY 2.0 FR)",
+  "exf": "<ruby>眠<rt>ねむ</rt></ruby>いですか？"
  },
  {
   "id": "w30-tsuyoi",
@@ -14459,8 +14486,9 @@ window.CARDS = [
   "kanji": "強い",
   "romaji": "tsuyoi",
   "meaning": "mạnh, giỏi",
-  "ex": "ナムさんは テニスが つよいです。",
-  "exvn": "Anh Nam giỏi tennis."
+  "ex": "彼は強い。",
+  "exvn": "He's strong. (Tatoeba #108389, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>強<rt>つよ</rt></ruby>い。"
  },
  {
   "id": "w30-choushi",
@@ -14574,8 +14602,9 @@ window.CARDS = [
   "kanji": "無理［な］",
   "romaji": "muri [na]",
   "meaning": "quá sức, bất khả thi",
-  "ex": "それは むりです。",
-  "exvn": "Việc đó quá sức."
+  "ex": "もう無理。",
+  "exvn": "I can't stand it. (Tatoeba #9025165, bunbuku, CC BY 2.0 FR)",
+  "exf": "もう<ruby>無<rt>む</rt></ruby><ruby>理<rt>り</rt></ruby>。"
  },
  {
   "id": "w30-karadaniii",
@@ -14937,8 +14966,9 @@ window.CARDS = [
   "kanji": "",
   "romaji": "sugoi",
   "meaning": "tuyệt vời, ghê gớm",
-  "ex": "この ビルは すごいですね。",
-  "exvn": "Toà nhà này ghê thật nhỉ."
+  "ex": "すごい雨！",
+  "exvn": "It's raining a lot! (Tatoeba #10914871, small_snow, CC BY 2.0 FR)",
+  "exf": "すごい<ruby>雨<rt>あめ</rt></ruby>！"
  },
  {
   "id": "w32-shushoudaitouryou",
@@ -15095,8 +15125,9 @@ window.CARDS = [
   "kanji": "最近",
   "romaji": "saikin",
   "meaning": "gần đây",
-  "ex": "さいきん あまり ひまじゃ ありません。",
-  "exvn": "Gần đây tôi không rảnh lắm."
+  "ex": "最近どう？",
+  "exvn": "How have you been recently? (Tatoeba #3859916, tommy_san, CC BY 2.0 FR)",
+  "exf": "<ruby>最<rt>さい</rt></ruby><ruby>近<rt>きん</rt></ruby>どう？"
  },
  {
   "id": "w32-tabunkitto",
@@ -15150,8 +15181,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "mochiron",
   "meaning": "tất nhiên",
-  "ex": "いっしょに いきませんか。…もちろん。",
-  "exvn": "Cùng đi nhé? …Tất nhiên rồi."
+  "ex": "もちろん！",
+  "exvn": "Definitely! (Tatoeba #193396, bunbuku, CC BY 2.0 FR)"
  },
  {
   "id": "w32-moukaeranaito",
@@ -15938,8 +15969,9 @@ window.CARDS = [
   "kanji": "もう一度",
   "romaji": "mou ichido",
   "meaning": "một lần nữa",
-  "ex": "もう いちど いって ください。",
-  "exvn": "Xin hãy nói lại một lần nữa."
+  "ex": "もう一度？",
+  "exvn": "Again? (Tatoeba #4765273, Doremi391, CC BY 2.0 FR)",
+  "exf": "もう<ruby>一<rt>いち</rt></ruby><ruby>度<rt>ど</rt></ruby>？"
  },
  {
   "id": "w36-chansu",
@@ -16367,8 +16399,9 @@ window.CARDS = [
   "kanji": "怖い",
   "romaji": "kowai",
   "meaning": "sợ, đáng sợ",
-  "ex": "うちゅうは こわいんです。",
-  "exvn": "Vũ trụ thật đáng sợ."
+  "ex": "私、怖い！",
+  "exvn": "I'm scared. (Tatoeba #3488403, arnab, CC BY 2.0 FR)",
+  "exf": "<ruby>私<rt>わたし</rt></ruby>、<ruby>怖<rt>こわ</rt></ruby>い！"
  },
  {
   "id": "w37-hoshideakihikodoitakao",
@@ -16674,8 +16707,9 @@ window.CARDS = [
   "kanji": "大好き［な］",
   "romaji": "daisuki [na]",
   "meaning": "rất thích",
-  "ex": "ねこが だいすきです。",
-  "exvn": "Tôi rất thích mèo."
+  "ex": "彼が大好き！",
+  "exvn": "I really like him! (Tatoeba #119670, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>大<rt>だい</rt></ruby><ruby>好<rt>す</rt></ruby>き！"
  },
  {
   "id": "w38-shujinkou",
@@ -16696,8 +16730,9 @@ window.CARDS = [
   "kanji": "不思議［な］",
   "romaji": "fushigi [na]",
   "meaning": "kỳ lạ, huyền bí",
-  "ex": "ふしぎな ポケットから なんでも だせます。",
-  "exvn": "Từ chiếc túi kỳ diệu lấy ra được bất cứ thứ gì."
+  "ex": "不思議ね。",
+  "exvn": "It is strange. (Tatoeba #11571953, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>不<rt>ふ</rt></ruby><ruby>思<rt>し</rt></ruby><ruby>議<rt>ぎ</rt></ruby>ね。"
  },
  {
   "id": "w38-tatoeba",
@@ -17171,8 +17206,9 @@ window.CARDS = [
   "kanji": "無料",
   "romaji": "muryou",
   "meaning": "miễn phí",
-  "ex": "この イベントは むりょうです。",
-  "exvn": "Sự kiện này miễn phí."
+  "ex": "無料です。",
+  "exvn": "It's free of charge. (Tatoeba #80876, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>無<rt>む</rt></ruby><ruby>料<rt>りょう</rt></ruby>です。"
  },
  {
   "id": "w39-sasoimasu",
@@ -18029,8 +18065,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "ureshii",
   "meaning": "vui, hạnh phúc",
-  "ex": "プレゼントを もらって、うれしいです。",
-  "exvn": "Nhận được quà, tôi vui."
+  "ex": "うれしい！",
+  "exvn": "I am happy. (Tatoeba #1557698, brymck, CC BY 2.0 FR)"
  },
  {
   "id": "w41-iyana",
@@ -18485,8 +18521,9 @@ window.CARDS = [
   "kanji": "美しい",
   "romaji": "utsukushii",
   "meaning": "đẹp (văn chương)",
-  "ex": "うつくしい けしきです。",
-  "exvn": "Phong cảnh đẹp."
+  "ex": "美しいね。",
+  "exvn": "She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)",
+  "exf": "<ruby>美<rt>うつく</rt></ruby>しいね。"
  },
  {
   "id": "w42-subarashisa",
@@ -18640,8 +18677,9 @@ window.CARDS = [
   "kanji": "十分［な］",
   "romaji": "juubun [na]",
   "meaning": "đủ",
-  "ex": "ねる じかんが じゅうぶんです。",
-  "exvn": "Thời gian ngủ đủ rồi."
+  "ex": "十分です。",
+  "exvn": "That's enough. (Tatoeba #13563750, kuwasiku, CC BY 2.0 FR)",
+  "exf": "<ruby>十<rt>じゅう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>です。"
  },
  {
   "id": "w43-okashii",
@@ -18663,8 +18701,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "urusai",
   "meaning": "ồn ào",
-  "ex": "となりの へやが うるさいです。",
-  "exvn": "Phòng bên cạnh ồn."
+  "ex": "うるさい！",
+  "exvn": "Hey you, shut up! (Tatoeba #551962, furagwa, CC BY 2.0 FR)"
  },
  {
   "id": "w43-yakedokegaseki",
@@ -19062,8 +19100,9 @@ window.CARDS = [
   "kanji": "危険",
   "romaji": "kiken",
   "meaning": "nguy hiểm",
-  "ex": "ここは きけんです。",
-  "exvn": "Ở đây nguy hiểm."
+  "ex": "危険なんですか？",
+  "exvn": "Is it dangerous? (Tatoeba #8825917, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>危<rt>き</rt></ruby><ruby>険<rt>けん</rt></ruby>なんですか？"
  },
  {
   "id": "w44-shiyoukinshi",
@@ -19242,8 +19281,9 @@ window.CARDS = [
   "kanji": "悲しい",
   "romaji": "kanashii",
   "meaning": "buồn",
-  "ex": "かなしい ニュースを ききました。",
-  "exvn": "Tôi đã nghe tin buồn."
+  "ex": "悲しいの？",
+  "exvn": "Are you sad? (Tatoeba #2120189, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>悲<rt>かな</rt></ruby>しいの？"
  },
  {
   "id": "w44-motto",
@@ -19253,8 +19293,9 @@ window.CARDS = [
   "kanji": "",
   "romaji": "motto",
   "meaning": "hơn nữa",
-  "ex": "もっと ゆっくり はなして ください。",
-  "exvn": "Hãy nói chậm hơn nữa."
+  "ex": "もっと欲しい。",
+  "exvn": "I want more. (Tatoeba #7486195, Ninja, CC BY 2.0 FR)",
+  "exf": "もっと<ruby>欲<rt>ほ</rt></ruby>しい。"
  },
  {
   "id": "w44-aisatsu",
@@ -19310,8 +19351,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "faito",
   "meaning": "cố lên (fight)",
-  "ex": "がんばれ、ファイト！",
-  "exvn": "Cố lên, cố lên!"
+  "ex": "ファイト！",
+  "exvn": "Go for it! (Tatoeba #13117682, atitarev, CC BY 2.0 FR)"
  },
  {
   "id": "w44-honjitsukyuugyou",
@@ -19746,8 +19787,9 @@ window.CARDS = [
   "kanji": "苦い",
   "romaji": "nigai",
   "meaning": "đắng",
-  "ex": "この おちゃは にがいです。",
-  "exvn": "Trà này đắng."
+  "ex": "薬は苦い。",
+  "exvn": "The medicine is bitter. (Tatoeba #11825855, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>薬<rt>くすり</rt></ruby>は<ruby>苦<rt>にが</rt></ruby>い。"
  },
  {
   "id": "w45-zairyou",
@@ -19934,8 +19976,9 @@ window.CARDS = [
   "kanji": "正しい",
   "romaji": "tadashii",
   "meaning": "đúng",
-  "ex": "この こたえは ただしいです。",
-  "exvn": "Đáp án này đúng."
+  "ex": "私、正しい？",
+  "exvn": "Am I right? (Tatoeba #3488251, arnab, CC BY 2.0 FR)",
+  "exf": "<ruby>私<rt>わたし</rt></ruby>、<ruby>正<rt>ただ</rt></ruby>しい？"
  },
  {
   "id": "w46-mukou",
@@ -20996,8 +21039,9 @@ window.CARDS = [
   "kanji": "本物",
   "romaji": "honmono",
   "meaning": "đồ thật",
-  "ex": "これは ほんものの きんです。",
-  "exvn": "Đây là vàng thật."
+  "ex": "本物の花？",
+  "exvn": "Is the flower real? (Tatoeba #11940212, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>本<rt>ほん</rt></ruby><ruby>物<rt>もの</rt></ruby>の<ruby>花<rt>はな</rt></ruby>？"
  },
  {
   "id": "w48-kiro",
@@ -21524,8 +21568,9 @@ window.CARDS = [
   "kanji": "優しい",
   "romaji": "yasashii",
   "meaning": "hiền, dịu dàng",
-  "ex": "やさしい ひとが すきです。",
-  "exvn": "Tôi thích người dịu dàng."
+  "ex": "優しい人です。",
+  "exvn": "He is kind. (Tatoeba #79426, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>優<rt>やさ</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>です。"
  },
  {
   "id": "w49-sewaoshimasu",
@@ -21736,8 +21781,9 @@ window.CARDS = [
   "kanji": "汚い",
   "romaji": "kitanai",
   "meaning": "bẩn",
-  "ex": "へやが きたないので、そうじします。",
-  "exvn": "Vì phòng bẩn nên tôi dọn."
+  "ex": "汚いかな？",
+  "exvn": "Is it dirty? (Tatoeba #10967393, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>汚<rt>きたな</rt></ruby>いかな？"
  },
  {
   "id": "w50-ureshiikanashiihazukashii",
@@ -22467,8 +22513,8 @@ window.CARDS = [
   "kanji": "",
   "romaji": "kawaii",
   "meaning": "dễ thương",
-  "ex": "かわいい あかちゃんですね。",
-  "exvn": "Em bé dễ thương nhỉ."
+  "ex": "かわいい！",
+  "exvn": "How lovely! (Tatoeba #3488316, arnab, CC BY 2.0 FR)"
  },
  {
   "id": "w52-oiwai",
@@ -23288,8 +23334,9 @@ window.CARDS = [
   "kanji": "幸せ［な］",
   "romaji": "shiawase [na]",
   "meaning": "hạnh phúc",
-  "ex": "しあわせそうですね。",
-  "exvn": "Trông hạnh phúc nhỉ."
+  "ex": "幸せです。",
+  "exvn": "I am happy. (Tatoeba #5869869, eirik174, CC BY 2.0 FR)",
+  "exf": "<ruby>幸<rt>しあわ</rt></ruby>せです。"
  },
  {
   "id": "w54-umai",
@@ -23299,8 +23346,9 @@ window.CARDS = [
   "kanji": "",
   "romaji": "umai",
   "meaning": "ngon, giỏi",
-  "ex": "おいしそうですね。うまそうです。",
-  "exvn": "Trông ngon nhỉ."
+  "ex": "料理うまいね。",
+  "exvn": "You are a good cook, aren't you? (Tatoeba #77955, mookeee, CC BY 2.0 FR)",
+  "exf": "<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>うまいね。"
  },
  {
   "id": "w54-mazui",
@@ -23654,8 +23702,9 @@ window.CARDS = [
   "kanji": "安心［な］",
   "romaji": "anshin [na]",
   "meaning": "yên tâm",
-  "ex": "あんしんに します。",
-  "exvn": "Làm cho yên tâm."
+  "ex": "安心して。",
+  "exvn": "Set your mind at ease. (Tatoeba #11040345, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>安<rt>あん</rt></ruby><ruby>心<rt>しん</rt></ruby>して。"
  },
  {
   "id": "w55-hyougen",
@@ -24019,8 +24068,9 @@ window.CARDS = [
   "kanji": "原因",
   "romaji": "gen'in",
   "meaning": "nguyên nhân",
-  "ex": "げんいんは まだ わかりません。",
-  "exvn": "Nguyên nhân thì vẫn chưa rõ."
+  "ex": "何が原因ですか。",
+  "exvn": "What's the cause? (Tatoeba #187972, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>何<rt>なに</rt></ruby>が<ruby>原<rt>げん</rt></ruby><ruby>因<rt>いん</rt></ruby>ですか。"
  },
  {
   "id": "w57-notokoro",
@@ -24369,8 +24419,9 @@ window.CARDS = [
   "kanji": "賛成",
   "romaji": "sansei",
   "meaning": "tán thành",
-  "ex": "さんせいの ひとが おおいそうです。",
-  "exvn": "Nghe nói nhiều người tán thành."
+  "ex": "賛成です。",
+  "exvn": "I agree. (Tatoeba #5070, bunbuku, CC BY 2.0 FR)",
+  "exf": "<ruby>賛<rt>さん</rt></ruby><ruby>成<rt>せい</rt></ruby>です。"
  },
  {
   "id": "w58-hantai",
@@ -24380,8 +24431,9 @@ window.CARDS = [
   "kanji": "反対",
   "romaji": "hantai",
   "meaning": "phản đối",
-  "ex": "はんたいの ひとも いるようです。",
-  "exvn": "Có vẻ cũng có người phản đối."
+  "ex": "反対です。",
+  "exvn": "I disagree. (Tatoeba #5254853, daichan, CC BY 2.0 FR)",
+  "exf": "<ruby>反<rt>はん</rt></ruby><ruby>対<rt>たい</rt></ruby>です。"
  },
  {
   "id": "w58-niyoruto",
@@ -24413,8 +24465,9 @@ window.CARDS = [
   "kanji": "",
   "romaji": "doumo",
   "meaning": "dường như (đi với ようです)",
-  "ex": "どうも かぜを ひいた ようです。",
-  "exvn": "Có vẻ tôi bị cảm."
+  "ex": "どうも、元気か？",
+  "exvn": "Hi, how are you? (Tatoeba #1680680, aka_aj, CC BY 2.0 FR)",
+  "exf": "どうも、<ruby>元<rt>げん</rt></ruby><ruby>気<rt>き</rt></ruby>か？"
  },
  {
   "id": "w58-keshou",
@@ -24670,8 +24723,9 @@ window.CARDS = [
   "kanji": "久しぶり",
   "romaji": "hisashiburi",
   "meaning": "lâu rồi mới",
-  "ex": "ひさしぶりに やすませて いただけませんか。",
-  "exvn": "Lâu rồi mới xin nghỉ, cho tôi nghỉ được không ạ?"
+  "ex": "久しぶり。",
+  "exvn": "Long time, no see. (Tatoeba #417007, mookeee, CC BY 2.0 FR)",
+  "exf": "<ruby>久<rt>ひさ</rt></ruby>しぶり。"
  },
  {
   "id": "w59-kawarioshimasu",
@@ -25247,8 +25301,9 @@ window.CARDS = [
   "kanji": "伺います",
   "romaji": "ukagaimasu",
   "meaning": "hỏi, đến thăm, nghe (khiêm nhường)",
-  "ex": "あした うかがいます。",
-  "exvn": "Mai tôi sẽ đến thăm."
+  "ex": "伺います。",
+  "exvn": "We'll visit you. (Tatoeba #11257893, small_snow, CC BY 2.0 FR)",
+  "exf": "<ruby>伺<rt>うかが</rt></ruby>います。"
  },
  {
   "id": "w61-omenikakarimasu",
@@ -25484,8 +25539,8 @@ window.CARDS = [
   "kanji": "ただ今",
   "romaji": "tadaima",
   "meaning": "ngay lúc này (lịch sự)",
-  "ex": "ただいま まいります。",
-  "exvn": "Tôi đến ngay ạ."
+  "ex": "ただいま。",
+  "exvn": "I'm back. (Tatoeba #1178930, treskro3, CC BY 2.0 FR)"
  },
  {
   "id": "w61-housoushimasu",
