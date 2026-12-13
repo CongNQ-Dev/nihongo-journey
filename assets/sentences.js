@@ -8,35 +8,35 @@ window.SENTENCES = {
     "sensei",
     "giáo viên, thầy/cô",
     "私も先生です。",
-    "Đọc: わたしもせんせいです。 · I am a teacher, too. (Tatoeba #152190, small_snow, CC BY 2.0 FR)"
+    "I am a teacher, too. (Tatoeba #152190, small_snow, CC BY 2.0 FR)"
    ],
    [
     "がくせい",
     "gakusei",
     "học sinh, sinh viên",
     "学生です。",
-    "Đọc: がくせいです。 · I'm in school. (Tatoeba #10756859, small_snow, CC BY 2.0 FR)"
+    "I'm in school. (Tatoeba #10756859, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かいしゃいん",
     "kaishain",
     "nhân viên công ty",
     "会社員です。",
-    "Đọc: かいしゃいんです。 · I'm an office worker. (Tatoeba #3326577, boscowitch, CC BY 2.0 FR)"
+    "I'm an office worker. (Tatoeba #3326577, boscowitch, CC BY 2.0 FR)"
    ],
    [
     "いしゃ",
     "isha",
     "bác sĩ",
     "私は医者です。",
-    "Đọc: わたしはいしゃです。 · I'm a doctor. (Tatoeba #158511, tommy_san, CC BY 2.0 FR)"
+    "I'm a doctor. (Tatoeba #158511, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "エンジニア",
     "enjinia",
     "kỹ sư",
     "私はエンジニアです。",
-    "Đọc: わたしはエンジニアです。 · I am an engineer. (Tatoeba #3580937, e4zh1nmcz, CC BY 2.0 FR)"
+    "I am an engineer. (Tatoeba #3580937, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "けんきゅうしゃ",
@@ -57,7 +57,7 @@ window.SENTENCES = {
     "byouin",
     "bệnh viện",
     "ここは病院です。",
-    "Đọc: ここはびょういんです。 · This is a hospital. (Tatoeba #2604697, tommy_san, CC BY 2.0 FR)"
+    "This is a hospital. (Tatoeba #2604697, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "ベトナム",
@@ -71,21 +71,21 @@ window.SENTENCES = {
     "nihon",
     "Nhật Bản",
     "日本人ですか。",
-    "Đọc: にほんじんですか。 · Are you a Japanese citizen? (Tatoeba #122297, bunbuku, CC BY 2.0 FR)"
+    "Are you a Japanese citizen? (Tatoeba #122297, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "アメリカ",
     "amerika",
     "Mỹ, Hoa Kỳ",
     "私はアメリカ人です。",
-    "Đọc: わたしはアメリカじんです。 · I am an American. (Tatoeba #161499, tommy_san, CC BY 2.0 FR)"
+    "I am an American. (Tatoeba #161499, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "イギリス",
     "igirisu",
     "Anh",
     "いいえ、私はイギリス人です。",
-    "Đọc: いいえ、わたしはイギリスじんです。 · No, I am English. (Tatoeba #1585505, Bah_Dure, CC BY 2.0 FR)"
+    "No, I am English. (Tatoeba #1585505, Bah_Dure, CC BY 2.0 FR)"
    ],
    [
     "インド",
@@ -106,7 +106,7 @@ window.SENTENCES = {
     "kankoku",
     "Hàn Quốc",
     "韓国人です。",
-    "Đọc: かんこくじんです。 · I'm South Korean. (Tatoeba #8692860, small_snow, CC BY 2.0 FR)"
+    "I'm South Korean. (Tatoeba #8692860, small_snow, CC BY 2.0 FR)"
    ],
    [
     "タイ",
@@ -120,7 +120,7 @@ window.SENTENCES = {
     "doitsu",
     "Đức",
     "私はドイツ人です。",
-    "Đọc: わたしはドイツじんです。 · I am German. (Tatoeba #5385071, 7evenbananas, CC BY 2.0 FR)"
+    "I am German. (Tatoeba #5385071, 7evenbananas, CC BY 2.0 FR)"
    ],
    [
     "ブラジル",
@@ -134,14 +134,14 @@ window.SENTENCES = {
     "furansu",
     "Pháp",
     "私はフランス人です。",
-    "Đọc: わたしはフランスじんです。 · I am French. (Tatoeba #536934, tomkun01, CC BY 2.0 FR)"
+    "I am French. (Tatoeba #536934, tomkun01, CC BY 2.0 FR)"
    ],
    [
     "ちゅうごく",
     "chuugoku",
     "Trung Quốc",
     "私は中国人です。",
-    "Đọc: わたしはちゅうごくじんです。 · I am Chinese. (Tatoeba #1073486, bunbuku, CC BY 2.0 FR)"
+    "I am Chinese. (Tatoeba #1073486, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "わたし",
@@ -162,7 +162,7 @@ window.SENTENCES = {
     "ano hito",
     "người kia (あのかた: lịch sự hơn)",
     "あの人は教師です。",
-    "Đọc: あのひとはきょうしです。 · He is a teacher. (Tatoeba #13172299, atitarev, CC BY 2.0 FR)"
+    "He is a teacher. (Tatoeba #13172299, atitarev, CC BY 2.0 FR)"
    ],
    [
     "はじめまして",
@@ -190,14 +190,14 @@ window.SENTENCES = {
     "shitsurei desu ga",
     "xin lỗi, cho tôi hỏi…",
     "失礼ですが......。",
-    "Đọc: しつれいですが......。 · May I ask who's calling? (Tatoeba #10478031, small_snow, CC BY 2.0 FR)"
+    "May I ask who's calling? (Tatoeba #10478031, small_snow, CC BY 2.0 FR)"
    ],
    [
     "きょうし",
     "kyoushi",
     "giáo viên (nghề nghiệp, nói về mình)",
     "私は教師です。",
-    "Đọc: わたしはきょうしです。 · I'm a teacher. (Tatoeba #157602, bunbuku, CC BY 2.0 FR)"
+    "I'm a teacher. (Tatoeba #157602, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しゃいん",
@@ -211,7 +211,7 @@ window.SENTENCES = {
     "ginkouin",
     "nhân viên ngân hàng",
     "私は銀行員です。",
-    "Đọc: わたしはぎんこういんです。 · I'm a bank clerk. (Tatoeba #3221181, e4zh1nmcz, CC BY 2.0 FR)"
+    "I'm a bank clerk. (Tatoeba #3221181, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "わたしたち",
@@ -348,42 +348,42 @@ window.SENTENCES = {
     "jisho",
     "từ điển",
     "これは私の辞書です。",
-    "Đọc: これはわたしのじしょです。 · This is my dictionary. (Tatoeba #218305, small_snow, CC BY 2.0 FR)"
+    "This is my dictionary. (Tatoeba #218305, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ざっし",
     "zasshi",
     "tạp chí",
     "これは自動車の雑誌です。",
-    "Đọc: これはじどうしゃのざっしです。 · This is a car magazine. (Tatoeba #10901791, small_snow, CC BY 2.0 FR)"
+    "This is a car magazine. (Tatoeba #10901791, small_snow, CC BY 2.0 FR)"
    ],
    [
     "しんぶん",
     "shinbun",
     "tờ báo",
     "これは新聞です。",
-    "Đọc: これはしんぶんです。 · This is a newspaper. (Tatoeba #3578411, e4zh1nmcz, CC BY 2.0 FR)"
+    "This is a newspaper. (Tatoeba #3578411, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "ノート",
     "nooto",
     "vở ghi",
     "これは私のノートです。",
-    "Đọc: これはわたしのノートです。 · This is my notebook. (Tatoeba #10901827, small_snow, CC BY 2.0 FR)"
+    "This is my notebook. (Tatoeba #10901827, small_snow, CC BY 2.0 FR)"
    ],
    [
     "めいし",
     "meishi",
     "danh thiếp",
     "どうぞ、私の名刺です。",
-    "Đọc: どうぞ、わたしのめいしです。 · Here's my business card. (Tatoeba #2193086, e4zh1nmcz, CC BY 2.0 FR)"
+    "Here's my business card. (Tatoeba #2193086, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "えんぴつ",
     "enpitsu",
     "bút chì",
     "これは鉛筆。",
-    "Đọc: これはえんぴつ。 · This is a pencil. (Tatoeba #6828204, D0UG, CC BY 2.0 FR)"
+    "This is a pencil. (Tatoeba #6828204, D0UG, CC BY 2.0 FR)"
    ],
    [
     "ボールペン",
@@ -397,14 +397,14 @@ window.SENTENCES = {
     "tokei",
     "đồng hồ",
     "この時計いくらですか？",
-    "Đọc: このとけいいくらですか？ · How much is this watch? (Tatoeba #2852688, tommy_san, CC BY 2.0 FR)"
+    "How much is this watch? (Tatoeba #2852688, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "かばん",
     "kaban",
     "cặp, túi xách",
     "私のかばんです。",
-    "Đọc: わたしのかばんです。 · This is my bag. (Tatoeba #164225, bunbuku, CC BY 2.0 FR)"
+    "This is my bag. (Tatoeba #164225, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "つくえ",
@@ -425,7 +425,7 @@ window.SENTENCES = {
     "omiyage",
     "quà mang về từ nơi mình đi",
     "これはお土産です。",
-    "Đọc: これはおみやげです。 · This is a little gift for you. (Tatoeba #218629, KK_kaku_, CC BY 2.0 FR)"
+    "This is a little gift for you. (Tatoeba #218629, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "テレビ",
@@ -495,7 +495,7 @@ window.SENTENCES = {
     "konpyuutaa",
     "máy tính",
     "これは私のコンピュータです。",
-    "Đọc: これはわたしのコンピュータです。 · This is my computer. (Tatoeba #2346870, everylanguage, CC BY 2.0 FR)"
+    "This is my computer. (Tatoeba #2346870, everylanguage, CC BY 2.0 FR)"
    ],
    [
     "くるま",
@@ -544,7 +544,7 @@ window.SENTENCES = {
     "jidousha",
     "ô tô (cách nói trang trọng)",
     "これは私の自動車です。",
-    "Đọc: これはわたしのじどうしゃです。 · This is my car. (Tatoeba #4659110, anhgosho, CC BY 2.0 FR)"
+    "This is my car. (Tatoeba #4659110, anhgosho, CC BY 2.0 FR)"
    ],
    [
     "これ",
@@ -579,7 +579,7 @@ window.SENTENCES = {
     "dare no",
     "của ai",
     "この車は、だれのですか？",
-    "Đọc: このくるまは、だれのですか？ · Who is the owner of this car? (Tatoeba #628695, satosi, CC BY 2.0 FR)"
+    "Who is the owner of this car? (Tatoeba #628695, satosi, CC BY 2.0 FR)"
    ],
    [
     "そう",
@@ -593,7 +593,7 @@ window.SENTENCES = {
     "chigaimasu",
     "không phải, sai rồi",
     "違いますか？",
-    "Đọc: ちがいますか？ · Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
+    "Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
    ],
    [
     "あのう",
@@ -761,7 +761,7 @@ window.SENTENCES = {
     "shokudou",
     "nhà ăn",
     "食堂はどこですか。",
-    "Đọc: しょくどうはどこですか。 · Where is the cafeteria? (Tatoeba #145793, small_snow, CC BY 2.0 FR)"
+    "Where is the cafeteria? (Tatoeba #145793, small_snow, CC BY 2.0 FR)"
    ],
    [
     "うけつけ",
@@ -803,7 +803,7 @@ window.SENTENCES = {
     "denwa",
     "điện thoại",
     "電話です。",
-    "Đọc: でんわです。 · You are wanted on the phone. (Tatoeba #124722, bunbuku, CC BY 2.0 FR)"
+    "You are wanted on the phone. (Tatoeba #124722, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "くつ",
@@ -845,7 +845,7 @@ window.SENTENCES = {
     "kaigishitsu",
     "phòng họp",
     "会議室はどこ？",
-    "Đọc: かいぎしつはどこ？ · Where is the meeting room? (Tatoeba #10608954, small_snow, CC BY 2.0 FR)"
+    "Where is the meeting room? (Tatoeba #10608954, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ロビー",
@@ -859,7 +859,7 @@ window.SENTENCES = {
     "heya",
     "căn phòng",
     "私の部屋です。",
-    "Đọc: わたしのへやです。 · It's my room. (Tatoeba #13507688, small_snow, CC BY 2.0 FR)"
+    "It's my room. (Tatoeba #13507688, small_snow, CC BY 2.0 FR)"
    ],
    [
     "エレベーター",
@@ -894,7 +894,7 @@ window.SENTENCES = {
     "dochira",
     "phía nào, ở đâu (lịch sự)",
     "国はどちらですか。",
-    "Đọc: くにはどちらですか。 · What country are you from? (Tatoeba #10914888, small_snow, CC BY 2.0 FR)"
+    "What country are you from? (Tatoeba #10914888, small_snow, CC BY 2.0 FR)"
    ],
    [
     "くに",
@@ -915,7 +915,7 @@ window.SENTENCES = {
     "nangai",
     "tầng mấy",
     "何階ですか。",
-    "Đọc: なんがいですか。 · What floor is it? (Tatoeba #4561521, Kiraness, CC BY 2.0 FR)"
+    "What floor is it? (Tatoeba #4561521, Kiraness, CC BY 2.0 FR)"
    ],
    [
     "ちか",
@@ -1061,7 +1061,7 @@ window.SENTENCES = {
     "hatarakimasu",
     "làm việc",
     "日曜日でも、働きます。",
-    "Đọc: にちようびでも、はたらきます。 · I work even on Sunday. (Tatoeba #6021, bunbuku, CC BY 2.0 FR)"
+    "I work even on Sunday. (Tatoeba #6021, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "やすみます",
@@ -1075,7 +1075,7 @@ window.SENTENCES = {
     "benkyoushimasu",
     "học",
     "私は韓国語を勉強します。",
-    "Đọc: わたしはかんこくごをべんきょうします。 · I study Korean. (Tatoeba #472101, bunbuku, CC BY 2.0 FR)"
+    "I study Korean. (Tatoeba #472101, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "デパート",
@@ -1089,14 +1089,14 @@ window.SENTENCES = {
     "ginkou",
     "ngân hàng",
     "これが郵便局で、あれが銀行です。",
-    "Đọc: これがゆうびんきょくで、あれがぎんこうです。 · This is a post office and that is a bank. (Tatoeba #218827, small_snow, CC BY 2.0 FR)"
+    "This is a post office and that is a bank. (Tatoeba #218827, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ゆうびんきょく",
     "yuubinkyoku",
     "bưu điện",
     "郵便局はどこですか。",
-    "Đọc: ゆうびんきょくはどこですか。 · Where is the post office? (Tatoeba #79171, bunbuku, CC BY 2.0 FR)"
+    "Where is the post office? (Tatoeba #79171, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "としょかん",
@@ -1145,7 +1145,7 @@ window.SENTENCES = {
     "rondon",
     "Luân Đôn",
     "私はロンドン大学の学生です。",
-    "Đọc: わたしはロンドンだいがくのがくせいです。 · I am a student at the University of London. (Tatoeba #158576, Kaede, CC BY 2.0 FR)"
+    "I am a student at the University of London. (Tatoeba #158576, Kaede, CC BY 2.0 FR)"
    ],
    [
     "ペキン",
@@ -1194,28 +1194,28 @@ window.SENTENCES = {
     "getsuyoubi",
     "thứ Hai",
     "月曜日です。",
-    "Đọc: げつようびです。 · It's Monday. (Tatoeba #175603, bunbuku, CC BY 2.0 FR)"
+    "It's Monday. (Tatoeba #175603, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "かようび",
     "kayoubi",
     "thứ Ba",
     "今日は火曜日です。",
-    "Đọc: きょうはかようびです。 · Today is Tuesday. (Tatoeba #11332317, small_snow, CC BY 2.0 FR)"
+    "Today is Tuesday. (Tatoeba #11332317, small_snow, CC BY 2.0 FR)"
    ],
    [
     "すいようび",
     "suiyoubi",
     "thứ Tư",
     "今日は水曜日です。",
-    "Đọc: きょうはすいようびです。 · Today is Wednesday. (Tatoeba #1458037, marcelostockle, CC BY 2.0 FR)"
+    "Today is Wednesday. (Tatoeba #1458037, marcelostockle, CC BY 2.0 FR)"
    ],
    [
     "もくようび",
     "mokuyoubi",
     "thứ Năm",
     "今日は木曜日です。",
-    "Đọc: きょうはもくようびです。 · Today is Thursday. (Tatoeba #2670479, tommy_san, CC BY 2.0 FR)"
+    "Today is Thursday. (Tatoeba #2670479, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "きんようび",
@@ -1229,7 +1229,7 @@ window.SENTENCES = {
     "doyoubi",
     "thứ Bảy",
     "今日は土曜日です。",
-    "Đọc: きょうはどようびです。 · It's Saturday today. (Tatoeba #171533, bunbuku, CC BY 2.0 FR)"
+    "It's Saturday today. (Tatoeba #171533, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "にちようび",
@@ -1409,14 +1409,14 @@ window.SENTENCES = {
     "densha",
     "tàu điện",
     "電車で行きます。",
-    "Đọc: でんしゃでいきます。 · I'll come by train. (Tatoeba #13115757, small_snow, CC BY 2.0 FR)"
+    "I'll come by train. (Tatoeba #13115757, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ちかてつ",
     "chikatetsu",
     "tàu điện ngầm",
     "すみません、地下鉄の駅はどこですか？",
-    "Đọc: すみません、ちかてつのえきはどこですか？ · Excuse me, where's the subway station? (Tatoeba #10181629, small_snow, CC BY 2.0 FR)"
+    "Excuse me, where's the subway station? (Tatoeba #10181629, small_snow, CC BY 2.0 FR)"
    ],
    [
     "しんかんせん",
@@ -1430,7 +1430,7 @@ window.SENTENCES = {
     "basu",
     "xe buýt",
     "バスが来ますよ。",
-    "Đọc: バスがきますよ。 · There comes the bus. (Tatoeba #198222, small_snow, CC BY 2.0 FR)"
+    "There comes the bus. (Tatoeba #198222, small_snow, CC BY 2.0 FR)"
    ],
    [
     "タクシー",
@@ -1458,7 +1458,7 @@ window.SENTENCES = {
     "tomodachi",
     "bạn bè",
     "友達ですか？",
-    "Đọc: ともだちですか？ · Is he a friend? (Tatoeba #11518465, megamanenm, CC BY 2.0 FR)"
+    "Is he a friend? (Tatoeba #11518465, megamanenm, CC BY 2.0 FR)"
    ],
    [
     "かぞく",
@@ -1472,14 +1472,14 @@ window.SENTENCES = {
     "tanjoubi",
     "sinh nhật",
     "誕生日いつ？",
-    "Đọc: たんじょうびいつ？ · When is your birthday? (Tatoeba #3073578, nnaffu, CC BY 2.0 FR)"
+    "When is your birthday? (Tatoeba #3073578, nnaffu, CC BY 2.0 FR)"
    ],
    [
     "がっこう",
     "gakkou",
     "trường học",
     "あれは学校。",
-    "Đọc: あれはがっこう。 · That's a school. (Tatoeba #6828202, D0UG, CC BY 2.0 FR)"
+    "That's a school. (Tatoeba #6828202, D0UG, CC BY 2.0 FR)"
    ],
    [
     "えき",
@@ -1507,21 +1507,21 @@ window.SENTENCES = {
     "ikimasu",
     "đi",
     "私が行きます。",
-    "Đọc: わたしがいきます。 · I'll go. (Tatoeba #1507527, bunbuku, CC BY 2.0 FR)"
+    "I'll go. (Tatoeba #1507527, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きます",
     "kimasu",
     "đến (về phía người nói)",
     "来ますか。",
-    "Đọc: きますか。 · Will you come? (Tatoeba #4561566, Kiraness, CC BY 2.0 FR)"
+    "Will you come? (Tatoeba #4561566, Kiraness, CC BY 2.0 FR)"
    ],
    [
     "かえります",
     "kaerimasu",
     "về (nhà, nước mình)",
     "来週帰ります。",
-    "Đọc: らいしゅうかえります。 · I'm coming back next week. (Tatoeba #1879941, small_snow, CC BY 2.0 FR)"
+    "I'm coming back next week. (Tatoeba #1879941, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひこうき",
@@ -1542,7 +1542,7 @@ window.SENTENCES = {
     "aruite",
     "đi bộ",
     "歩いてきました。",
-    "Đọc: あるいてきました。 · I came on foot. (Tatoeba #1937752, FiRez, CC BY 2.0 FR)"
+    "I came on foot. (Tatoeba #1937752, FiRez, CC BY 2.0 FR)"
    ],
    [
     "ひとりで",
@@ -1584,7 +1584,7 @@ window.SENTENCES = {
     "tsugi no",
     "tiếp theo, kế tiếp",
     "次の駅は、どこ？",
-    "Đọc: つぎのえきは、どこ？ · What's the next station? (Tatoeba #9979543, small_snow, CC BY 2.0 FR)"
+    "What's the next station? (Tatoeba #9979543, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひと",
@@ -1685,21 +1685,21 @@ window.SENTENCES = {
     "tabemasu",
     "ăn",
     "ここで食べます。",
-    "Đọc: ここでたべます。 · For here, please. (Tatoeba #224546, Ianagisacos, CC BY 2.0 FR)"
+    "For here, please. (Tatoeba #224546, Ianagisacos, CC BY 2.0 FR)"
    ],
    [
     "のみます",
     "nomimasu",
     "uống",
     "何を飲みますか。",
-    "Đọc: なんをのみますか。 · What will you have to drink? (Tatoeba #187577, bunbuku, CC BY 2.0 FR)"
+    "What will you have to drink? (Tatoeba #187577, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "みます",
     "mimasu",
     "xem, nhìn",
     "テレビは毎日見ますよ。",
-    "Đọc: テレビはまいにちみますよ。 · I watch television every day. (Tatoeba #159389, bunbuku, CC BY 2.0 FR)"
+    "I watch television every day. (Tatoeba #159389, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ききます",
@@ -1713,21 +1713,21 @@ window.SENTENCES = {
     "yomimasu",
     "đọc",
     "私は読みます。",
-    "Đọc: わたしはよみます。 · I read. (Tatoeba #2000082, User22901, CC BY 2.0 FR)"
+    "I read. (Tatoeba #2000082, User22901, CC BY 2.0 FR)"
    ],
    [
     "かきます",
     "kakimasu",
     "viết",
     "どこで書きますか。",
-    "Đọc: どこでかきますか。 · Where do you write? (Tatoeba #743856, gracefully, CC BY 2.0 FR)"
+    "Where do you write? (Tatoeba #743856, gracefully, CC BY 2.0 FR)"
    ],
    [
     "かいます",
     "kaimasu",
     "mua",
     "これを買います。",
-    "Đọc: これをかいます。 · I'll take it. (Tatoeba #217615, bunbuku, CC BY 2.0 FR)"
+    "I'll take it. (Tatoeba #217615, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "とります",
@@ -1741,7 +1741,7 @@ window.SENTENCES = {
     "gohan",
     "cơm; bữa ăn",
     "今日の晩ごはん何？",
-    "Đọc: きょうのばんごはんなん？ · What's for dinner tonight? (Tatoeba #4704222, tommy_san, CC BY 2.0 FR)"
+    "What's for dinner tonight? (Tatoeba #4704222, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "にく",
@@ -1762,14 +1762,14 @@ window.SENTENCES = {
     "yasai",
     "rau",
     "昨日彼女は野菜を買いました。",
-    "Đọc: きのうかのじょはやさいをかいました。 · She bought vegetables yesterday. (Tatoeba #753459, modelqueen13, CC BY 2.0 FR)"
+    "She bought vegetables yesterday. (Tatoeba #753459, modelqueen13, CC BY 2.0 FR)"
    ],
    [
     "くだもの",
     "kudamono",
     "trái cây",
     "果物はいかがですか？",
-    "Đọc: くだものはいかがですか？ · Would you like some fruit? (Tatoeba #10006471, bunbuku, CC BY 2.0 FR)"
+    "Would you like some fruit? (Tatoeba #10006471, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "はなみ",
@@ -1790,7 +1790,7 @@ window.SENTENCES = {
     "ocha",
     "trà",
     "お茶です。",
-    "Đọc: おちゃです。 · It's tea. (Tatoeba #9611446, small_snow, CC BY 2.0 FR)"
+    "It's tea. (Tatoeba #9611446, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ビデオ",
@@ -1818,28 +1818,28 @@ window.SENTENCES = {
     "shimasu",
     "làm, chơi (môn thể thao…)",
     "今日します。",
-    "Đọc: きょうします。 · I'll do it today. (Tatoeba #11052197, small_snow, CC BY 2.0 FR)"
+    "I'll do it today. (Tatoeba #11052197, small_snow, CC BY 2.0 FR)"
    ],
    [
     "あいます",
     "aimasu",
     "gặp (ともだちに あいます)",
     "今晩私は彼女に会います。",
-    "Đọc: こんばんわたしはかのじょにあいます。 · I'm seeing her this evening. (Tatoeba #171211, bunbuku, CC BY 2.0 FR)"
+    "I'm seeing her this evening. (Tatoeba #171211, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "すいます",
     "suimasu",
     "hút (thuốc)",
     "たばこは吸いますか。",
-    "Đọc: たばこはすいますか。 · Do you smoke? (Tatoeba #203425, tommy__san, CC BY 2.0 FR)"
+    "Do you smoke? (Tatoeba #203425, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "いっしょに",
     "issho ni",
     "cùng nhau",
     "一緒に行きます。",
-    "Đọc: いっしょにいきます。 · I'm coming with you. (Tatoeba #190548, bunbuku, CC BY 2.0 FR)"
+    "I'm coming with you. (Tatoeba #190548, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ちょっと",
@@ -1881,7 +1881,7 @@ window.SENTENCES = {
     "shukudai",
     "bài tập về nhà",
     "私は宿題をします。",
-    "Đọc: わたしはしゅくだいをします。 · I will be doing my homework. (Tatoeba #1956413, e4zh1nmcz, CC BY 2.0 FR)"
+    "I will be doing my homework. (Tatoeba #1956413, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "サッカー",
@@ -1916,14 +1916,14 @@ window.SENTENCES = {
     "tabako",
     "thuốc lá (たばこを すいます = hút thuốc)",
     "たばこは吸いますか。",
-    "Đọc: たばこはすいますか。 · Do you smoke? (Tatoeba #203425, tommy__san, CC BY 2.0 FR)"
+    "Do you smoke? (Tatoeba #203425, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "えいが",
     "eiga",
     "phim, điện ảnh",
     "映画を見ました。",
-    "Đọc: えいがをみました。 · I watched a movie. (Tatoeba #10901497, small_snow, CC BY 2.0 FR)"
+    "I watched a movie. (Tatoeba #10901497, small_snow, CC BY 2.0 FR)"
    ],
    [
     "レストラン",
@@ -2056,7 +2056,7 @@ window.SENTENCES = {
     "kirimasu",
     "cắt",
     "ナイフで切ります。",
-    "Đọc: ナイフできります。 · I'll cut it with a knife. (Tatoeba #6828177, D0UG, CC BY 2.0 FR)"
+    "I'll cut it with a knife. (Tatoeba #6828177, D0UG, CC BY 2.0 FR)"
    ],
    [
     "パソコン",
@@ -2084,14 +2084,14 @@ window.SENTENCES = {
     "okane",
     "tiền",
     "お金はどこ？",
-    "Đọc: おかねはどこ？ · Where's the money? (Tatoeba #13669575, small_snow, CC BY 2.0 FR)"
+    "Where's the money? (Tatoeba #13669575, small_snow, CC BY 2.0 FR)"
    ],
    [
     "きっぷ",
     "kippu",
     "vé (tàu, xe)",
     "あなたの切符よ。",
-    "Đọc: あなたのきっぷよ。 · Here's a ticket for you. (Tatoeba #13864877, small_snow, CC BY 2.0 FR)"
+    "Here's a ticket for you. (Tatoeba #13864877, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ねんがじょう",
@@ -2105,7 +2105,7 @@ window.SENTENCES = {
     "nimotsu",
     "hành lý, bưu kiện",
     "きのう母に荷物を送りました。",
-    "Đọc: きのうははににもつをおくりました。 · I sent my mother a package yesterday. (Tatoeba #10899655, small_snow, CC BY 2.0 FR)"
+    "I sent my mother a package yesterday. (Tatoeba #10899655, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おしえます",
@@ -2154,7 +2154,7 @@ window.SENTENCES = {
     "kurisumasu",
     "Giáng sinh",
     "クリスマスにはどこに行きますか？",
-    "Đọc: クリスマスにはどこにいきますか？ · Where do you go for Christmas? (Tatoeba #10837030, minekai, CC BY 2.0 FR)"
+    "Where do you go for Christmas? (Tatoeba #10837030, minekai, CC BY 2.0 FR)"
    ],
    [
     "ファクス",
@@ -2175,7 +2175,7 @@ window.SENTENCES = {
     "supein",
     "Tây Ban Nha",
     "私はスペイン人です。",
-    "Đọc: わたしはスペインじんです。 · I'm Spanish. (Tatoeba #3221017, e4zh1nmcz, CC BY 2.0 FR)"
+    "I'm Spanish. (Tatoeba #3221017, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "ヨーロッパ",
@@ -2217,7 +2217,7 @@ window.SENTENCES = {
     "naraimasu",
     "học (từ ai đó)",
     "来年私はフランス語を習います。",
-    "Đọc: らいねんわたしはフランスごをならいます。 · I am taking French next year. (Tatoeba #78572, bunbuku, CC BY 2.0 FR)"
+    "I am taking French next year. (Tatoeba #78572, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おくります",
@@ -2273,7 +2273,7 @@ window.SENTENCES = {
     "korekara",
     "từ bây giờ, sắp",
     "これから帰ります。",
-    "Đọc: これからかえります。 · I'm going home now. (Tatoeba #218960, bunbuku, CC BY 2.0 FR)"
+    "I'm going home now. (Tatoeba #218960, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "すてきですね",
@@ -2294,7 +2294,7 @@ window.SENTENCES = {
     "shitsurei shimasu",
     "xin phép (khi vào / về)",
     "失礼します。",
-    "Đọc: しつれいします。 · May I be excused? (Tatoeba #507553, orzage, CC BY 2.0 FR)"
+    "May I be excused? (Tatoeba #507553, orzage, CC BY 2.0 FR)"
    ],
    [
     "どうぞ おあがり ください。",
@@ -2322,7 +2322,7 @@ window.SENTENCES = {
     "ryokou",
     "chuyến du lịch (りょこうを します = đi du lịch)",
     "旅行はいつから？",
-    "Đọc: りょこうはいつから？ · When do you start on your trip? (Tatoeba #11340616, small_snow, CC BY 2.0 FR)"
+    "When do you start on your trip? (Tatoeba #11340616, small_snow, CC BY 2.0 FR)"
    ],
    [
     "［お］みやげ",
@@ -2424,56 +2424,56 @@ window.SENTENCES = {
     "ookii",
     "to, lớn",
     "大きいね。",
-    "Đọc: おおきいね。 · It's big. (Tatoeba #13063899, small_snow, CC BY 2.0 FR)"
+    "It's big. (Tatoeba #13063899, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ちいさい",
     "chiisai",
     "nhỏ, bé",
     "その本は小さい。",
-    "Đọc: そのほんはちいさい。 · That book is small. (Tatoeba #633064, arihato, CC BY 2.0 FR)"
+    "That book is small. (Tatoeba #633064, arihato, CC BY 2.0 FR)"
    ],
    [
     "ふるい",
     "furui",
     "cũ, cổ",
     "私の机は古い。",
-    "Đọc: わたしのつくえはふるい。 · My desk is old. (Tatoeba #163877, small_snow, CC BY 2.0 FR)"
+    "My desk is old. (Tatoeba #163877, small_snow, CC BY 2.0 FR)"
    ],
    [
     "あつい",
     "atsui",
     "nóng (thời tiết)",
     "暑いです。",
-    "Đọc: あついです。 · It's hot. (Tatoeba #429343, blay_paul, CC BY 2.0 FR)"
+    "It's hot. (Tatoeba #429343, blay_paul, CC BY 2.0 FR)"
    ],
    [
     "さむい",
     "samui",
     "lạnh (thời tiết)",
     "寒いです。",
-    "Đọc: さむいです。 · It's cold. (Tatoeba #945288, Quazel, CC BY 2.0 FR)"
+    "It's cold. (Tatoeba #945288, Quazel, CC BY 2.0 FR)"
    ],
    [
     "たかい",
     "takai",
     "cao; đắt",
     "でも高いよ。",
-    "Đọc: でもたかいよ。 · It's expensive though. (Tatoeba #202087, bunbuku, CC BY 2.0 FR)"
+    "It's expensive though. (Tatoeba #202087, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おいしい",
     "oishii",
     "ngon",
     "この魚おいしい。",
-    "Đọc: このさかなおいしい。 · This fish is delicious. (Tatoeba #3013049, tommy_san, CC BY 2.0 FR)"
+    "This fish is delicious. (Tatoeba #3013049, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "しずか",
     "shizuka",
     "yên tĩnh",
     "今は、静かです。",
-    "Đọc: いまは、しずかです。 · It's quiet now. (Tatoeba #9378984, small_snow, CC BY 2.0 FR)"
+    "It's quiet now. (Tatoeba #9378984, small_snow, CC BY 2.0 FR)"
    ],
    [
     "にぎやか",
@@ -2494,7 +2494,7 @@ window.SENTENCES = {
     "isogashii",
     "bận",
     "私は忙しい。",
-    "Đọc: わたしはいそがしい。 · I'm busy. (Tatoeba #152827, bunbuku, CC BY 2.0 FR)"
+    "I'm busy. (Tatoeba #152827, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "レストラン",
@@ -2571,21 +2571,21 @@ window.SENTENCES = {
     "hansamu",
     "đẹp trai",
     "彼はハンサムです。",
-    "Đọc: かれはハンサムです。 · He's handsome. (Tatoeba #13231274, atitarev, CC BY 2.0 FR)"
+    "He's handsome. (Tatoeba #13231274, atitarev, CC BY 2.0 FR)"
    ],
    [
     "しんせつ",
     "shinsetsu",
     "tốt bụng",
     "とても親切ですね。",
-    "Đọc: とてもしんせつですね。 · You're very kind. (Tatoeba #12316434, small_snow, CC BY 2.0 FR)"
+    "You're very kind. (Tatoeba #12316434, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ゆうめい",
     "yuumei",
     "nổi tiếng",
     "あなたは有名ですか？",
-    "Đọc: あなたはゆうめいですか？ · Are you famous? (Tatoeba #3368796, verbum, CC BY 2.0 FR)"
+    "Are you famous? (Tatoeba #3368796, verbum, CC BY 2.0 FR)"
    ],
    [
     "げんき",
@@ -2606,7 +2606,7 @@ window.SENTENCES = {
     "benri",
     "tiện lợi",
     "フランス語は便利よ。",
-    "Đọc: フランスごはべんりよ。 · French is useful. (Tatoeba #9749141, small_snow, CC BY 2.0 FR)"
+    "French is useful. (Tatoeba #9749141, small_snow, CC BY 2.0 FR)"
    ],
    [
     "すてき",
@@ -2634,7 +2634,7 @@ window.SENTENCES = {
     "soshite",
     "và, thêm nữa (nối câu)",
     "そして、先生なんですよね？",
-    "Đọc: そして、せんせいなんですよね？ · And you're a teacher, right? (Tatoeba #11048054, small_snow, CC BY 2.0 FR)"
+    "And you're a teacher, right? (Tatoeba #11048054, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おげんきですか。",
@@ -2683,7 +2683,7 @@ window.SENTENCES = {
     "benkyou",
     "việc học",
     "勉強は難しいの？",
-    "Đọc: べんきょうはむずかしいの？ · Is the school work hard? (Tatoeba #83293, KK_kaku_, CC BY 2.0 FR)"
+    "Is the school work hard? (Tatoeba #83293, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "そうですね。",
@@ -2802,35 +2802,35 @@ window.SENTENCES = {
     "ryouri",
     "món ăn; nấu ăn",
     "料理は面白いよ。",
-    "Đọc: りょうりはおもしろいよ。 · Cooking is interesting. (Tatoeba #10548509, small_snow, CC BY 2.0 FR)"
+    "Cooking is interesting. (Tatoeba #10548509, small_snow, CC BY 2.0 FR)"
    ],
    [
     "やきゅう",
     "yakyuu",
     "bóng chày",
     "野球をしますか？",
-    "Đọc: やきゅうをしますか？ · Do you play baseball? (Tatoeba #7929834, Ninja, CC BY 2.0 FR)"
+    "Do you play baseball? (Tatoeba #7929834, Ninja, CC BY 2.0 FR)"
    ],
    [
     "ダンス",
     "dansu",
     "nhảy, khiêu vũ",
     "ダンスは好きですか。",
-    "Đọc: ダンスはすきですか。 · Do you like dancing? (Tatoeba #203074, bunbuku, CC BY 2.0 FR)"
+    "Do you like dancing? (Tatoeba #203074, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "りょこう",
     "ryokou",
     "du lịch",
     "旅行は好き？",
-    "Đọc: りょこうはすき？ · Do you like to travel? (Tatoeba #3309201, tommy_san, CC BY 2.0 FR)"
+    "Do you like to travel? (Tatoeba #3309201, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "おんがく",
     "ongaku",
     "âm nhạc",
     "音楽は好き？",
-    "Đọc: おんがくはすき？ · Are you fond of music? (Tatoeba #188279, bunbuku, CC BY 2.0 FR)"
+    "Are you fond of music? (Tatoeba #188279, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "うた",
@@ -2844,7 +2844,7 @@ window.SENTENCES = {
     "karaoke",
     "karaoke",
     "カラオケに行きましょう。",
-    "Đọc: カラオケにいきましょう。 · Let's go sing karaoke. (Tatoeba #9582259, small_snow, CC BY 2.0 FR)"
+    "Let's go sing karaoke. (Tatoeba #9582259, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かぶき",
@@ -2865,21 +2865,21 @@ window.SENTENCES = {
     "kanji",
     "chữ Hán (kanji)",
     "漢字を書きます。",
-    "Đọc: かんじをかきます。 · I write kanji. (Tatoeba #6828180, D0UG, CC BY 2.0 FR)"
+    "I write kanji. (Tatoeba #6828180, D0UG, CC BY 2.0 FR)"
    ],
    [
     "コンサート",
     "konsaato",
     "buổi hoà nhạc",
     "来週コンサートに行きます。",
-    "Đọc: らいしゅうコンサートにいきます。 · I am going to a concert next week. (Tatoeba #78663, mookeee, CC BY 2.0 FR)"
+    "I am going to a concert next week. (Tatoeba #78663, mookeee, CC BY 2.0 FR)"
    ],
    [
     "アルバイト",
     "arubaito",
     "việc làm thêm",
     "何かアルバイトはしていますか。",
-    "Đọc: なんかアルバイトはしていますか。 · Do you have a part-time job? (Tatoeba #188151, small_snow, CC BY 2.0 FR)"
+    "Do you have a part-time job? (Tatoeba #188151, small_snow, CC BY 2.0 FR)"
    ],
    [
     "こども",
@@ -2893,14 +2893,14 @@ window.SENTENCES = {
     "kurashikku",
     "nhạc cổ điển",
     "私はクラシックが好きです。",
-    "Đọc: わたしはクラシックがすきです。 · I like classical music. (Tatoeba #161120, small_snow, CC BY 2.0 FR)"
+    "I like classical music. (Tatoeba #161120, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ジャズ",
     "jazu",
     "nhạc jazz",
     "私はジャズが好きです。",
-    "Đọc: わたしはジャズがすきです。 · I like jazz music. (Tatoeba #160613, bunbuku, CC BY 2.0 FR)"
+    "I like jazz music. (Tatoeba #160613, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "わかります",
@@ -2914,21 +2914,21 @@ window.SENTENCES = {
     "arimasu",
     "có (sở hữu)",
     "時間はあります。",
-    "Đọc: じかんはあります。 · I'm free. (Tatoeba #1302434, bunbuku, CC BY 2.0 FR)"
+    "I'm free. (Tatoeba #1302434, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "のみもの",
     "nomimono",
     "đồ uống",
     "何か飲み物はいかが？",
-    "Đọc: なんかのみものはいかが？ · Would you like to drink something? (Tatoeba #188053, small_snow, CC BY 2.0 FR)"
+    "Would you like to drink something? (Tatoeba #188053, small_snow, CC BY 2.0 FR)"
    ],
    [
     "スポーツ",
     "supootsu",
     "thể thao",
     "スポーツは好き？",
-    "Đọc: スポーツはすき？ · Do you like sports? (Tatoeba #3110652, tommy_san, CC BY 2.0 FR)"
+    "Do you like sports? (Tatoeba #3110652, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "こまかい おかね",
@@ -2942,28 +2942,28 @@ window.SENTENCES = {
     "chiketto",
     "vé",
     "チケットは高い。",
-    "Đọc: チケットはたかい。 · Tickets are expensive. (Tatoeba #12725625, small_snow, CC BY 2.0 FR)"
+    "Tickets are expensive. (Tatoeba #12725625, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じかん",
     "jikan",
     "thời gian",
     "お茶の時間よ。",
-    "Đọc: おちゃのじかんよ。 · It's time for tea. (Tatoeba #12461936, small_snow, CC BY 2.0 FR)"
+    "It's time for tea. (Tatoeba #12461936, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ぜんぜん",
     "zenzen",
     "hoàn toàn (không)",
     "全然わかりません。",
-    "Đọc: ぜんぜんわかりません。 · I have no idea. (Tatoeba #140787, bunbuku, CC BY 2.0 FR)"
+    "I have no idea. (Tatoeba #140787, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "はやく",
     "hayaku",
     "sớm, nhanh",
     "もう早く！",
-    "Đọc: もうはやく！ · Hurry up already! (Tatoeba #10699201, small_snow, CC BY 2.0 FR)"
+    "Hurry up already! (Tatoeba #10699201, small_snow, CC BY 2.0 FR)"
    ],
    [
     "どうして",
@@ -2977,7 +2977,7 @@ window.SENTENCES = {
     "zannen desu",
     "tiếc quá",
     "残念ですが。",
-    "Đọc: ざんねんですが。 · That's too bad. (Tatoeba #169258, bunbuku, CC BY 2.0 FR)"
+    "That's too bad. (Tatoeba #169258, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "かして ください。",
@@ -3124,28 +3124,28 @@ window.SENTENCES = {
     "otokonohito",
     "người đàn ông",
     "この男の人は中国人です。",
-    "Đọc: このおとこのひとはちゅうごくじんです。 · This man is Chinese. (Tatoeba #2462798, flavio78, CC BY 2.0 FR)"
+    "This man is Chinese. (Tatoeba #2462798, flavio78, CC BY 2.0 FR)"
    ],
    [
     "おんなのひと",
     "onnanohito",
     "người phụ nữ",
     "あなたのお父さんの友達は女の人ですか。",
-    "Đọc: あなたのおとうさんのともだちはおんなのひとですか。 · Is your father's friend a woman? (Tatoeba #1196232, FiRez, CC BY 2.0 FR)"
+    "Is your father's friend a woman? (Tatoeba #1196232, FiRez, CC BY 2.0 FR)"
    ],
    [
     "おとこのこ",
     "otokonoko",
     "bé trai",
     "男の子ですよ。",
-    "Đọc: おとこのこですよ。 · It's a boy. (Tatoeba #10633458, small_snow, CC BY 2.0 FR)"
+    "It's a boy. (Tatoeba #10633458, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おんなのこ",
     "onnanoko",
     "bé gái",
     "女の子は音楽が好きです。",
-    "Đọc: おんなのこはおんがくがすきです。 · That girl likes that music. (Tatoeba #5259744, phoonaz, CC BY 2.0 FR)"
+    "That girl likes that music. (Tatoeba #5259744, phoonaz, CC BY 2.0 FR)"
    ],
    [
     "パンダ",
@@ -3173,7 +3173,7 @@ window.SENTENCES = {
     "teeburu",
     "cái bàn",
     "テーブルの下よ。",
-    "Đọc: テーブルのしたよ。 · It's under the table. (Tatoeba #202412, small_snow, CC BY 2.0 FR)"
+    "It's under the table. (Tatoeba #202412, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たな",
@@ -3194,7 +3194,7 @@ window.SENTENCES = {
     "doa",
     "cửa ra vào",
     "彼はドアの前にいます。",
-    "Đọc: かれはドアのまえにいます。 · He is in front of the door. (Tatoeba #111772, small_snow, CC BY 2.0 FR)"
+    "He is in front of the door. (Tatoeba #111772, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ポスト",
@@ -3215,14 +3215,14 @@ window.SENTENCES = {
     "kouen",
     "công viên",
     "公園に木があります。",
-    "Đọc: こうえんにきがあります。 · There's a tree in the park. (Tatoeba #10953987, soueihin, CC BY 2.0 FR)"
+    "There's a tree in the park. (Tatoeba #10953987, soueihin, CC BY 2.0 FR)"
    ],
    [
     "きっさてん",
     "kissaten",
     "quán cà phê",
     "あそこに喫茶店があります。",
-    "Đọc: あそこにきっさてんがあります。 · There is a coffee shop over there. (Tatoeba #1127354, negichan, CC BY 2.0 FR)"
+    "There is a coffee shop over there. (Tatoeba #1127354, negichan, CC BY 2.0 FR)"
    ],
    [
     "ぞう",
@@ -3257,7 +3257,7 @@ window.SENTENCES = {
     "honya",
     "hiệu sách",
     "本屋で雑誌を買いました。",
-    "Đọc: ほんやでざっしをかいました。 · I bought some magazines at the bookstore. (Tatoeba #10901506, small_snow, CC BY 2.0 FR)"
+    "I bought some magazines at the bookstore. (Tatoeba #10901506, small_snow, CC BY 2.0 FR)"
    ],
    [
     "チリソース",
@@ -3285,7 +3285,7 @@ window.SENTENCES = {
     "arimasu",
     "có (vật, cây, sự kiện)",
     "時間はあります。",
-    "Đọc: じかんはあります。 · I'm free. (Tatoeba #1302434, bunbuku, CC BY 2.0 FR)"
+    "I'm free. (Tatoeba #1302434, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "います",
@@ -3327,7 +3327,7 @@ window.SENTENCES = {
     "chikaku",
     "gần",
     "私は駅の近くにいます。",
-    "Đọc: わたしはえきのちかくにいます。 · I am near the station. (Tatoeba #158262, bunbuku, CC BY 2.0 FR)"
+    "I am near the station. (Tatoeba #158262, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "あいだ",
@@ -3463,7 +3463,7 @@ window.SENTENCES = {
     "fuutou",
     "phong bì",
     "封筒をください。",
-    "Đọc: ふうとうをください。 · I need an envelope. (Tatoeba #84069, bunbuku, CC BY 2.0 FR)"
+    "I need an envelope. (Tatoeba #84069, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ひこうき",
@@ -3512,14 +3512,14 @@ window.SENTENCES = {
     "oosutoraria",
     "Úc",
     "私はオーストラリア人です。",
-    "Đọc: わたしはオーストラリアじんです。 · I'm Australian. (Tatoeba #13151076, atitarev, CC BY 2.0 FR)"
+    "I'm Australian. (Tatoeba #13151076, atitarev, CC BY 2.0 FR)"
    ],
    [
     "どのくらい",
     "dono kurai",
     "bao lâu, bao nhiêu (hỏi khoảng thời gian, số lượng)",
     "どのくらい高い？",
-    "Đọc: どのくらいたかい？ · How high is it? (Tatoeba #200413, bunbuku, CC BY 2.0 FR)"
+    "How high is it? (Tatoeba #200413, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "かかります",
@@ -3554,28 +3554,28 @@ window.SENTENCES = {
     "gaikoku",
     "nước ngoài",
     "来年外国へ行きます。",
-    "Đọc: らいねんがいこくへいきます。 · I will go abroad next year. (Tatoeba #152388, KK_kaku_, CC BY 2.0 FR)"
+    "I will go abroad next year. (Tatoeba #152388, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "りゅうがくせい",
     "ryuugakusei",
     "lưu học sinh, du học sinh",
     "来月中国から留学生が来ます。",
-    "Đọc: らいげつちゅうごくからりゅうがくせいがきます。 · We have a foreign student coming from China next month. (Tatoeba #10984928, small_snow, CC BY 2.0 FR)"
+    "We have a foreign student coming from China next month. (Tatoeba #10984928, small_snow, CC BY 2.0 FR)"
    ],
    [
     "クラス",
     "kurasu",
     "lớp học",
     "新しいクラスはどう？",
-    "Đọc: あたらしいクラスはどう？ · How is your new class? (Tatoeba #3642234, tommy_san, CC BY 2.0 FR)"
+    "How is your new class? (Tatoeba #3642234, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "みんな",
     "minna",
     "mọi người, tất cả",
     "みんな嫌い。",
-    "Đọc: みんなきらい。 · I don't like any of them. (Tatoeba #194936, mookeee, CC BY 2.0 FR)"
+    "I don't like any of them. (Tatoeba #194936, mookeee, CC BY 2.0 FR)"
    ],
    [
     "いい［お］てんきですね。",
@@ -3723,7 +3723,7 @@ window.SENTENCES = {
     "sekai",
     "thế giới",
     "この世界は難しい。",
-    "Đọc: このせかいはむずかしい。 · This world is difficult. (Tatoeba #775200, klismangok, CC BY 2.0 FR)"
+    "This world is difficult. (Tatoeba #775200, klismangok, CC BY 2.0 FR)"
    ],
    [
     "うみ",
@@ -3737,7 +3737,7 @@ window.SENTENCES = {
     "hoteru",
     "khách sạn",
     "今、ホテル。",
-    "Đọc: いま、ホテル。 · I'm at the hotel. (Tatoeba #3366884, arnab, CC BY 2.0 FR)"
+    "I'm at the hotel. (Tatoeba #3366884, arnab, CC BY 2.0 FR)"
    ],
    [
     "くうこう",
@@ -3821,7 +3821,7 @@ window.SENTENCES = {
     "osushi",
     "sushi",
     "お寿司を食べましょう。",
-    "Đọc: おすしをたべましょう。 · Let's have sushi. (Tatoeba #227030, bunbuku, CC BY 2.0 FR)"
+    "Let's have sushi. (Tatoeba #227030, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "てんぷら",
@@ -3835,7 +3835,7 @@ window.SENTENCES = {
     "butaniku",
     "thịt lợn",
     "フォークで豚肉を食べます。",
-    "Đọc: フォークでぶたにくをたべます。 · I eat pork with a fork. (Tatoeba #6828186, D0UG, CC BY 2.0 FR)"
+    "I eat pork with a fork. (Tatoeba #6828186, D0UG, CC BY 2.0 FR)"
    ],
    [
     "とりにく",
@@ -3849,14 +3849,14 @@ window.SENTENCES = {
     "gyuuniku",
     "thịt bò",
     "牛肉は高い。",
-    "Đọc: ぎゅうにくはたかい。 · Beef is expensive. (Tatoeba #9192045, small_snow, CC BY 2.0 FR)"
+    "Beef is expensive. (Tatoeba #9192045, small_snow, CC BY 2.0 FR)"
    ],
    [
     "レモン",
     "remon",
     "chanh vàng",
     "これはレモンの木です。",
-    "Đọc: これはレモンのきです。 · This is a lemon tree. (Tatoeba #1508743, ari_diary, CC BY 2.0 FR)"
+    "This is a lemon tree. (Tatoeba #1508743, ari_diary, CC BY 2.0 FR)"
    ],
    [
     "もみじ",
@@ -3877,21 +3877,21 @@ window.SENTENCES = {
     "honkon",
     "Hồng Kông",
     "私は今香港にいます。",
-    "Đọc: わたしはいまホンコンにいます。 · I'm in Hong Kong right now. (Tatoeba #2349287, hutian, CC BY 2.0 FR)"
+    "I'm in Hong Kong right now. (Tatoeba #2349287, hutian, CC BY 2.0 FR)"
    ],
    [
     "シンガポール",
     "shingapooru",
     "Singapore",
     "シンガポールから来ました。",
-    "Đọc: シンガポールからきました。 · I'm from Singapore. (Tatoeba #3196466, tommy_san, CC BY 2.0 FR)"
+    "I'm from Singapore. (Tatoeba #3196466, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "かんたん",
     "kantan",
     "đơn giản, dễ",
     "簡単、簡単。",
-    "Đọc: かんたん、かんたん。 · It's so easy. (Tatoeba #3506560, arnab, CC BY 2.0 FR)"
+    "It's so easy. (Tatoeba #3506560, arnab, CC BY 2.0 FR)"
    ],
    [
     "いい（よい）",
@@ -3905,14 +3905,14 @@ window.SENTENCES = {
     "kisetsu",
     "mùa; はる (xuân) なつ (hạ) あき (thu) ふゆ (đông)",
     "春は花の季節ですね。",
-    "Đọc: はるははなのきせつですね。 · Spring is the season of flowers. (Tatoeba #11821438, small_snow, CC BY 2.0 FR)"
+    "Spring is the season of flowers. (Tatoeba #11821438, small_snow, CC BY 2.0 FR)"
    ],
    [
     "てんき",
     "tenki",
     "thời tiết",
     "天気はいい？",
-    "Đọc: てんきはいい？ · Is the weather nice? (Tatoeba #8763912, bunbuku, CC BY 2.0 FR)"
+    "Is the weather nice? (Tatoeba #8763912, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "はじめて",
@@ -3926,7 +3926,7 @@ window.SENTENCES = {
     "dochira mo",
     "cả hai",
     "私はどちらも好きです。",
-    "Đọc: わたしはどちらもすきです。 · I like both. (Tatoeba #159295, bunbuku, CC BY 2.0 FR)"
+    "I like both. (Tatoeba #159295, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ただいま。",
@@ -3982,14 +3982,14 @@ window.SENTENCES = {
     "shiken",
     "kỳ thi",
     "今日の午後に英語の試験があります。",
-    "Đọc: きょうのごごにえいごのしけんがあります。 · We will have an English test this afternoon. (Tatoeba #225797, bunbuku, CC BY 2.0 FR)"
+    "We will have an English test this afternoon. (Tatoeba #225797, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "でも",
     "demo",
     "nhưng (đầu câu)",
     "でも高いよ。",
-    "Đọc: でもたかいよ。 · It's expensive though. (Tatoeba #202087, bunbuku, CC BY 2.0 FR)"
+    "It's expensive though. (Tatoeba #202087, bunbuku, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -4116,7 +4116,7 @@ window.SENTENCES = {
     "onsen",
     "suối nước nóng",
     "その町は温泉で有名です。",
-    "Đọc: そのまちはおんせんでゆうめいです。 · The town is famous for its hot spring. (Tatoeba #207797, KK_kaku_, CC BY 2.0 FR)"
+    "The town is famous for its hot spring. (Tatoeba #207797, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "りょかん",
@@ -4137,14 +4137,14 @@ window.SENTENCES = {
     "tsuri",
     "câu cá",
     "釣りはしますか？",
-    "Đọc: つりはしますか？ · Do you fish? (Tatoeba #3491591, arnab, CC BY 2.0 FR)"
+    "Do you fish? (Tatoeba #3491591, arnab, CC BY 2.0 FR)"
    ],
    [
     "しやくしょ",
     "shiyakusho",
     "toà thị chính",
     "市役所はどこですか？",
-    "Đọc: しやくしょはどこですか？ · Where is the city hall? (Tatoeba #10079796, small_snow, CC BY 2.0 FR)"
+    "Where is the city hall? (Tatoeba #10079796, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ていしょく",
@@ -4165,7 +4165,7 @@ window.SENTENCES = {
     "roshia",
     "Nga",
     "私はロシア人です。",
-    "Đọc: わたしはロシアじんです。 · I'm Russian. (Tatoeba #13172073, atitarev, CC BY 2.0 FR)"
+    "I'm Russian. (Tatoeba #13172073, atitarev, CC BY 2.0 FR)"
    ],
    [
     "ほしい",
@@ -4193,7 +4193,7 @@ window.SENTENCES = {
     "sanpo shimasu",
     "đi dạo (さんぽします＋こうえんを)",
     "父は毎日散歩します。",
-    "Đọc: ちちはまいにちさんぽします。 · My father takes a walk every day. (Tatoeba #84353, bunbuku, CC BY 2.0 FR)"
+    "My father takes a walk every day. (Tatoeba #84353, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "むかえます",
@@ -4214,14 +4214,14 @@ window.SENTENCES = {
     "kekkon shimasu",
     "kết hôn",
     "来週、姉が結婚します。",
-    "Đọc: らいしゅう、あねがけっこんします。 · My elder sister is getting married at the weekend. (Tatoeba #10982404, small_snow, CC BY 2.0 FR)"
+    "My elder sister is getting married at the weekend. (Tatoeba #10982404, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たいへん",
     "taihen",
     "vất vả, khổ; nghiêm trọng",
     "今日は大変寒い。",
-    "Đọc: きょうはたいへんさむい。 · It is very cold today. (Tatoeba #171553, bunbuku, CC BY 2.0 FR)"
+    "It is very cold today. (Tatoeba #171553, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "のどが かわきました",
@@ -4249,7 +4249,7 @@ window.SENTENCES = {
     "shuumatsu",
     "cuối tuần",
     "週末にね。",
-    "Đọc: しゅうまつにね。 · See you on the weekend. (Tatoeba #148134, small_snow, CC BY 2.0 FR)"
+    "See you on the weekend. (Tatoeba #148134, small_snow, CC BY 2.0 FR)"
    ],
    [
     "［お］しょうがつ",
@@ -4305,7 +4305,7 @@ window.SENTENCES = {
     "sabishii",
     "cô đơn, buồn",
     "寂しいの？",
-    "Đọc: さびしいの？ · Are you lonely? (Tatoeba #8688914, small_snow, CC BY 2.0 FR)"
+    "Are you lonely? (Tatoeba #8688914, small_snow, CC BY 2.0 FR)"
    ],
    [
     "けいざい",
@@ -4319,7 +4319,7 @@ window.SENTENCES = {
     "touroku",
     "đăng ký (とうろくを します)",
     "もう登録したよ。",
-    "Đọc: もうとうろくしたよ。 · I've registered already. (Tatoeba #12148207, small_snow, CC BY 2.0 FR)"
+    "I've registered already. (Tatoeba #12148207, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かいぎ",
@@ -4425,7 +4425,7 @@ window.SENTENCES = {
     "chizu",
     "bản đồ",
     "地図をかきましょうか？",
-    "Đọc: ちずをかきましょうか？ · Shall I draw a map for you? (Tatoeba #126856, bunbuku, CC BY 2.0 FR)"
+    "Shall I draw a map for you? (Tatoeba #126856, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しお",
@@ -4439,21 +4439,21 @@ window.SENTENCES = {
     "satou",
     "đường",
     "まだ、砂糖はありますか？",
-    "Đọc: まだ、さとうはありますか？ · Is there still any sugar? (Tatoeba #195439, small_snow, CC BY 2.0 FR)"
+    "Is there still any sugar? (Tatoeba #195439, small_snow, CC BY 2.0 FR)"
    ],
    [
     "でんき",
     "denki",
     "đèn điện, điện",
     "電気消して。",
-    "Đọc: でんきけして。 · Put out the light. (Tatoeba #8586482, bunbuku, CC BY 2.0 FR)"
+    "Put out the light. (Tatoeba #8586482, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ストーブ",
     "sutoobu",
     "lò sưởi",
     "冬は寒いので、ストーブをつけます。",
-    "Đọc: ふゆはさむいので、ストーブをつけます。 · In the winter it's cold, so we turn on the stove. (Tatoeba #10925591, small_snow, CC BY 2.0 FR)"
+    "In the winter it's cold, so we turn on the stove. (Tatoeba #10925591, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いそぎます",
@@ -4474,14 +4474,14 @@ window.SENTENCES = {
     "tetsudaimasu",
     "giúp đỡ",
     "手伝いますね。",
-    "Đọc: てつだいますね。 · We'll help you. (Tatoeba #10657913, small_snow, CC BY 2.0 FR)"
+    "We'll help you. (Tatoeba #10657913, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はじめます",
     "hajimemasu",
     "bắt đầu",
     "私は来週、新しい仕事を始めます。",
-    "Đọc: わたしはらいしゅう、あたらしいしごとをはじめます。 · I am going to start a new job next week. (Tatoeba #152416, bunbuku, CC BY 2.0 FR)"
+    "I am going to start a new job next week. (Tatoeba #152416, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ふります（あめが）",
@@ -4509,7 +4509,7 @@ window.SENTENCES = {
     "namae",
     "tên",
     "名前は何？",
-    "Đọc: なまえはなん？ · What is your name? (Tatoeba #4002090, oliviya, CC BY 2.0 FR)"
+    "What is your name? (Tatoeba #4002090, oliviya, CC BY 2.0 FR)"
    ],
    [
     "さあ",
@@ -4544,14 +4544,14 @@ window.SENTENCES = {
     "tsukaimasu",
     "dùng, sử dụng",
     "それを使います。",
-    "Đọc: それをつかいます。 · I use it. (Tatoeba #159709, KK_kaku_, CC BY 2.0 FR)"
+    "I use it. (Tatoeba #159709, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "まっすぐ",
     "massugu",
     "thẳng",
     "まっすぐ前を見てください。",
-    "Đọc: まっすぐまえをみてください。 · Look forward, please. (Tatoeba #195363, bunbuku, CC BY 2.0 FR)"
+    "Look forward, please. (Tatoeba #195363, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "あれ？",
@@ -4565,7 +4565,7 @@ window.SENTENCES = {
     "otsuri",
     "tiền thừa",
     "お釣りはいいです。",
-    "Đọc: おつりはいいです。 · Keep the change. (Tatoeba #9314776, small_snow, CC BY 2.0 FR)"
+    "Keep the change. (Tatoeba #9314776, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いいですよ。",
@@ -4664,14 +4664,14 @@ window.SENTENCES = {
     "katarogu",
     "ca-ta-lô",
     "これが今年のカタログです。",
-    "Đọc: これがことしのカタログです。 · This is this year's catalogue. (Tatoeba #12324498, small_snow, CC BY 2.0 FR)"
+    "This is this year's catalogue. (Tatoeba #12324498, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じこくひょう",
     "jikokuhyou",
     "bảng giờ tàu xe",
     "時刻表はありますか？",
-    "Đọc: じこくひょうはありますか？ · Is there a timetable? (Tatoeba #8724681, bunbuku, CC BY 2.0 FR)"
+    "Is there a timetable? (Tatoeba #8724681, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ふく",
@@ -4699,14 +4699,14 @@ window.SENTENCES = {
     "chuushajou",
     "bãi đỗ xe",
     "駐車場はありますか。",
-    "Đọc: ちゅうしゃじょうはありますか。 · Is there a parking lot? (Tatoeba #126297, bunbuku, CC BY 2.0 FR)"
+    "Is there a parking lot? (Tatoeba #126297, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "たてもの",
     "tatemono",
     "toà nhà",
     "高い建物ですね。",
-    "Đọc: たかいたてものですね。 · That is a high building, is it not? (Tatoeba #229710, KK_kaku_, CC BY 2.0 FR)"
+    "That is a high building, is it not? (Tatoeba #229710, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "でんしじしょ",
@@ -4720,7 +4720,7 @@ window.SENTENCES = {
     "koukou",
     "trường cấp ba",
     "母は高校の先生です。",
-    "Đọc: はははこうこうのせんせいです。 · My mother is a high school teacher. (Tatoeba #3050904, tommy_san, CC BY 2.0 FR)"
+    "My mother is a high school teacher. (Tatoeba #3050904, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "プレイガイド",
@@ -4734,7 +4734,7 @@ window.SENTENCES = {
     "tsukaimasu",
     "dùng, sử dụng",
     "それを使います。",
-    "Đọc: それをつかいます。 · I use it. (Tatoeba #159709, KK_kaku_, CC BY 2.0 FR)"
+    "I use it. (Tatoeba #159709, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "おきます",
@@ -4748,7 +4748,7 @@ window.SENTENCES = {
     "tsukurimasu",
     "làm, chế tạo",
     "今日はどんな料理を作りますか？",
-    "Đọc: きょうはどんなりょうりをつくりますか？ · What will you cook today? (Tatoeba #12270177, MathKay, CC BY 2.0 FR)"
+    "What will you cook today? (Tatoeba #12270177, MathKay, CC BY 2.0 FR)"
    ],
    [
     "うります",
@@ -4769,7 +4769,7 @@ window.SENTENCES = {
     "sumimasu",
     "sống, cư trú",
     "私は来年からこの町に住みます。",
-    "Đọc: わたしはらいねんからこのまちにすみます。 · I will live in this town starting from the new year. (Tatoeba #10903710, bunbuku, CC BY 2.0 FR)"
+    "I will live in this town starting from the new year. (Tatoeba #10903710, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "けんきゅうします",
@@ -4783,7 +4783,7 @@ window.SENTENCES = {
     "jikokuhyou",
     "bảng giờ tàu xe",
     "時刻表はありますか？",
-    "Đọc: じこくひょうはありますか？ · Is there a timetable? (Tatoeba #8724681, bunbuku, CC BY 2.0 FR)"
+    "Is there a timetable? (Tatoeba #8724681, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ふく",
@@ -4804,7 +4804,7 @@ window.SENTENCES = {
     "dokushin",
     "độc thân",
     "独身です。",
-    "Đọc: どくしんです。 · I'm single. (Tatoeba #3488397, arnab, CC BY 2.0 FR)"
+    "I'm single. (Tatoeba #3488397, arnab, CC BY 2.0 FR)"
    ],
    [
     "おもいだします",
@@ -4818,7 +4818,7 @@ window.SENTENCES = {
     "irasshaimasu",
     "có mặt, ở (dạng kính ngữ của います)",
     "お母さんはいらっしゃいますか。",
-    "Đọc: おかあさんはいらっしゃいますか。 · Is your mother at home? (Tatoeba #226613, mookeee, CC BY 2.0 FR)"
+    "Is your mother at home? (Tatoeba #226613, mookeee, CC BY 2.0 FR)"
    ],
    [
     "にっぽんばし",
@@ -4839,14 +4839,14 @@ window.SENTENCES = {
     "tokuni",
     "đặc biệt là",
     "今朝は特に寒い。",
-    "Đọc: けさはとくにさむい。 · It is especially cold this morning. (Tatoeba #172252, bunbuku, CC BY 2.0 FR)"
+    "It is especially cold this morning. (Tatoeba #172252, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ごかぞく",
     "gokazoku",
     "gia đình (của người khác)",
     "ご家族はいますか。",
-    "Đọc: ごかぞくはいますか。 · Do you have a family? (Tatoeba #237476, mookeee, CC BY 2.0 FR)"
+    "Do you have a family? (Tatoeba #237476, mookeee, CC BY 2.0 FR)"
    ],
    [
     "すみません",
@@ -4860,14 +4860,14 @@ window.SENTENCES = {
     "minasan",
     "mọi người, quý vị",
     "皆さん、独身なんですか？",
-    "Đọc: みなさん、どくしんなんですか？ · Are you bachelors? (Tatoeba #8703034, bunbuku, CC BY 2.0 FR)"
+    "Are you bachelors? (Tatoeba #8703034, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しやくしょ",
     "shiyakusho",
     "toà thị chính",
     "市役所はどこですか？",
-    "Đọc: しやくしょはどこですか？ · Where is the city hall? (Tatoeba #10079796, small_snow, CC BY 2.0 FR)"
+    "Where is the city hall? (Tatoeba #10079796, small_snow, CC BY 2.0 FR)"
    ],
    [
     "けいざい",
@@ -4955,7 +4955,7 @@ window.SENTENCES = {
     "otera",
     "chùa",
     "お寺はどこですか？",
-    "Đọc: おてらはどこですか？ · Where's the temple? (Tatoeba #10049610, small_snow, CC BY 2.0 FR)"
+    "Where's the temple? (Tatoeba #10049610, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じんじゃ",
@@ -4976,14 +4976,14 @@ window.SENTENCES = {
     "jogingu",
     "chạy bộ",
     "父は先月ジョギングを始めました。",
-    "Đọc: ちちはせんげつジョギングをはじめました。 · My father began jogging last month. (Tatoeba #162808, bunbuku, CC BY 2.0 FR)"
+    "My father began jogging last month. (Tatoeba #162808, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ボタン",
     "botan",
     "nút bấm",
     "ボタンを押します。",
-    "Đọc: ボタンをおします。 · Press the button. (Tatoeba #10733638, megamanenm, CC BY 2.0 FR)"
+    "Press the button. (Tatoeba #10733638, megamanenm, CC BY 2.0 FR)"
    ],
    [
     "ゆきまつり",
@@ -5004,7 +5004,7 @@ window.SENTENCES = {
     "norikaemasu",
     "đổi tàu, đổi xe",
     "次の駅で乗り換えます。",
-    "Đọc: つぎのえきでのりかえます。 · We'll change trains at the next station. (Tatoeba #150313, bunbuku, CC BY 2.0 FR)"
+    "We'll change trains at the next station. (Tatoeba #150313, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "あびます",
@@ -5018,7 +5018,7 @@ window.SENTENCES = {
     "yamemasu",
     "nghỉ, bỏ (かいしゃを やめます)",
     "辞めます。",
-    "Đọc: やめます。 · I resign. (Tatoeba #3357767, arnab, CC BY 2.0 FR)"
+    "I resign. (Tatoeba #3357767, arnab, CC BY 2.0 FR)"
    ],
    [
     "でんわします",
@@ -5081,7 +5081,7 @@ window.SENTENCES = {
     "kakunin",
     "xác nhận (かくにんします)",
     "ご確認ください。",
-    "Đọc: ごかくにんください。 · Please confirm. (Tatoeba #217189, bunbuku, CC BY 2.0 FR)"
+    "Please confirm. (Tatoeba #217189, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "JR",
@@ -5109,21 +5109,21 @@ window.SENTENCES = {
     "dashimasu",
     "lấy ra, nộp, gửi",
     "耳は出しますか。",
-    "Đọc: みみはだしますか。 · Would you like your ears to show? (Tatoeba #150158, mookeee, CC BY 2.0 FR)"
+    "Would you like your ears to show? (Tatoeba #150158, mookeee, CC BY 2.0 FR)"
    ],
    [
     "のみます",
     "nomimasu",
     "uống (rượu)",
     "何を飲みますか。",
-    "Đọc: なんをのみますか。 · What will you have to drink? (Tatoeba #187577, bunbuku, CC BY 2.0 FR)"
+    "What will you have to drink? (Tatoeba #187577, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "はじめます",
     "hajimemasu",
     "bắt đầu",
     "私は来週、新しい仕事を始めます。",
-    "Đọc: わたしはらいしゅう、あたらしいしごとをはじめます。 · I am going to start a new job next week. (Tatoeba #152416, bunbuku, CC BY 2.0 FR)"
+    "I am going to start a new job next week. (Tatoeba #152416, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "けんがくします",
@@ -5264,7 +5264,7 @@ window.SENTENCES = {
     "ofuro",
     "bồn tắm, phòng tắm",
     "お風呂の時間です。",
-    "Đọc: おふろのじかんです。 · It's time to take a bath. (Tatoeba #11763476, small_snow, CC BY 2.0 FR)"
+    "It's time to take a bath. (Tatoeba #11763476, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ごみばこ",
@@ -5306,14 +5306,14 @@ window.SENTENCES = {
     "dashimasu",
     "nộp, gửi, đưa ra (レポートを だします)",
     "耳は出しますか。",
-    "Đọc: みみはだしますか。 · Would you like your ears to show? (Tatoeba #150158, mookeee, CC BY 2.0 FR)"
+    "Would you like your ears to show? (Tatoeba #150158, mookeee, CC BY 2.0 FR)"
    ],
    [
     "でかけます",
     "dekakemasu",
     "đi ra ngoài",
     "いつ出かけますか。",
-    "Đọc: いつでかけますか。 · When will you leave? (Tatoeba #228646, mookeee, CC BY 2.0 FR)"
+    "When will you leave? (Tatoeba #228646, mookeee, CC BY 2.0 FR)"
    ],
    [
     "ぬぎます",
@@ -5327,14 +5327,14 @@ window.SENTENCES = {
     "shinpai",
     "lo lắng",
     "心配ないよ。",
-    "Đọc: しんぱいないよ。 · No need to worry. (Tatoeba #3459218, arnab, CC BY 2.0 FR)"
+    "No need to worry. (Tatoeba #3459218, arnab, CC BY 2.0 FR)"
    ],
    [
     "のみます（くすりを）",
     "nomimasu",
     "uống (thuốc)",
     "何を飲みますか。",
-    "Đọc: なんをのみますか。 · What will you have to drink? (Tatoeba #187577, bunbuku, CC BY 2.0 FR)"
+    "What will you have to drink? (Tatoeba #187577, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "だいじょうぶ",
@@ -5348,7 +5348,7 @@ window.SENTENCES = {
     "itai",
     "đau (あたまが いたいです)",
     "目が痛い。",
-    "Đọc: めがいたい。 · My eyes hurt. (Tatoeba #79990, bunbuku, CC BY 2.0 FR)"
+    "My eyes hurt. (Tatoeba #79990, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しんぱいします",
@@ -5362,21 +5362,21 @@ window.SENTENCES = {
     "taisetsu [na]",
     "quan trọng, quý giá",
     "大切にします。",
-    "Đọc: たいせつにします。 · I'll treasure it. (Tatoeba #137434, tommy_san, CC BY 2.0 FR)"
+    "I'll treasure it. (Tatoeba #137434, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "あぶない",
     "abunai",
     "nguy hiểm",
     "ここは危ないよ。",
-    "Đọc: ここはあぶないよ。 · This isn't a safe place. (Tatoeba #11597082, small_snow, CC BY 2.0 FR)"
+    "This isn't a safe place. (Tatoeba #11597082, small_snow, CC BY 2.0 FR)"
    ],
    [
     "きんえん",
     "kin'en",
     "cấm hút thuốc",
     "禁煙です！",
-    "Đọc: きんえんです！ · No smoking! (Tatoeba #2583537, Hirashiki, CC BY 2.0 FR)"
+    "No smoking! (Tatoeba #2583537, Hirashiki, CC BY 2.0 FR)"
    ],
    [
     "２、３にち",
@@ -5390,7 +5390,7 @@ window.SENTENCES = {
     "desukara",
     "vì vậy, cho nên",
     "とても高いですから買いませんでした。",
-    "Đọc: とてもたかいですからかいませんでした。 · Because it was very expensive, I did not buy it. (Tatoeba #6453904, Tanaka, CC BY 2.0 FR)"
+    "Because it was very expensive, I did not buy it. (Tatoeba #6453904, Tanaka, CC BY 2.0 FR)"
    ],
    [
     "どう しましたか。",
@@ -5404,7 +5404,7 @@ window.SENTENCES = {
     "nodo",
     "cổ họng",
     "のどが痛いです。",
-    "Đọc: のどがいたいです。 · I have a sore throat. (Tatoeba #198561, wat, CC BY 2.0 FR)"
+    "I have a sore throat. (Tatoeba #198561, wat, CC BY 2.0 FR)"
    ],
    [
     "おだいじに。",
@@ -5425,7 +5425,7 @@ window.SENTENCES = {
     "sensei",
     "bác sĩ (cách gọi khi nói với bác sĩ)",
     "私も先生です。",
-    "Đọc: わたしもせんせいです。 · I am a teacher, too. (Tatoeba #152190, small_snow, CC BY 2.0 FR)"
+    "I am a teacher, too. (Tatoeba #152190, small_snow, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -5510,28 +5510,28 @@ window.SENTENCES = {
     "doubutsuen",
     "vườn thú",
     "動物園に行きましょう！",
-    "Đọc: どうぶつえんにいきましょう！ · Let's go to the zoo! (Tatoeba #9540642, small_snow, CC BY 2.0 FR)"
+    "Let's go to the zoo! (Tatoeba #9540642, small_snow, CC BY 2.0 FR)"
    ],
    [
     "にっき",
     "nikki",
     "nhật ký",
     "日記をつけています。",
-    "Đọc: にっきをつけています。 · I keep a diary. (Tatoeba #8533443, small_snow, CC BY 2.0 FR)"
+    "I keep a diary. (Tatoeba #8533443, small_snow, CC BY 2.0 FR)"
    ],
    [
     "げんきん",
     "genkin",
     "tiền mặt",
     "現金でも大丈夫ですか？",
-    "Đọc: げんきんでもだいじょうぶですか？ · Can I pay by cash? (Tatoeba #11890833, small_snow, CC BY 2.0 FR)"
+    "Can I pay by cash? (Tatoeba #11890833, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ピアノ",
     "piano",
     "đàn piano",
     "ピアノは好き？",
-    "Đọc: ピアノはすき？ · Do you like the piano? (Tatoeba #9640768, bunbuku, CC BY 2.0 FR)"
+    "Do you like the piano? (Tatoeba #9640768, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "インターネット",
@@ -5573,21 +5573,21 @@ window.SENTENCES = {
     "araimasu",
     "rửa, giặt",
     "私は毎朝顔を洗います。",
-    "Đọc: わたしはまいあさかおをあらいます。 · I wash my face every morning. (Tatoeba #152712, small_snow, CC BY 2.0 FR)"
+    "I wash my face every morning. (Tatoeba #152712, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひきます（ピアノを）",
     "hikimasu",
     "chơi (đàn)",
     "私はピアノを弾きます。",
-    "Đọc: わたしはピアノをひきます。 · I play the piano. (Tatoeba #159067, bunbuku, CC BY 2.0 FR)"
+    "I play the piano. (Tatoeba #159067, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "うたいます",
     "utaimasu",
     "hát",
     "みんなで一緒に歌を歌います。",
-    "Đọc: みんなでいっしょにうたをうたいます。 · We'll all sing together. (Tatoeba #10987714, small_snow, CC BY 2.0 FR)"
+    "We'll all sing together. (Tatoeba #10987714, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かえます",
@@ -5601,21 +5601,21 @@ window.SENTENCES = {
     "unten shimasu",
     "lái xe",
     "彼は車を運転しますよね？",
-    "Đọc: かれはくるまをうんてんしますよね？ · He drives a car, doesn't he? (Tatoeba #104641, mookeee, CC BY 2.0 FR)"
+    "He drives a car, doesn't he? (Tatoeba #104641, mookeee, CC BY 2.0 FR)"
    ],
    [
     "げんきん",
     "genkin",
     "tiền mặt",
     "現金でも大丈夫ですか？",
-    "Đọc: げんきんでもだいじょうぶですか？ · Can I pay by cash? (Tatoeba #11890833, small_snow, CC BY 2.0 FR)"
+    "Can I pay by cash? (Tatoeba #11890833, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おいのり",
     "oinori",
     "lời cầu nguyện (おいのりを します)",
     "お祈りしましょう。",
-    "Đọc: おいのりしましょう。 · Let's pray. (Tatoeba #3488677, arnab, CC BY 2.0 FR)"
+    "Let's pray. (Tatoeba #3488677, arnab, CC BY 2.0 FR)"
    ],
    [
     "ほんとうですか。",
@@ -5636,7 +5636,7 @@ window.SENTENCES = {
     "tokuni",
     "đặc biệt là",
     "今朝は特に寒い。",
-    "Đọc: けさはとくにさむい。 · It is especially cold this morning. (Tatoeba #172252, bunbuku, CC BY 2.0 FR)"
+    "It is especially cold this morning. (Tatoeba #172252, bunbuku, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -5718,7 +5718,7 @@ window.SENTENCES = {
     "gorufu",
     "golf",
     "ゴルフは好きですか。",
-    "Đọc: ゴルフはすきですか。 · Are you fond of golf? (Tatoeba #219041, bunbuku, CC BY 2.0 FR)"
+    "Are you fond of golf? (Tatoeba #219041, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "すもう",
@@ -5767,14 +5767,14 @@ window.SENTENCES = {
     "noborimasu",
     "leo (núi)",
     "週末、友達と山に登ります。",
-    "Đọc: しゅうまつ、ともだちとやまにのぼります。 · I'm going to climb a mountain with a friend this weekend. (Tatoeba #10918339, small_snow, CC BY 2.0 FR)"
+    "I'm going to climb a mountain with a friend this weekend. (Tatoeba #10918339, small_snow, CC BY 2.0 FR)"
    ],
    [
     "とまります",
     "tomarimasu",
     "trọ, nghỉ lại (ホテルに とまります)",
     "ホテルに泊まります。",
-    "Đọc: ホテルにとまります。 · We'll stay at a hotel. (Tatoeba #10953998, small_snow, CC BY 2.0 FR)"
+    "We'll stay at a hotel. (Tatoeba #10953998, small_snow, CC BY 2.0 FR)"
    ],
    [
     "れんしゅうします",
@@ -5788,35 +5788,35 @@ window.SENTENCES = {
     "narimasu",
     "trở thành, trở nên",
     "いつ暇になりますか？",
-    "Đọc: いつひまになりますか？ · When will you be free? (Tatoeba #177906, small_snow, CC BY 2.0 FR)"
+    "When will you be free? (Tatoeba #177906, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ねむい",
     "nemui",
     "buồn ngủ",
     "眠いですか？",
-    "Đọc: ねむいですか？ · Are you sleepy? (Tatoeba #81007, tommy__san, CC BY 2.0 FR)"
+    "Are you sleepy? (Tatoeba #81007, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "つよい",
     "tsuyoi",
     "mạnh, giỏi",
     "彼は強い。",
-    "Đọc: かれはつよい。 · He's strong. (Tatoeba #108389, bunbuku, CC BY 2.0 FR)"
+    "He's strong. (Tatoeba #108389, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ちょうし",
     "choushi",
     "tình trạng (ちょうしが いい／わるい)",
     "調子はどう？",
-    "Đọc: ちょうしはどう？ · How is it going? (Tatoeba #8655852, small_snow, CC BY 2.0 FR)"
+    "How is it going? (Tatoeba #8655852, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おかげさまで",
     "okagesama de",
     "nhờ ơn trời, may nhờ bạn (đáp lại lời hỏi thăm)",
     "おかげさまで元気です。",
-    "Đọc: おかげさまでげんきです。 · I'm fine, thank you. (Tatoeba #227762, bunbuku, CC BY 2.0 FR)"
+    "I'm fine, thank you. (Tatoeba #227762, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "でも",
@@ -5858,7 +5858,7 @@ window.SENTENCES = {
     "muri [na]",
     "quá sức, bất khả thi",
     "もう無理。",
-    "Đọc: もうむり。 · I can't stand it. (Tatoeba #9025165, bunbuku, CC BY 2.0 FR)"
+    "I can't stand it. (Tatoeba #9025165, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "からだに いい",
@@ -5879,7 +5879,7 @@ window.SENTENCES = {
     "jitsu wa",
     "thật ra là",
     "実は、姉なんです。",
-    "Đọc: じつは、あねなんです。 · Actually, she's my older sister. (Tatoeba #11563505, small_snow, CC BY 2.0 FR)"
+    "Actually, she's my older sister. (Tatoeba #11563505, small_snow, CC BY 2.0 FR)"
    ],
    [
     "なんかいも",
@@ -5893,14 +5893,14 @@ window.SENTENCES = {
     "shikashi",
     "tuy nhiên",
     "しかし、車は欲しい。",
-    "Đọc: しかし、くるまはほしい。 · But I want a car. (Tatoeba #216308, KK_kaku_, CC BY 2.0 FR)"
+    "But I want a car. (Tatoeba #216308, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "おちゃ",
     "ocha",
     "trà đạo (cách nói tắt của さどう)",
     "お茶です。",
-    "Đọc: おちゃです。 · It's tea. (Tatoeba #9611446, small_snow, CC BY 2.0 FR)"
+    "It's tea. (Tatoeba #9611446, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひ",
@@ -5995,42 +5995,42 @@ window.SENTENCES = {
     "sarariiman",
     "nhân viên văn phòng",
     "私はしがないサラリーマンです。",
-    "Đọc: わたしはしがないサラリーマンです。 · I'm just a plain old office worker. (Tatoeba #477341, bunbuku, CC BY 2.0 FR)"
+    "I'm just a plain old office worker. (Tatoeba #477341, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "サラリーマン",
     "sarariiman",
     "nhân viên văn phòng (nam)",
     "私はしがないサラリーマンです。",
-    "Đọc: わたしはしがないサラリーマンです。 · I'm just a plain old office worker. (Tatoeba #477341, bunbuku, CC BY 2.0 FR)"
+    "I'm just a plain old office worker. (Tatoeba #477341, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ことば",
     "kotoba",
     "từ, ngôn ngữ",
     "言葉は大切ね。",
-    "Đọc: ことばはたいせつね。 · Language is important. (Tatoeba #12577570, small_snow, CC BY 2.0 FR)"
+    "Language is important. (Tatoeba #12577570, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ぶっか",
     "bukka",
     "giá cả, vật giá",
     "物価がとても高い国です。",
-    "Đọc: ぶっかがとてもたかいくにです。 · It's a very expensive country. (Tatoeba #13885230, small_snow, CC BY 2.0 FR)"
+    "It's a very expensive country. (Tatoeba #13885230, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いります（ビザが）",
     "irimasu",
     "cần (ビザが いります)",
     "これ要ります？",
-    "Đọc: これいります？ · Do you need this? (Tatoeba #11041810, small_snow, CC BY 2.0 FR)"
+    "Do you need this? (Tatoeba #11041810, small_snow, CC BY 2.0 FR)"
    ],
    [
     "しらべます",
     "shirabemasu",
     "tra cứu, điều tra",
     "辞書で調べます。",
-    "Đọc: じしょでしらべます。 · I will look it up in the dictionary. (Tatoeba #159702, KK_kaku_, CC BY 2.0 FR)"
+    "I will look it up in the dictionary. (Tatoeba #159702, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "でんわします",
@@ -6072,7 +6072,7 @@ window.SENTENCES = {
     "yokattara",
     "nếu bạn thấy ổn, nếu được",
     "よかったら友達になりませんか？",
-    "Đọc: よかったらともだちになりませんか？ · If it is ok, can you be my friend? (Tatoeba #3710330, tommy_san, CC BY 2.0 FR)"
+    "If it is ok, can you be my friend? (Tatoeba #3710330, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "いろいろ",
@@ -6180,7 +6180,7 @@ window.SENTENCES = {
     "nyuusu",
     "tin tức",
     "面白いニュースね。",
-    "Đọc: おもしろいニュースね。 · It's interesting news. (Tatoeba #11254037, small_snow, CC BY 2.0 FR)"
+    "It's interesting news. (Tatoeba #11254037, small_snow, CC BY 2.0 FR)"
    ],
    [
     "スピーチ",
@@ -6208,14 +6208,14 @@ window.SENTENCES = {
     "omoimasu",
     "nghĩ, cho rằng",
     "そう思います。",
-    "Đọc: そうおもいます。 · I think so. (Tatoeba #213778, Ianagisacos, CC BY 2.0 FR)"
+    "I think so. (Tatoeba #213778, Ianagisacos, CC BY 2.0 FR)"
    ],
    [
     "いいます",
     "iimasu",
     "nói",
     "この花は何と言いますか。",
-    "Đọc: このはなはなんといいますか。 · What do you call this flower? (Tatoeba #222732, mookeee, CC BY 2.0 FR)"
+    "What do you call this flower? (Tatoeba #222732, mookeee, CC BY 2.0 FR)"
    ],
    [
     "たります",
@@ -6236,35 +6236,35 @@ window.SENTENCES = {
     "yaku ni tachimasu",
     "có ích",
     "ちょっとした言葉が、とても役に立ちます。",
-    "Đọc: ちょっとしたことばが、とてもやくにたちます。 · A little language goes a long way. (Tatoeba #9856575, small_snow, CC BY 2.0 FR)"
+    "A little language goes a long way. (Tatoeba #9856575, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おなじ",
     "onaji",
     "giống nhau, cùng",
     "同じ意見です。",
-    "Đọc: おなじいけんです。 · I agree. (Tatoeba #774830, marloncori, CC BY 2.0 FR)"
+    "I agree. (Tatoeba #774830, marloncori, CC BY 2.0 FR)"
    ],
    [
     "すごい",
     "sugoi",
     "tuyệt vời, ghê gớm",
     "すごい雨！",
-    "Đọc: すごいあめ！ · It's raining a lot! (Tatoeba #10914871, small_snow, CC BY 2.0 FR)"
+    "It's raining a lot! (Tatoeba #10914871, small_snow, CC BY 2.0 FR)"
    ],
    [
     "アルバイト",
     "arubaito",
     "việc làm thêm",
     "何かアルバイトはしていますか。",
-    "Đọc: なんかアルバイトはしていますか。 · Do you have a part-time job? (Tatoeba #188151, small_snow, CC BY 2.0 FR)"
+    "Do you have a part-time job? (Tatoeba #188151, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いけん",
     "iken",
     "ý kiến",
     "同じ意見です。",
-    "Đọc: おなじいけんです。 · I agree. (Tatoeba #774830, marloncori, CC BY 2.0 FR)"
+    "I agree. (Tatoeba #774830, marloncori, CC BY 2.0 FR)"
    ],
    [
     "こうつう",
@@ -6285,7 +6285,7 @@ window.SENTENCES = {
     "dezain",
     "thiết kế",
     "彼がその車をデザインした。",
-    "Đọc: かれがそのくるまをデザインした。 · He designed the car. (Tatoeba #1168359, bunbuku, CC BY 2.0 FR)"
+    "He designed the car. (Tatoeba #1168359, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ゆめ",
@@ -6299,7 +6299,7 @@ window.SENTENCES = {
     "tensai",
     "thiên tài",
     "私、天才かも！",
-    "Đọc: わたし、てんさいかも！ · I might be a genius. (Tatoeba #12095501, small_snow, CC BY 2.0 FR)"
+    "I might be a genius. (Tatoeba #12095501, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はなし",
@@ -6320,7 +6320,7 @@ window.SENTENCES = {
     "saikin",
     "gần đây",
     "最近どう？",
-    "Đọc: さいきんどう？ · How have you been recently? (Tatoeba #3859916, tommy_san, CC BY 2.0 FR)"
+    "How have you been recently? (Tatoeba #3859916, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "ひさしぶりですね。",
@@ -6404,14 +6404,14 @@ window.SENTENCES = {
     "jidousha",
     "ô tô",
     "これは私の自動車です。",
-    "Đọc: これはわたしのじどうしゃです。 · This is my car. (Tatoeba #4659110, anhgosho, CC BY 2.0 FR)"
+    "This is my car. (Tatoeba #4659110, anhgosho, CC BY 2.0 FR)"
    ],
    [
     "ぶっか",
     "bukka",
     "vật giá",
     "物価がとても高い国です。",
-    "Đọc: ぶっかがとてもたかいくにです。 · It's a very expensive country. (Tatoeba #13885230, small_snow, CC BY 2.0 FR)"
+    "It's a very expensive country. (Tatoeba #13885230, small_snow, CC BY 2.0 FR)"
    ],
    [
     "つき",
@@ -6432,7 +6432,7 @@ window.SENTENCES = {
     "sonna ni",
     "đến mức đó (đi với phủ định)",
     "何がそんなに忙しいの？",
-    "Đọc: なんがそんなにいそがしいの？ · How come you're so busy? (Tatoeba #3552525, tommy_san, CC BY 2.0 FR)"
+    "How come you're so busy? (Tatoeba #3552525, tommy_san, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -6520,7 +6520,7 @@ window.SENTENCES = {
     "kooto",
     "áo khoác",
     "この新しいコート、どう？",
-    "Đọc: このあたらしいコート、どう？ · What do you think of my new coat? (Tatoeba #221048, Blanka_Meduzo, CC BY 2.0 FR)"
+    "What do you think of my new coat? (Tatoeba #221048, Blanka_Meduzo, CC BY 2.0 FR)"
    ],
    [
     "スーツ",
@@ -6534,14 +6534,14 @@ window.SENTENCES = {
     "boushi",
     "mũ",
     "帽子、返して。",
-    "Đọc: ぼうし、かえして。 · Give me back my hat. (Tatoeba #10516099, small_snow, CC BY 2.0 FR)"
+    "Give me back my hat. (Tatoeba #10516099, small_snow, CC BY 2.0 FR)"
    ],
    [
     "めがね",
     "megane",
     "kính",
     "私の眼鏡はどこ？",
-    "Đọc: わたしのめがねはどこ？ · Where are my glasses? (Tatoeba #163890, bunbuku, CC BY 2.0 FR)"
+    "Where are my glasses? (Tatoeba #163890, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ふとん",
@@ -6569,28 +6569,28 @@ window.SENTENCES = {
     "bentou",
     "hộp cơm",
     "私は毎日昼に弁当を食べます。",
-    "Đọc: わたしはまいにちひるにべんとうをたべます。 · I eat lunch every day at noon. (Tatoeba #1483518, marshmallowcat, CC BY 2.0 FR)"
+    "I eat lunch every day at noon. (Tatoeba #1483518, marshmallowcat, CC BY 2.0 FR)"
    ],
    [
     "ロボット",
     "robotto",
     "người máy",
     "ロボットは好きですか。",
-    "Đọc: ロボットはすきですか。 · Do you like robots? (Tatoeba #2125746, bunbuku, CC BY 2.0 FR)"
+    "Do you like robots? (Tatoeba #2125746, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "パリ",
     "pari",
     "Paris",
     "彼はパリへ旅行した。",
-    "Đọc: かれはパリへりょこうした。 · He made a journey to Paris. (Tatoeba #111243, bunbuku, CC BY 2.0 FR)"
+    "He made a journey to Paris. (Tatoeba #111243, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きます（シャツを）",
     "kimasu",
     "mặc (áo)",
     "着物は着ますか。",
-    "Đọc: きものはきますか。 · Do you wear a kimono? (Tatoeba #126595, bunbuku, CC BY 2.0 FR)"
+    "Do you wear a kimono? (Tatoeba #126595, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "はきます（くつ・ズボンを）",
@@ -6625,7 +6625,7 @@ window.SENTENCES = {
     "kochira",
     "đây (người, phía này, lịch sự)",
     "こちらは母です。",
-    "Đọc: こちらはははです。 · This is my mother. (Tatoeba #373214, kotobaboke, CC BY 2.0 FR)"
+    "This is my mother. (Tatoeba #373214, kotobaboke, CC BY 2.0 FR)"
    ],
    [
     "やちん",
@@ -6646,14 +6646,14 @@ window.SENTENCES = {
     "[o]bentou",
     "hộp cơm",
     "私は毎日昼に弁当を食べます。",
-    "Đọc: わたしはまいにちひるにべんとうをたべます。 · I eat lunch every day at noon. (Tatoeba #1483518, marshmallowcat, CC BY 2.0 FR)"
+    "I eat lunch every day at noon. (Tatoeba #1483518, marshmallowcat, CC BY 2.0 FR)"
    ],
    [
     "ロボット",
     "robotto",
     "người máy",
     "ロボットは好きですか。",
-    "Đọc: ロボットはすきですか。 · Do you like robots? (Tatoeba #2125746, bunbuku, CC BY 2.0 FR)"
+    "Do you like robots? (Tatoeba #2125746, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ユーモア",
@@ -6667,7 +6667,7 @@ window.SENTENCES = {
     "tsugou",
     "sự thuận tiện (つごうが いい／わるい)",
     "どこが都合がいい？",
-    "Đọc: どこがつごうがいい？ · Where's convenient for you? (Tatoeba #201006, bunbuku, CC BY 2.0 FR)"
+    "Where's convenient for you? (Tatoeba #201006, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おさがしですか。",
@@ -6688,7 +6688,7 @@ window.SENTENCES = {
     "pari",
     "Paris",
     "彼はパリへ旅行した。",
-    "Đọc: かれはパリへりょこうした。 · He made a journey to Paris. (Tatoeba #111243, bunbuku, CC BY 2.0 FR)"
+    "He made a journey to Paris. (Tatoeba #111243, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ばんりの ちょうじょう",
@@ -6797,7 +6797,7 @@ window.SENTENCES = {
     "shingou",
     "đèn giao thông",
     "その信号を右ね。",
-    "Đọc: そのしんごうをみぎね。 · Turn right at the light. (Tatoeba #9518574, small_snow, CC BY 2.0 FR)"
+    "Turn right at the light. (Tatoeba #9518574, small_snow, CC BY 2.0 FR)"
    ],
    [
     "こうさてん",
@@ -6825,7 +6825,7 @@ window.SENTENCES = {
     "oyu",
     "nước nóng",
     "お湯が出ません。",
-    "Đọc: おゆがでません。 · The hot water isn't running. (Tatoeba #226801, Ianagisacos, CC BY 2.0 FR)"
+    "The hot water isn't running. (Tatoeba #226801, Ianagisacos, CC BY 2.0 FR)"
    ],
    [
     "きかい",
@@ -6902,7 +6902,7 @@ window.SENTENCES = {
     "massugu",
     "thẳng",
     "まっすぐ前を見てください。",
-    "Đọc: まっすぐまえをみてください。 · Look forward, please. (Tatoeba #195363, bunbuku, CC BY 2.0 FR)"
+    "Look forward, please. (Tatoeba #195363, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "［お］ゆ",
@@ -6916,14 +6916,14 @@ window.SENTENCES = {
     "saizu",
     "cỡ, kích cỡ",
     "靴のサイズはいくつ？",
-    "Đọc: くつのサイズはいくつ？ · What's your shoe size? (Tatoeba #10675609, bunbuku, CC BY 2.0 FR)"
+    "What's your shoe size? (Tatoeba #10675609, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "こしょう",
     "koshou",
     "hỏng hóc (こしょうします)",
     "テレビが故障した。",
-    "Đọc: テレビがこしょうした。 · My TV has broken down. (Tatoeba #202051, KK_kaku_, CC BY 2.0 FR)"
+    "My TV has broken down. (Tatoeba #202051, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "みち",
@@ -6972,7 +6972,7 @@ window.SENTENCES = {
     "sabishii",
     "cô đơn, buồn",
     "寂しいの？",
-    "Đọc: さびしいの？ · Are you lonely? (Tatoeba #8688914, small_snow, CC BY 2.0 FR)"
+    "Are you lonely? (Tatoeba #8688914, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おと",
@@ -6986,7 +6986,7 @@ window.SENTENCES = {
     "tatemono",
     "toà nhà",
     "高い建物ですね。",
-    "Đọc: たかいたてものですね。 · That is a high building, is it not? (Tatoeba #229710, KK_kaku_, CC BY 2.0 FR)"
+    "That is a high building, is it not? (Tatoeba #229710, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "なんかいも",
@@ -7085,14 +7085,14 @@ window.SENTENCES = {
     "okashi",
     "bánh kẹo",
     "このお菓子は甘いです。",
-    "Đọc: このおかしはあまいです。 · This candy is sweet. (Tatoeba #11038989, small_snow, CC BY 2.0 FR)"
+    "This candy is sweet. (Tatoeba #11038989, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひっこし",
     "hikkoshi",
     "việc chuyển nhà",
     "彼は引っ越した。",
-    "Đọc: かれはひっこした。 · He moved. (Tatoeba #13428431, demiurgastel, CC BY 2.0 FR)"
+    "He moved. (Tatoeba #13428431, demiurgastel, CC BY 2.0 FR)"
    ],
    [
     "ホームステイ",
@@ -7127,14 +7127,14 @@ window.SENTENCES = {
     "kuremasu",
     "cho (tôi, người trong nhóm tôi)",
     "案内してくれますか。",
-    "Đọc: あんないしてくれますか。 · Show me the way, will you? (Tatoeba #191238, small_snow, CC BY 2.0 FR)"
+    "Show me the way, will you? (Tatoeba #191238, small_snow, CC BY 2.0 FR)"
    ],
    [
     "なおします",
     "naoshimasu",
     "sửa",
     "今から直します。",
-    "Đọc: いまからなおします。 · I'll fix it now. (Tatoeba #2241832, tommy_san, CC BY 2.0 FR)"
+    "I'll fix it now. (Tatoeba #2241832, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "おくります（ひとを）",
@@ -7148,14 +7148,14 @@ window.SENTENCES = {
     "shoukai shimasu",
     "giới thiệu",
     "兄を紹介します。",
-    "Đọc: あにをしょうかいします。 · I'll introduce you to my brother. (Tatoeba #10129180, small_snow, CC BY 2.0 FR)"
+    "I'll introduce you to my brother. (Tatoeba #10129180, small_snow, CC BY 2.0 FR)"
    ],
    [
     "あんないします",
     "annai shimasu",
     "hướng dẫn, dẫn đường",
     "ご案内します。",
-    "Đọc: ごあんないします。 · I'll guide you. (Tatoeba #10570941, small_snow, CC BY 2.0 FR)"
+    "I'll guide you. (Tatoeba #10570941, small_snow, CC BY 2.0 FR)"
    ],
    [
     "せつめいします",
@@ -7169,28 +7169,28 @@ window.SENTENCES = {
     "iremasu",
     "pha (cà phê, trà)",
     "砂糖は入れますか。",
-    "Đọc: さとうはいれますか。 · Would you like some sugar? (Tatoeba #170877, bunbuku, CC BY 2.0 FR)"
+    "Would you like some sugar? (Tatoeba #170877, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "じぶんで",
     "jibun de",
     "tự mình",
     "自分でします。",
-    "Đọc: じぶんでします。 · I will do it myself. (Tatoeba #156296, KK_kaku_, CC BY 2.0 FR)"
+    "I will do it myself. (Tatoeba #156296, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "ぜんぶ",
     "zenbu",
     "tất cả",
     "それで全部？",
-    "Đọc: それでぜんぶ？ · Is that all? (Tatoeba #3507409, arnab, CC BY 2.0 FR)"
+    "Is that all? (Tatoeba #3507409, arnab, CC BY 2.0 FR)"
    ],
    [
     "ほかに",
     "hoka ni",
     "ngoài ra",
     "ほかに欲しい物はありますか？",
-    "Đọc: ほかにほしいものはありますか？ · Is there anything else you want? (Tatoeba #11013767, KK_kaku_, CC BY 2.0 FR)"
+    "Is there anything else you want? (Tatoeba #11013767, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "ははの ひ",
@@ -7218,7 +7218,7 @@ window.SENTENCES = {
     "[o]bentou",
     "hộp cơm",
     "私は毎日昼に弁当を食べます。",
-    "Đọc: わたしはまいにちひるにべんとうをたべます。 · I eat lunch every day at noon. (Tatoeba #1483518, marshmallowcat, CC BY 2.0 FR)"
+    "I eat lunch every day at noon. (Tatoeba #1483518, marshmallowcat, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -7288,7 +7288,7 @@ window.SENTENCES = {
     "inaka",
     "quê, nông thôn",
     "去年の夏、父の田舎に行きました。",
-    "Đọc: きょねんのなつ、ちちのいなかにいきました。 · I visited my father's hometown last summer. (Tatoeba #182223, small_snow, CC BY 2.0 FR)"
+    "I visited my father's hometown last summer. (Tatoeba #182223, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たいしかん",
@@ -7330,7 +7330,7 @@ window.SENTENCES = {
     "inaka",
     "quê, nông thôn",
     "去年の夏、父の田舎に行きました。",
-    "Đọc: きょねんのなつ、ちちのいなかにいきました。 · I visited my father's hometown last summer. (Tatoeba #182223, small_snow, CC BY 2.0 FR)"
+    "I visited my father's hometown last summer. (Tatoeba #182223, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たいしかん",
@@ -7344,28 +7344,28 @@ window.SENTENCES = {
     "zenzen",
     "hoàn toàn không (+ phủ định)",
     "全然問題ないよ！",
-    "Đọc: ぜんぜんもんだいないよ！ · No problem at all! (Tatoeba #9328935, small_snow, CC BY 2.0 FR)"
+    "No problem at all! (Tatoeba #9328935, small_snow, CC BY 2.0 FR)"
    ],
    [
     "もう いちど",
     "mou ichido",
     "một lần nữa",
     "もう一度？",
-    "Đọc: もういちど？ · Again? (Tatoeba #4765273, Doremi391, CC BY 2.0 FR)"
+    "Again? (Tatoeba #4765273, Doremi391, CC BY 2.0 FR)"
    ],
    [
     "しつれいします",
     "shitsurei shimasu",
     "xin phép (khi vào, ra khỏi phòng, cáo từ)",
     "失礼します。",
-    "Đọc: しつれいします。 · May I be excused? (Tatoeba #507553, orzage, CC BY 2.0 FR)"
+    "May I be excused? (Tatoeba #507553, orzage, CC BY 2.0 FR)"
    ],
    [
     "チャンス",
     "chansu",
     "cơ hội",
     "もう一度チャンスをください。",
-    "Đọc: もういちどチャンスをください。 · Please give me another chance. (Tatoeba #9687097, bunbuku, CC BY 2.0 FR)"
+    "Please give me another chance. (Tatoeba #9687097, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "いみ",
@@ -7414,7 +7414,7 @@ window.SENTENCES = {
     "guruupu",
     "nhóm",
     "学生のグループが一緒に歩きます。",
-    "Đọc: がくせいのグループがいっしょにあるきます。 · The group of students all walk together. (Tatoeba #10951072, small_snow, CC BY 2.0 FR)"
+    "The group of students all walk together. (Tatoeba #10951072, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いっぱい のみましょう。",
@@ -7531,7 +7531,7 @@ window.SENTENCES = {
     "gomi",
     "rác",
     "ごみを外に出して。",
-    "Đọc: ごみをそとにだして。 · Take the garbage out. (Tatoeba #4213360, small_snow, CC BY 2.0 FR)"
+    "Take the garbage out. (Tatoeba #4213360, small_snow, CC BY 2.0 FR)"
    ],
    [
     "びん",
@@ -7559,14 +7559,14 @@ window.SENTENCES = {
     "chikoku",
     "việc đi muộn",
     "遅刻したね。",
-    "Đọc: ちこくしたね。 · You are late. (Tatoeba #126684, mookeee, CC BY 2.0 FR)"
+    "You are late. (Tatoeba #126684, mookeee, CC BY 2.0 FR)"
    ],
    [
     "うんどうかい",
     "undoukai",
     "hội thao",
     "もうすぐ運動会があります。",
-    "Đọc: もうすぐうんどうかいがあります。 · There is an athletic meet soon. (Tatoeba #194439, small_snow, CC BY 2.0 FR)"
+    "There is an athletic meet soon. (Tatoeba #194439, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ぼんおどり",
@@ -7622,7 +7622,7 @@ window.SENTENCES = {
     "sanka shimasu",
     "tham gia",
     "会議には参加しますよ。",
-    "Đọc: かいぎにはさんかしますよ。 · I'll attend the meeting. (Tatoeba #10503517, bunbuku, CC BY 2.0 FR)"
+    "I'll attend the meeting. (Tatoeba #10503517, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "もうしこみます",
@@ -7636,7 +7636,7 @@ window.SENTENCES = {
     "renraku shimasu",
     "liên lạc",
     "また連絡します。",
-    "Đọc: またれんらくします。 · We'll be in touch. (Tatoeba #3357837, arnab, CC BY 2.0 FR)"
+    "We'll be in touch. (Tatoeba #3357837, arnab, CC BY 2.0 FR)"
    ],
    [
     "こまります",
@@ -7657,14 +7657,14 @@ window.SENTENCES = {
     "choudo",
     "vừa đúng, vừa mới",
     "ちょうど今は忙しい。",
-    "Đọc: ちょうどいまはいそがしい。 · I'm busy at the moment. (Tatoeba #202918, bunbuku, CC BY 2.0 FR)"
+    "I'm busy at the moment. (Tatoeba #202918, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "よかったら",
     "yokattara",
     "nếu bạn thấy tiện / nếu được",
     "よかったら友達になりませんか？",
-    "Đọc: よかったらともだちになりませんか？ · If it is ok, can you be my friend? (Tatoeba #3710330, tommy_san, CC BY 2.0 FR)"
+    "If it is ok, can you be my friend? (Tatoeba #3710330, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "ひろいます",
@@ -7692,7 +7692,7 @@ window.SENTENCES = {
     "basho",
     "nơi, chỗ",
     "場所教えて。",
-    "Đọc: ばしょおしえて。 · Tell me where it is. (Tatoeba #10906700, small_snow, CC BY 2.0 FR)"
+    "Tell me where it is. (Tatoeba #10906700, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ボランティア",
@@ -7720,7 +7720,7 @@ window.SENTENCES = {
     "kondo",
     "lần tới, lần này",
     "今度はがんばります。",
-    "Đọc: こんどはがんばります。 · I'll try not to disappoint you next time. (Tatoeba #172109, bunbuku, CC BY 2.0 FR)"
+    "I'll try not to disappoint you next time. (Tatoeba #172109, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ずいぶん",
@@ -7755,14 +7755,14 @@ window.SENTENCES = {
     "gasu",
     "ga",
     "ガスは止めた？",
-    "Đọc: ガスはとめた？ · Did you turn off the gas? (Tatoeba #3416687, arnab, CC BY 2.0 FR)"
+    "Did you turn off the gas? (Tatoeba #3416687, arnab, CC BY 2.0 FR)"
    ],
    [
     "こわい",
     "kowai",
     "sợ, đáng sợ",
     "私、怖い！",
-    "Đọc: わたし、こわい！ · I'm scared. (Tatoeba #3488403, arnab, CC BY 2.0 FR)"
+    "I'm scared. (Tatoeba #3488403, arnab, CC BY 2.0 FR)"
    ],
    [
     "つごうが わるい",
@@ -7811,28 +7811,28 @@ window.SENTENCES = {
     "betsu no",
     "khác, riêng",
     "別のが欲しい。",
-    "Đọc: べつのがほしい。 · I want another. (Tatoeba #8817030, small_snow, CC BY 2.0 FR)"
+    "I want another. (Tatoeba #8817030, small_snow, CC BY 2.0 FR)"
    ],
    [
     "みます",
     "mimasu",
     "xem; khám (bệnh)",
     "猫は夢を見ますか？",
-    "Đọc: ねこはゆめをみますか？ · Do cats dream? (Tatoeba #8982983, Shounen, CC BY 2.0 FR)"
+    "Do cats dream? (Tatoeba #8982983, Shounen, CC BY 2.0 FR)"
    ],
    [
     "さいふ",
     "saifu",
     "ví tiền",
     "財布をなくしたの。",
-    "Đọc: さいふをなくしたの。 · I have lost my wallet. (Tatoeba #5069, bunbuku, CC BY 2.0 FR)"
+    "I have lost my wallet. (Tatoeba #5069, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ちがいます",
     "chigaimasu",
     "khác, sai",
     "違いますか？",
-    "Đọc: ちがいますか？ · Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
+    "Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
    ],
    [
     "［お］ゆ",
@@ -7927,7 +7927,7 @@ window.SENTENCES = {
     "hanabi",
     "pháo hoa",
     "花火を見た？",
-    "Đọc: はなびをみた？ · Did you see the fireworks? (Tatoeba #9415265, small_snow, CC BY 2.0 FR)"
+    "Did you see the fireworks? (Tatoeba #9415265, small_snow, CC BY 2.0 FR)"
    ],
    [
     "けしき",
@@ -7955,7 +7955,7 @@ window.SENTENCES = {
     "manshon",
     "chung cư cao cấp",
     "最近、新しいマンションに引っ越しました。",
-    "Đọc: さいきん、あたらしいマンションにひっこしました。 · Recently, I moved to a new apartment. (Tatoeba #11285704, small_snow, CC BY 2.0 FR)"
+    "Recently, I moved to a new apartment. (Tatoeba #11285704, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ドラえもん",
@@ -7969,7 +7969,7 @@ window.SENTENCES = {
     "poketto",
     "túi áo",
     "ポケットを確認して。",
-    "Đọc: ポケットをかくにんして。 · Check your pockets. (Tatoeba #9308415, small_snow, CC BY 2.0 FR)"
+    "Check your pockets. (Tatoeba #9308415, small_snow, CC BY 2.0 FR)"
    ],
    [
     "まんが",
@@ -7990,7 +7990,7 @@ window.SENTENCES = {
     "hashirimasu",
     "chạy",
     "私は走ります。",
-    "Đọc: わたしははしります。 · I run. (Tatoeba #155349, KK_kaku_, CC BY 2.0 FR)"
+    "I run. (Tatoeba #155349, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "できます",
@@ -8004,7 +8004,7 @@ window.SENTENCES = {
     "hirakimasu",
     "mở, tổ chức (lớp, cửa hàng)",
     "ドアが開きます。",
-    "Đọc: ドアがひらきます。 · The door opens. (Tatoeba #8888550, mochico, CC BY 2.0 FR)"
+    "The door opens. (Tatoeba #8888550, mochico, CC BY 2.0 FR)"
    ],
    [
     "どうぐ",
@@ -8018,14 +8018,14 @@ window.SENTENCES = {
     "jiyuu ni",
     "tự do, thoải mái",
     "どうぞ、ご自由にみてください。",
-    "Đọc: どうぞ、ごじゆうにみてください。 · Please go ahead and take a look at your leisure. (Tatoeba #2461914, flavio78, CC BY 2.0 FR)"
+    "Please go ahead and take a look at your leisure. (Tatoeba #2461914, flavio78, CC BY 2.0 FR)"
    ],
    [
     "ほかの",
     "hoka no",
     "khác, ngoài ra",
     "他のものはないの？",
-    "Đọc: ほかのものはないの？ · Isn't there anything else? (Tatoeba #4561554, Kiraness, CC BY 2.0 FR)"
+    "Isn't there anything else? (Tatoeba #4561554, Kiraness, CC BY 2.0 FR)"
    ],
    [
     "なみ",
@@ -8039,42 +8039,42 @@ window.SENTENCES = {
     "kuriiningu",
     "giặt là",
     "クリーニング屋はどこですか？",
-    "Đọc: クリーニングやはどこですか？ · Where is the laundry? (Tatoeba #1700965, mookeee, CC BY 2.0 FR)"
+    "Where is the laundry? (Tatoeba #1700965, mookeee, CC BY 2.0 FR)"
    ],
    [
     "はっきり",
     "hakkiri",
     "rõ ràng",
     "はっきり見えますか？",
-    "Đọc: はっきりみえますか？ · Can you see it clearly? (Tatoeba #13537593, LeviHighway, CC BY 2.0 FR)"
+    "Can you see it clearly? (Tatoeba #13537593, LeviHighway, CC BY 2.0 FR)"
    ],
    [
     "かぐ",
     "kagu",
     "đồ nội thất",
     "家具屋に行きましょう。",
-    "Đọc: かぐやにいきましょう。 · Let's go to the furniture store. (Tatoeba #12484055, Lumi, CC BY 2.0 FR)"
+    "Let's go to the furniture store. (Tatoeba #12484055, Lumi, CC BY 2.0 FR)"
    ],
    [
     "すばらしい",
     "subarashii",
     "tuyệt vời",
     "すばらしい家ですね。",
-    "Đọc: すばらしいいえですね。 · This is a splendid house. (Tatoeba #214567, bunbuku, CC BY 2.0 FR)"
+    "This is a splendid house. (Tatoeba #214567, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "こどもたち",
     "kodomotachi",
     "bọn trẻ",
     "私の子どもたちは動物が大好きです。",
-    "Đọc: わたしのこどもたちはどうぶつがだいすきです。 · My children really like animals. (Tatoeba #163523, Blanka_Meduzo, CC BY 2.0 FR)"
+    "My children really like animals. (Tatoeba #163523, Blanka_Meduzo, CC BY 2.0 FR)"
    ],
    [
     "だいすき［な］",
     "daisuki [na]",
     "rất thích",
     "彼が大好き！",
-    "Đọc: かれがだいすき！ · I really like him! (Tatoeba #119670, bunbuku, CC BY 2.0 FR)"
+    "I really like him! (Tatoeba #119670, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しゅじんこう",
@@ -8088,21 +8088,21 @@ window.SENTENCES = {
     "fushigi [na]",
     "kỳ lạ, huyền bí",
     "不思議ね。",
-    "Đọc: ふしぎね。 · It is strange. (Tatoeba #11571953, small_snow, CC BY 2.0 FR)"
+    "It is strange. (Tatoeba #11571953, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ポケット",
     "poketto",
     "túi (áo, quần)",
     "ポケットを確認して。",
-    "Đọc: ポケットをかくにんして。 · Check your pockets. (Tatoeba #9308415, small_snow, CC BY 2.0 FR)"
+    "Check your pockets. (Tatoeba #9308415, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たとえば",
     "tatoeba",
     "ví dụ như",
     "例えば、英語が好きですか。",
-    "Đọc: たとえば、えいごがすきですか。 · For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
+    "For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
    ],
    [
     "そら",
@@ -8116,21 +8116,21 @@ window.SENTENCES = {
     "tobimasu",
     "bay",
     "ドイツに飛びます。",
-    "Đọc: ドイツにとびます。 · I'll be flying to Germany. (Tatoeba #11286127, small_snow, CC BY 2.0 FR)"
+    "I'll be flying to Germany. (Tatoeba #11286127, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じぶん",
     "jibun",
     "bản thân",
     "自分でします。",
-    "Đọc: じぶんでします。 · I will do it myself. (Tatoeba #156296, KK_kaku_, CC BY 2.0 FR)"
+    "I will do it myself. (Tatoeba #156296, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "しょうらい",
     "shourai",
     "tương lai",
     "将来が心配で。",
-    "Đọc: しょうらいがしんぱいで。 · I worry about my future. (Tatoeba #11161625, small_snow, CC BY 2.0 FR)"
+    "I worry about my future. (Tatoeba #11161625, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ドラえもん",
@@ -8151,14 +8151,14 @@ window.SENTENCES = {
     "daidokoro",
     "bếp",
     "台所はどこ？",
-    "Đọc: だいどころはどこ？ · Where's the kitchen? (Tatoeba #8532899, small_snow, CC BY 2.0 FR)"
+    "Where's the kitchen? (Tatoeba #8532899, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ほとんど",
     "hotondo",
     "hầu như",
     "本はほとんどない。",
-    "Đọc: ほんはほとんどない。 · They have few books. (Tatoeba #81647, bunbuku, CC BY 2.0 FR)"
+    "They have few books. (Tatoeba #81647, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "にちようだいく",
@@ -8179,7 +8179,7 @@ window.SENTENCES = {
     "shinpai [na]",
     "lo lắng",
     "心配ないよ。",
-    "Đọc: しんぱいないよ。 · No need to worry. (Tatoeba #3459218, arnab, CC BY 2.0 FR)"
+    "No need to worry. (Tatoeba #3459218, arnab, CC BY 2.0 FR)"
    ],
    [
     "かた",
@@ -8193,14 +8193,14 @@ window.SENTENCES = {
     "hondana",
     "giá sách",
     "辞書はあそこの本棚にあります。",
-    "Đọc: じしょはあそこのほんだなにあります。 · There's a dictionary on that bookshelf. (Tatoeba #10987705, small_snow, CC BY 2.0 FR)"
+    "There's a dictionary on that bookshelf. (Tatoeba #10987705, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いつか",
     "itsuka",
     "một ngày nào đó",
     "いつか電話してよ。",
-    "Đọc: いつかでんわしてよ。 · Call me sometime. (Tatoeba #228981, small_snow, CC BY 2.0 FR)"
+    "Call me sometime. (Tatoeba #228981, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たてます",
@@ -8221,14 +8221,14 @@ window.SENTENCES = {
     "tsukemasu",
     "gắn, bật",
     "私は毎日日記をつけます。",
-    "Đọc: わたしはまいにちにっきをつけます。 · I keep my diary every day. (Tatoeba #152695, mookeee, CC BY 2.0 FR)"
+    "I keep my diary every day. (Tatoeba #152695, mookeee, CC BY 2.0 FR)"
    ],
    [
     "じどうはんばいき",
     "jidou hanbaiki",
     "máy bán hàng tự động",
     "自動販売機はあそこにあります。",
-    "Đọc: じどうはんばいきはあそこにあります。 · The vending machines are over there. (Tatoeba #150020, mookeee, CC BY 2.0 FR)"
+    "The vending machines are over there. (Tatoeba #150020, mookeee, CC BY 2.0 FR)"
    ],
    [
     "あきはばら",
@@ -8249,7 +8249,7 @@ window.SENTENCES = {
     "robotto",
     "người máy",
     "ロボットは好きですか。",
-    "Đọc: ロボットはすきですか。 · Do you like robots? (Tatoeba #2125746, bunbuku, CC BY 2.0 FR)"
+    "Do you like robots? (Tatoeba #2125746, bunbuku, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -8337,35 +8337,35 @@ window.SENTENCES = {
     "dorama",
     "phim truyền hình",
     "韓国ドラマを見ますか？",
-    "Đọc: かんこくドラマをみますか？ · Do you watch Korean dramas? (Tatoeba #13254158, atitarev, CC BY 2.0 FR)"
+    "Do you watch Korean dramas? (Tatoeba #13254158, atitarev, CC BY 2.0 FR)"
    ],
    [
     "かしゅ",
     "kashu",
     "ca sĩ",
     "歌手なんですか？",
-    "Đọc: かしゅなんですか？ · Are you a singer? (Tatoeba #8728733, bunbuku, CC BY 2.0 FR)"
+    "Are you a singer? (Tatoeba #8728733, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きゅうりょう",
     "kyuuryou",
     "lương",
     "給料はいくら？",
-    "Đọc: きゅうりょうはいくら？ · What is your salary? (Tatoeba #11878994, small_snow, CC BY 2.0 FR)"
+    "What is your salary? (Tatoeba #11878994, small_snow, CC BY 2.0 FR)"
    ],
    [
     "メモ",
     "memo",
     "ghi chú",
     "自分のメモを見た。",
-    "Đọc: じぶんのメモをみた。 · I looked at my notes. (Tatoeba #8584098, small_snow, CC BY 2.0 FR)"
+    "I looked at my notes. (Tatoeba #8584098, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ばんぐみ",
     "bangumi",
     "chương trình TV",
     "いい番組でした。",
-    "Đọc: いいばんぐみでした。 · That was a good show. (Tatoeba #11021695, small_snow, CC BY 2.0 FR)"
+    "That was a good show. (Tatoeba #11021695, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ガム",
@@ -8379,14 +8379,14 @@ window.SENTENCES = {
     "geemu",
     "trò chơi điện tử",
     "ゲームで負けた。",
-    "Đọc: ゲームでまけた。 · I lost the game. (Tatoeba #12696376, small_snow, CC BY 2.0 FR)"
+    "I lost the game. (Tatoeba #12696376, small_snow, CC BY 2.0 FR)"
    ],
    [
     "びよういん",
     "biyouin",
     "tiệm làm tóc",
     "昨日美容院へ行きました。",
-    "Đọc: きのうびよういんへいきました。 · Yesterday I went to the hairdresser's. (Tatoeba #169816, KK_kaku_, CC BY 2.0 FR)"
+    "Yesterday I went to the hairdresser's. (Tatoeba #169816, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "たいいくかん",
@@ -8449,14 +8449,14 @@ window.SENTENCES = {
     "biyouin",
     "tiệm làm tóc",
     "昨日美容院へ行きました。",
-    "Đọc: きのうびよういんへいきました。 · Yesterday I went to the hairdresser's. (Tatoeba #169816, KK_kaku_, CC BY 2.0 FR)"
+    "Yesterday I went to the hairdresser's. (Tatoeba #169816, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "だいどころ",
     "daidokoro",
     "bếp",
     "台所はどこ？",
-    "Đọc: だいどころはどこ？ · Where's the kitchen? (Tatoeba #8532899, small_snow, CC BY 2.0 FR)"
+    "Where's the kitchen? (Tatoeba #8532899, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ガム",
@@ -8470,21 +8470,21 @@ window.SENTENCES = {
     "geemu",
     "trò chơi (điện tử)",
     "ゲームで負けた。",
-    "Đọc: ゲームでまけた。 · I lost the game. (Tatoeba #12696376, small_snow, CC BY 2.0 FR)"
+    "I lost the game. (Tatoeba #12696376, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じぶん",
     "jibun",
     "bản thân",
     "自分でします。",
-    "Đọc: じぶんでします。 · I will do it myself. (Tatoeba #156296, KK_kaku_, CC BY 2.0 FR)"
+    "I will do it myself. (Tatoeba #156296, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "しょうらい",
     "shourai",
     "tương lai",
     "将来が心配で。",
-    "Đọc: しょうらいがしんぱいで。 · I worry about my future. (Tatoeba #11161625, small_snow, CC BY 2.0 FR)"
+    "I worry about my future. (Tatoeba #11161625, small_snow, CC BY 2.0 FR)"
    ],
    [
     "しばらく",
@@ -8498,21 +8498,21 @@ window.SENTENCES = {
     "taitei",
     "thường thường",
     "たいてい歩いて行きます。",
-    "Đọc: たいていあるいていきます。 · I usually walk. (Tatoeba #203916, arnab, CC BY 2.0 FR)"
+    "I usually walk. (Tatoeba #203916, arnab, CC BY 2.0 FR)"
    ],
    [
     "それに",
     "sore ni",
     "hơn nữa",
     "私、それに目がないのよ。",
-    "Đọc: わたし、それにめがないのよ。 · I really do love it. (Tatoeba #8871863, bunbuku, CC BY 2.0 FR)"
+    "I really do love it. (Tatoeba #8871863, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "それで",
     "sorede",
     "vì vậy, thế nên",
     "それで全部？",
-    "Đọc: それでぜんぶ？ · Is that all? (Tatoeba #3507409, arnab, CC BY 2.0 FR)"
+    "Is that all? (Tatoeba #3507409, arnab, CC BY 2.0 FR)"
    ],
    [
     "［ちょっと］おねがいが あるんですが。",
@@ -8533,14 +8533,14 @@ window.SENTENCES = {
     "oshirase",
     "thông báo",
     "お知らせください。",
-    "Đọc: おしらせください。 · Please let us know. (Tatoeba #226882, bunbuku, CC BY 2.0 FR)"
+    "Please let us know. (Tatoeba #226882, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ひにち",
     "hinichi",
     "ngày tháng",
     "日にちはどのくらいかかりますか。",
-    "Đọc: ひにちはどのくらいかかりますか。 · How long will it take? (Tatoeba #122926, mookeee, CC BY 2.0 FR)"
+    "How long will it take? (Tatoeba #122926, mookeee, CC BY 2.0 FR)"
    ],
    [
     "ど",
@@ -8561,7 +8561,7 @@ window.SENTENCES = {
     "muryou",
     "miễn phí",
     "無料です。",
-    "Đọc: むりょうです。 · It's free of charge. (Tatoeba #80876, bunbuku, CC BY 2.0 FR)"
+    "It's free of charge. (Tatoeba #80876, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "さそいます",
@@ -8603,7 +8603,7 @@ window.SENTENCES = {
     "jitsu wa",
     "thật ra là",
     "実は、姉なんです。",
-    "Đọc: じつは、あねなんです。 · Actually, she's my older sister. (Tatoeba #11563505, small_snow, CC BY 2.0 FR)"
+    "Actually, she's my older sister. (Tatoeba #11563505, small_snow, CC BY 2.0 FR)"
    ],
    [
     "うーん",
@@ -8617,21 +8617,21 @@ window.SENTENCES = {
     "sanka shimasu",
     "tham gia",
     "会議には参加しますよ。",
-    "Đọc: かいぎにはさんかしますよ。 · I'll attend the meeting. (Tatoeba #10503517, bunbuku, CC BY 2.0 FR)"
+    "I'll attend the meeting. (Tatoeba #10503517, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ちがいます",
     "chigaimasu",
     "khác, sai",
     "違いますか？",
-    "Đọc: ちがいますか？ · Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
+    "Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
    ],
    [
     "しゅうかん",
     "shuukan",
     "thói quen, tập quán",
     "習慣になりました。",
-    "Đọc: しゅうかんになりました。 · It has become habit. (Tatoeba #11563298, small_snow, CC BY 2.0 FR)"
+    "It has become habit. (Tatoeba #11563298, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ホームステイ",
@@ -8712,7 +8712,7 @@ window.SENTENCES = {
     "saifu",
     "ví tiền",
     "財布をなくしたの。",
-    "Đọc: さいふをなくしたの。 · I have lost my wallet. (Tatoeba #5069, bunbuku, CC BY 2.0 FR)"
+    "I have lost my wallet. (Tatoeba #5069, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "コップ",
@@ -8733,7 +8733,7 @@ window.SENTENCES = {
     "wasuremono",
     "đồ bỏ quên",
     "忘れ物ない？",
-    "Đọc: わすれものない？ · Do you have everything? (Tatoeba #82540, mookeee, CC BY 2.0 FR)"
+    "Do you have everything? (Tatoeba #82540, mookeee, CC BY 2.0 FR)"
    ],
    [
     "ガラス",
@@ -8775,7 +8775,7 @@ window.SENTENCES = {
     "mitsukarimasu",
     "được tìm thấy",
     "きっと見つかりますよ。",
-    "Đọc: きっとみつかりますよ。 · You can't miss it. (Tatoeba #226023, tommy__san, CC BY 2.0 FR)"
+    "You can't miss it. (Tatoeba #226023, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "かぎ",
@@ -8789,7 +8789,7 @@ window.SENTENCES = {
     "wasuremono",
     "đồ bỏ quên",
     "忘れ物ない？",
-    "Đọc: わすれものない？ · Do you have everything? (Tatoeba #82540, mookeee, CC BY 2.0 FR)"
+    "Do you have everything? (Tatoeba #82540, mookeee, CC BY 2.0 FR)"
    ],
    [
     "ほんとうに",
@@ -8803,7 +8803,7 @@ window.SENTENCES = {
     "kono hen",
     "quanh đây",
     "この辺は寒いよ。",
-    "Đọc: このへんはさむいよ。 · It's cold around here. (Tatoeba #9972244, small_snow, CC BY 2.0 FR)"
+    "It's cold around here. (Tatoeba #9972244, small_snow, CC BY 2.0 FR)"
    ],
    [
     "まちがえます",
@@ -8838,7 +8838,7 @@ window.SENTENCES = {
     "shorui",
     "giấy tờ, tài liệu",
     "その書類をもう一度調べた。",
-    "Đọc: そのしょるいをもういちどしらべた。 · We checked the document again. (Tatoeba #209397, bunbuku, CC BY 2.0 FR)"
+    "We checked the document again. (Tatoeba #209397, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "えだ",
@@ -8852,14 +8852,14 @@ window.SENTENCES = {
     "ekiin",
     "nhân viên nhà ga",
     "私は駅員に切符を見せました。",
-    "Đọc: わたしはえきいんにきっぷをみせました。 · I showed the station attendant my ticket. (Tatoeba #10899803, small_snow, CC BY 2.0 FR)"
+    "I showed the station attendant my ticket. (Tatoeba #10899803, small_snow, CC BY 2.0 FR)"
    ],
    [
     "へんじ",
     "henji",
     "câu trả lời (へんじを します)",
     "返事がない。",
-    "Đọc: へんじがない。 · There is no reply. (Tatoeba #10901650, small_snow, CC BY 2.0 FR)"
+    "There is no reply. (Tatoeba #10901650, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おさきに どうぞ。",
@@ -8894,7 +8894,7 @@ window.SENTENCES = {
     "poketto",
     "túi áo",
     "ポケットを確認して。",
-    "Đọc: ポケットをかくにんして。 · Check your pockets. (Tatoeba #9308415, small_snow, CC BY 2.0 FR)"
+    "Check your pockets. (Tatoeba #9308415, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おぼえて いません。",
@@ -8936,7 +8936,7 @@ window.SENTENCES = {
     "jishin",
     "động đất",
     "私は地震が怖い。",
-    "Đọc: わたしはじしんがこわい。 · I'm afraid of earthquakes. (Tatoeba #155126, mookeee, CC BY 2.0 FR)"
+    "I'm afraid of earthquakes. (Tatoeba #155126, mookeee, CC BY 2.0 FR)"
    ],
    [
     "はり",
@@ -8957,7 +8957,7 @@ window.SENTENCES = {
     "ekimae",
     "khu vực trước ga",
     "駅前にいい店があります。",
-    "Đọc: えきまえにいいみせがあります。 · There is a good restaurant in front of the station. (Tatoeba #10987713, small_snow, CC BY 2.0 FR)"
+    "There is a good restaurant in front of the station. (Tatoeba #10987713, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たおれます",
@@ -8978,7 +8978,7 @@ window.SENTENCES = {
     "moemasu",
     "cháy",
     "木は燃えます。",
-    "Đọc: きはもえます。 · Wood burns. (Tatoeba #2080647, bunbuku, CC BY 2.0 FR)"
+    "Wood burns. (Tatoeba #2080647, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "レポーター",
@@ -9112,7 +9112,7 @@ window.SENTENCES = {
     "hondana",
     "giá sách",
     "辞書はあそこの本棚にあります。",
-    "Đọc: じしょはあそこのほんだなにあります。 · There's a dictionary on that bookshelf. (Tatoeba #10987705, small_snow, CC BY 2.0 FR)"
+    "There's a dictionary on that bookshelf. (Tatoeba #10987705, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かべ",
@@ -9126,14 +9126,14 @@ window.SENTENCES = {
     "reizouko",
     "tủ lạnh",
     "冷蔵庫が壊れた。",
-    "Đọc: れいぞうこがこわれた。 · Our fridge broke. (Tatoeba #12462062, small_snow, CC BY 2.0 FR)"
+    "Our fridge broke. (Tatoeba #12462062, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かびん",
     "kabin",
     "bình hoa",
     "彼は花瓶を落とした。",
-    "Đọc: かれはかびんをおとした。 · He dropped a vase. (Tatoeba #109184, bunbuku, CC BY 2.0 FR)"
+    "He dropped a vase. (Tatoeba #109184, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "かがみ",
@@ -9147,14 +9147,14 @@ window.SENTENCES = {
     "ningyou",
     "búp bê",
     "あの人形怖い。",
-    "Đọc: あのにんぎょうこわい。 · That doll is scary. (Tatoeba #6855705, Sonata, CC BY 2.0 FR)"
+    "That doll is scary. (Tatoeba #6855705, Sonata, CC BY 2.0 FR)"
    ],
    [
     "リュック",
     "ryukku",
     "ba lô",
     "私のリュック、とても重いですよ。",
-    "Đọc: わたしのリュック、とてもおもいですよ。 · My backpack is very heavy. (Tatoeba #10630157, small_snow, CC BY 2.0 FR)"
+    "My backpack is very heavy. (Tatoeba #10630157, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かいちゅうでんとう",
@@ -9196,7 +9196,7 @@ window.SENTENCES = {
     "chuusha",
     "đỗ xe, tiêm",
     "どこに駐車できますか。",
-    "Đọc: どこにちゅうしゃできますか。 · Where can I park? (Tatoeba #200917, bunbuku, CC BY 2.0 FR)"
+    "Where can I park? (Tatoeba #200917, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "うえます",
@@ -9238,14 +9238,14 @@ window.SENTENCES = {
     "miitingu",
     "cuộc họp (ngắn)",
     "ミーティングは終わりました。",
-    "Đọc: ミーティングはおわりました。 · The meeting was closed. (Tatoeba #1282980, bunbuku, CC BY 2.0 FR)"
+    "The meeting was closed. (Tatoeba #1282980, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おしらせ",
     "oshirase",
     "thông báo",
     "お知らせください。",
-    "Đọc: おしらせください。 · Please let us know. (Tatoeba #226882, bunbuku, CC BY 2.0 FR)"
+    "Please let us know. (Tatoeba #226882, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ガイドブック",
@@ -9273,7 +9273,7 @@ window.SENTENCES = {
     "ryukku",
     "ba lô",
     "私のリュック、とても重いですよ。",
-    "Đọc: わたしのリュック、とてもおもいですよ。 · My backpack is very heavy. (Tatoeba #10630157, small_snow, CC BY 2.0 FR)"
+    "My backpack is very heavy. (Tatoeba #10630157, small_snow, CC BY 2.0 FR)"
    ],
    [
     "せいかつします",
@@ -9294,7 +9294,7 @@ window.SENTENCES = {
     "marui",
     "tròn",
     "地球は丸い。",
-    "Đọc: ちきゅうはまるい。 · The earth is round. (Tatoeba #126969, bunbuku, CC BY 2.0 FR)"
+    "The earth is round. (Tatoeba #126969, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ゆめを みます",
@@ -9322,7 +9322,7 @@ window.SENTENCES = {
     "suru to",
     "thế là, rồi thì",
     "私がああすると痛い？",
-    "Đọc: わたしがああするといたい？ · Does it hurt when I do that? (Tatoeba #9065795, small_snow, CC BY 2.0 FR)"
+    "Does it hurt when I do that? (Tatoeba #9065795, small_snow, CC BY 2.0 FR)"
    ],
    [
     "めが さめます",
@@ -9350,7 +9350,7 @@ window.SENTENCES = {
     "okosan",
     "con (của người khác)",
     "お子さんはおいくつですか？",
-    "Đọc: おこさんはおいくつですか？ · How old are your children? (Tatoeba #3574891, tommy_san, CC BY 2.0 FR)"
+    "How old are your children? (Tatoeba #3574891, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "あんないしょ",
@@ -9371,7 +9371,7 @@ window.SENTENCES = {
     "kibou",
     "nguyện vọng, mong muốn",
     "あまり希望がない。",
-    "Đọc: あまりきぼうがない。 · There is not much hope. (Tatoeba #230333, small_snow, CC BY 2.0 FR)"
+    "There is not much hope. (Tatoeba #230333, small_snow, CC BY 2.0 FR)"
    ],
    [
     "なにか ごきぼうが ありますか。",
@@ -9434,7 +9434,7 @@ window.SENTENCES = {
     "chikyuu",
     "Trái Đất",
     "地球は丸い。",
-    "Đọc: ちきゅうはまるい。 · The earth is round. (Tatoeba #126969, bunbuku, CC BY 2.0 FR)"
+    "The earth is round. (Tatoeba #126969, bunbuku, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -9519,14 +9519,14 @@ window.SENTENCES = {
     "kekkonshiki",
     "đám cưới",
     "結婚式はいつ？",
-    "Đọc: けっこんしきはいつ？ · When's the wedding? (Tatoeba #10043162, small_snow, CC BY 2.0 FR)"
+    "When's the wedding? (Tatoeba #10043162, small_snow, CC BY 2.0 FR)"
    ],
    [
     "きょうかい",
     "kyoukai",
     "nhà thờ",
     "あれは教会です。",
-    "Đọc: あれはきょうかいです。 · That's a church. (Tatoeba #1706370, marcelostockle, CC BY 2.0 FR)"
+    "That's a church. (Tatoeba #1706370, marcelostockle, CC BY 2.0 FR)"
    ],
    [
     "だいがくいん",
@@ -9540,7 +9540,7 @@ window.SENTENCES = {
     "eigakan",
     "rạp chiếu phim",
     "映画館は駅から近いの？",
-    "Đọc: えいがかんはえきからちかいの？ · Is the movie theater near the station? (Tatoeba #3850777, tommy_san, CC BY 2.0 FR)"
+    "Is the movie theater near the station? (Tatoeba #3850777, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "むら",
@@ -9610,7 +9610,7 @@ window.SENTENCES = {
     "mitsukemasu",
     "tìm thấy",
     "これから見つけます。",
-    "Đọc: これからみつけます。 · I'll find one later. (Tatoeba #218959, KK_kaku_, CC BY 2.0 FR)"
+    "I'll find one later. (Tatoeba #218959, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "もうしこみます",
@@ -9631,14 +9631,14 @@ window.SENTENCES = {
     "renkyuu",
     "kỳ nghỉ liền nhiều ngày",
     "もうすぐで連休です。",
-    "Đọc: もうすぐでれんきゅうです。 · The holidays will be here soon. (Tatoeba #11529749, small_snow, CC BY 2.0 FR)"
+    "The holidays will be here soon. (Tatoeba #11529749, small_snow, CC BY 2.0 FR)"
    ],
    [
     "さくぶん",
     "sakubun",
     "bài văn",
     "先生は私の作文を見てくれた。",
-    "Đọc: せんせいはわたしのさくぶんをみてくれた。 · My teacher looked over my composition. (Tatoeba #141590, KK_kaku_, CC BY 2.0 FR)"
+    "My teacher looked over my composition. (Tatoeba #141590, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "はっぴょう",
@@ -9652,14 +9652,14 @@ window.SENTENCES = {
     "kaeri",
     "lúc về",
     "来週帰ります。",
-    "Đọc: らいしゅうかえります。 · I'm coming back next week. (Tatoeba #1879941, small_snow, CC BY 2.0 FR)"
+    "I'm coming back next week. (Tatoeba #1879941, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おこさん",
     "okosan",
     "con (của người khác)",
     "お子さんはおいくつですか？",
-    "Đọc: おこさんはおいくつですか？ · How old are your children? (Tatoeba #3574891, tommy_san, CC BY 2.0 FR)"
+    "How old are your children? (Tatoeba #3574891, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "－ごう",
@@ -9673,7 +9673,7 @@ window.SENTENCES = {
     "zutto",
     "suốt, liên tục",
     "彼はずっと忙しい。",
-    "Đọc: かれはずっといそがしい。 · He has been busy. (Tatoeba #113377, bunbuku, CC BY 2.0 FR)"
+    "He has been busy. (Tatoeba #113377, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しんこうべ",
@@ -9694,7 +9694,7 @@ window.SENTENCES = {
     "nyuugaku shiken",
     "kỳ thi đầu vào",
     "昨日彼女は入学試験を受けた。",
-    "Đọc: きのうかのじょはにゅうがくしけんをうけた。 · Yesterday she sat for the entrance examination. (Tatoeba #169820, KK_kaku_, CC BY 2.0 FR)"
+    "Yesterday she sat for the entrance examination. (Tatoeba #169820, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "つきに",
@@ -9708,7 +9708,7 @@ window.SENTENCES = {
     "sotsugyou shimasu",
     "tốt nghiệp",
     "今年卒業します。",
-    "Đọc: ことしそつぎょうします。 · I'll graduate this year. (Tatoeba #8619746, small_snow, CC BY 2.0 FR)"
+    "I'll graduate this year. (Tatoeba #8619746, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いや［な］",
@@ -9729,42 +9729,42 @@ window.SENTENCES = {
     "kodomotachi",
     "bọn trẻ",
     "私の子どもたちは動物が大好きです。",
-    "Đọc: わたしのこどもたちはどうぶつがだいすきです。 · My children really like animals. (Tatoeba #163523, Blanka_Meduzo, CC BY 2.0 FR)"
+    "My children really like animals. (Tatoeba #163523, Blanka_Meduzo, CC BY 2.0 FR)"
    ],
    [
     "じゆうに",
     "jiyuu ni",
     "tự do",
     "どうぞ、ご自由にみてください。",
-    "Đọc: どうぞ、ごじゆうにみてください。 · Please go ahead and take a look at your leisure. (Tatoeba #2461914, flavio78, CC BY 2.0 FR)"
+    "Please go ahead and take a look at your leisure. (Tatoeba #2461914, flavio78, CC BY 2.0 FR)"
    ],
    [
     "おきゃく［さん］",
     "okyaku [san]",
     "khách",
     "あの店はお客さんが多い。",
-    "Đọc: あのみせはおきゃくさんがおおい。 · That shop has many customers. (Tatoeba #230538, KK_kaku_, CC BY 2.0 FR)"
+    "That shop has many customers. (Tatoeba #230538, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "だれか",
     "dareka",
     "ai đó",
     "誰か来たよ。",
-    "Đọc: だれかきたよ。 · Someone's at the door. (Tatoeba #10682365, small_snow, CC BY 2.0 FR)"
+    "Someone's at the door. (Tatoeba #10682365, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ふつうの",
     "futsuu no",
     "bình thường",
     "これは普通のこと？",
-    "Đọc: これはふつうのこと？ · Is this normal? (Tatoeba #8693575, bunbuku, CC BY 2.0 FR)"
+    "Is this normal? (Tatoeba #8693575, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "せかいじゅう",
     "sekaijuu",
     "khắp thế giới",
     "彼は世界中を旅行した。",
-    "Đọc: かれはせかいじゅうをりょこうした。 · He traveled all over the world. (Tatoeba #103410, bunbuku, CC BY 2.0 FR)"
+    "He traveled all over the world. (Tatoeba #103410, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "あつまります",
@@ -9778,7 +9778,7 @@ window.SENTENCES = {
     "utsukushii",
     "đẹp (văn chương)",
     "美しいね。",
-    "Đọc: うつくしいね。 · She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
+    "She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
    ],
    [
     "すばらしさ",
@@ -9884,7 +9884,7 @@ window.SENTENCES = {
     "taiyou",
     "mặt trời",
     "太陽はいいね。",
-    "Đọc: たいようはいいね。 · I like the sun. (Tatoeba #10617782, small_snow, CC BY 2.0 FR)"
+    "I like the sun. (Tatoeba #10617782, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ほし",
@@ -9968,7 +9968,7 @@ window.SENTENCES = {
     "undou shimasu",
     "tập thể dục",
     "運動します。",
-    "Đọc: うんどうします。 · I work out. (Tatoeba #2575053, OrangeTart, CC BY 2.0 FR)"
+    "I work out. (Tatoeba #2575053, OrangeTart, CC BY 2.0 FR)"
    ],
    [
     "せいこうします",
@@ -10010,14 +10010,14 @@ window.SENTENCES = {
     "juubun [na]",
     "đủ",
     "十分です。",
-    "Đọc: じゅうぶんです。 · That's enough. (Tatoeba #13563750, kuwasiku, CC BY 2.0 FR)"
+    "That's enough. (Tatoeba #13563750, kuwasiku, CC BY 2.0 FR)"
    ],
    [
     "おかしい",
     "okashii",
     "lạ, buồn cười",
     "何かがおかしい。",
-    "Đọc: なんかがおかしい。 · Something is strange. (Tatoeba #12300727, small_snow, CC BY 2.0 FR)"
+    "Something is strange. (Tatoeba #12300727, small_snow, CC BY 2.0 FR)"
    ],
    [
     "うるさい",
@@ -10031,14 +10031,14 @@ window.SENTENCES = {
     "sensei",
     "bác sĩ (khi gọi bác sĩ)",
     "私も先生です。",
-    "Đọc: わたしもせんせいです。 · I am a teacher, too. (Tatoeba #152190, small_snow, CC BY 2.0 FR)"
+    "I am a teacher, too. (Tatoeba #152190, small_snow, CC BY 2.0 FR)"
    ],
    [
     "こんや",
     "konya",
     "tối nay",
     "今夜は暇です。",
-    "Đọc: こんやはひまです。 · I'm free tonight. (Tatoeba #171122, bunbuku, CC BY 2.0 FR)"
+    "I'm free tonight. (Tatoeba #171122, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ゆうがた",
@@ -10059,14 +10059,14 @@ window.SENTENCES = {
     "osoku",
     "muộn",
     "遅くなります。",
-    "Đọc: おそくなります。 · I'll be late. (Tatoeba #2465471, nihonjin, CC BY 2.0 FR)"
+    "I'll be late. (Tatoeba #2465471, nihonjin, CC BY 2.0 FR)"
    ],
    [
     "ヨーロッパ",
     "yooroppa",
     "châu Âu",
     "冬のヨーロッパは寒い。",
-    "Đọc: ふゆのヨーロッパはさむい。 · Europe is cold in the winter. (Tatoeba #10588030, Sonata, CC BY 2.0 FR)"
+    "Europe is cold in the winter. (Tatoeba #10588030, Sonata, CC BY 2.0 FR)"
    ],
    [
     "げんき",
@@ -10101,14 +10101,14 @@ window.SENTENCES = {
     "hoshiuranai",
     "bói chòm sao",
     "今日は、星占い見た？",
-    "Đọc: きょうは、ほしうらないみた？ · Have you read your horoscope today? (Tatoeba #10899481, small_snow, CC BY 2.0 FR)"
+    "Have you read your horoscope today? (Tatoeba #10899481, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はたらきすぎ",
     "hatarakisugi",
     "làm việc quá sức",
     "働きすぎですよ。",
-    "Đọc: はたらきすぎですよ。 · You work too hard. (Tatoeba #177029, KK_kaku_, CC BY 2.0 FR)"
+    "You work too hard. (Tatoeba #177029, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "こまります",
@@ -10129,7 +10129,7 @@ window.SENTENCES = {
     "renai",
     "chuyện tình yêu",
     "私は恋愛小説が好きです。",
-    "Đọc: わたしはれんあいしょうせつがすきです。 · I like love stories. (Tatoeba #524080, qahwa, CC BY 2.0 FR)"
+    "I like love stories. (Tatoeba #524080, qahwa, CC BY 2.0 FR)"
    ],
    [
     "ラッキーアイテム",
@@ -10143,14 +10143,14 @@ window.SENTENCES = {
     "modorimasu",
     "quay lại",
     "すぐ戻ります。",
-    "Đọc: すぐもどります。 · I will be back soon. (Tatoeba #214752, tommy_san, CC BY 2.0 FR)"
+    "I will be back soon. (Tatoeba #214752, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "しんぱい［な］",
     "shinpai [na]",
     "lo lắng",
     "心配ないよ。",
-    "Đọc: しんぱいないよ。 · No need to worry. (Tatoeba #3459218, arnab, CC BY 2.0 FR)"
+    "No need to worry. (Tatoeba #3459218, arnab, CC BY 2.0 FR)"
    ],
    [
     "つき",
@@ -10178,7 +10178,7 @@ window.SENTENCES = {
     "[o]kanemochi",
     "người giàu",
     "彼女は金持ちです。",
-    "Đọc: かのじょはかねもちです。 · She is a wealthy woman. (Tatoeba #90398, bunbuku, CC BY 2.0 FR)"
+    "She is a wealthy woman. (Tatoeba #90398, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "そら",
@@ -10263,42 +10263,42 @@ window.SENTENCES = {
     "keisatsu",
     "cảnh sát",
     "警察はどこですか。",
-    "Đọc: けいさつはどこですか。 · Where is the police station? (Tatoeba #176215, bunbuku, CC BY 2.0 FR)"
+    "Where is the police station? (Tatoeba #176215, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "いりぐち",
     "iriguchi",
     "lối vào",
     "ここは入口ではありません。",
-    "Đọc: ここはいりぐちではありません。 · This is not the entrance. (Tatoeba #2988140, tommy_san, CC BY 2.0 FR)"
+    "This is not the entrance. (Tatoeba #2988140, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "でぐち",
     "deguchi",
     "lối ra",
     "出口はどこですか？",
-    "Đọc: でぐちはどこですか？ · Where's the exit? (Tatoeba #3549611, tommy_san, CC BY 2.0 FR)"
+    "Where's the exit? (Tatoeba #3549611, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "ひじょうぐち",
     "hijouguchi",
     "cửa thoát hiểm",
     "非常口はどこにありますか。",
-    "Đọc: ひじょうぐちはどこにありますか。 · Where's the emergency exit? (Tatoeba #85758, small_snow, CC BY 2.0 FR)"
+    "Where's the emergency exit? (Tatoeba #85758, small_snow, CC BY 2.0 FR)"
    ],
    [
     "せんたくき",
     "sentakuki",
     "máy giặt",
     "家に洗濯機はある？",
-    "Đọc: いえにせんたくきはある？ · Is there a washing machine in the house? (Tatoeba #8814794, bunbuku, CC BY 2.0 FR)"
+    "Is there a washing machine in the house? (Tatoeba #8814794, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ボール",
     "booru",
     "quả bóng",
     "ボールは丸い。",
-    "Đọc: ボールはまるい。 · Balls are round. (Tatoeba #196476, bunbuku, CC BY 2.0 FR)"
+    "Balls are round. (Tatoeba #196476, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "でんぽう",
@@ -10312,7 +10312,7 @@ window.SENTENCES = {
     "jishin",
     "động đất",
     "私は地震が怖い。",
-    "Đọc: わたしはじしんがこわい。 · I'm afraid of earthquakes. (Tatoeba #155126, mookeee, CC BY 2.0 FR)"
+    "I'm afraid of earthquakes. (Tatoeba #155126, mookeee, CC BY 2.0 FR)"
    ],
    [
     "にげます",
@@ -10347,21 +10347,21 @@ window.SENTENCES = {
     "mamorimasu",
     "tuân thủ, bảo vệ",
     "彼は約束を守ります。",
-    "Đọc: かれはやくそくをまもります。 · He is as good as his word. (Tatoeba #2316970, bunbuku, CC BY 2.0 FR)"
+    "He is as good as his word. (Tatoeba #2316970, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "つたえます",
     "tsutaemasu",
     "truyền đạt, nhắn lại",
     "そう伝えます。",
-    "Đọc: そうつたえます。 · I'll tell him that. (Tatoeba #213766, Take32, CC BY 2.0 FR)"
+    "I'll tell him that. (Tatoeba #213766, Take32, CC BY 2.0 FR)"
    ],
    [
     "もどります",
     "modorimasu",
     "quay lại",
     "すぐ戻ります。",
-    "Đọc: すぐもどります。 · I will be back soon. (Tatoeba #214752, tommy_san, CC BY 2.0 FR)"
+    "I will be back soon. (Tatoeba #214752, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "リサイクルします",
@@ -10375,21 +10375,21 @@ window.SENTENCES = {
     "dame [na]",
     "không được, hỏng",
     "今日はだめです。",
-    "Đọc: きょうはだめです。 · It can't be today. (Tatoeba #7704604, leafjensen, CC BY 2.0 FR)"
+    "It can't be today. (Tatoeba #7704604, leafjensen, CC BY 2.0 FR)"
    ],
    [
     "おなじ",
     "onaji",
     "giống nhau",
     "同じ意見です。",
-    "Đọc: おなじいけんです。 · I agree. (Tatoeba #774830, marloncori, CC BY 2.0 FR)"
+    "I agree. (Tatoeba #774830, marloncori, CC BY 2.0 FR)"
    ],
    [
     "けいさつ",
     "keisatsu",
     "cảnh sát",
     "警察はどこですか。",
-    "Đọc: けいさつはどこですか。 · Where is the police station? (Tatoeba #176215, bunbuku, CC BY 2.0 FR)"
+    "Where is the police station? (Tatoeba #176215, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "せき",
@@ -10403,28 +10403,28 @@ window.SENTENCES = {
     "maaku",
     "ký hiệu, dấu",
     "マークの本はとても面白い。",
-    "Đọc: マークのほんはとてもおもしろい。 · Mark's book is very interesting. (Tatoeba #2064489, bunbuku, CC BY 2.0 FR)"
+    "Mark's book is very interesting. (Tatoeba #2064489, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しめきり",
     "shimekiri",
     "hạn chót",
     "締め切りはいつですか？",
-    "Đọc: しめきりはいつですか？ · When is the deadline? (Tatoeba #11140910, bunbuku, CC BY 2.0 FR)"
+    "When is the deadline? (Tatoeba #11140910, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きそく",
     "kisoku",
     "quy tắc",
     "私は彼女に規則を説明した。",
-    "Đọc: わたしはかのじょにきそくをせつめいした。 · I explained the rules to her. (Tatoeba #1041815, mookeee, CC BY 2.0 FR)"
+    "I explained the rules to her. (Tatoeba #1041815, mookeee, CC BY 2.0 FR)"
    ],
    [
     "きけん",
     "kiken",
     "nguy hiểm",
     "危険なんですか？",
-    "Đọc: きけんなんですか？ · Is it dangerous? (Tatoeba #8825917, bunbuku, CC BY 2.0 FR)"
+    "Is it dangerous? (Tatoeba #8825917, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しようきんし",
@@ -10438,7 +10438,7 @@ window.SENTENCES = {
     "tachiiri kinshi",
     "cấm vào",
     "ここは立入禁止です。",
-    "Đọc: ここはたちいりきんしです。 · This is a restricted area. (Tatoeba #224274, small_snow, CC BY 2.0 FR)"
+    "This is a restricted area. (Tatoeba #224274, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じょこう",
@@ -10452,14 +10452,14 @@ window.SENTENCES = {
     "muryou",
     "miễn phí",
     "無料です。",
-    "Đọc: むりょうです。 · It's free of charge. (Tatoeba #80876, bunbuku, CC BY 2.0 FR)"
+    "It's free of charge. (Tatoeba #80876, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "わりびき",
     "waribiki",
     "giảm giá",
     "学生割引はありますか。",
-    "Đọc: がくせいわりびきはありますか。 · Do you have a student fare? (Tatoeba #184226, tommy_san, CC BY 2.0 FR)"
+    "Do you have a student fare? (Tatoeba #184226, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "のみほうだい",
@@ -10494,28 +10494,28 @@ window.SENTENCES = {
     "chuusha ihan",
     "đỗ xe sai quy định",
     "駐車違反の罰金は高い。",
-    "Đọc: ちゅうしゃいはんのばっきんはたかい。 · Parking fines are very costly. (Tatoeba #126304, small_snow, CC BY 2.0 FR)"
+    "Parking fines are very costly. (Tatoeba #126304, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ばっきん",
     "bakkin",
     "tiền phạt",
     "駐車違反の罰金は高い。",
-    "Đọc: ちゅうしゃいはんのばっきんはたかい。 · Parking fines are very costly. (Tatoeba #126304, small_snow, CC BY 2.0 FR)"
+    "Parking fines are very costly. (Tatoeba #126304, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じしん",
     "jishin",
     "động đất",
     "私は地震が怖い。",
-    "Đọc: わたしはじしんがこわい。 · I'm afraid of earthquakes. (Tatoeba #155126, mookeee, CC BY 2.0 FR)"
+    "I'm afraid of earthquakes. (Tatoeba #155126, mookeee, CC BY 2.0 FR)"
    ],
    [
     "おきます",
     "okimasu",
     "xảy ra (động đất, sự cố)",
     "考えておきます。",
-    "Đọc: かんがえておきます。 · I'll have to let you know. (Tatoeba #173470, bunbuku, CC BY 2.0 FR)"
+    "I'll have to let you know. (Tatoeba #173470, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "たすけあいます",
@@ -10536,14 +10536,14 @@ window.SENTENCES = {
     "kanashii",
     "buồn",
     "悲しいの？",
-    "Đọc: かなしいの？ · Are you sad? (Tatoeba #2120189, bunbuku, CC BY 2.0 FR)"
+    "Are you sad? (Tatoeba #2120189, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "もっと",
     "motto",
     "hơn nữa",
     "もっと欲しい。",
-    "Đọc: もっとほしい。 · I want more. (Tatoeba #7486195, Ninja, CC BY 2.0 FR)"
+    "I want more. (Tatoeba #7486195, Ninja, CC BY 2.0 FR)"
    ],
    [
     "あいさつ",
@@ -10557,14 +10557,14 @@ window.SENTENCES = {
     "aite",
     "đối phương, người đối diện",
     "これは学生相手の店です。",
-    "Đọc: これはがくせいあいてのみせです。 · This is a store that caters specially to students. (Tatoeba #184210, Scott, CC BY 2.0 FR)"
+    "This is a store that caters specially to students. (Tatoeba #184210, Scott, CC BY 2.0 FR)"
    ],
    [
     "きもち",
     "kimochi",
     "cảm xúc",
     "気持ち悪い！",
-    "Đọc: きもちわるい！ · Gross! (Tatoeba #2393230, anankei, CC BY 2.0 FR)"
+    "Gross! (Tatoeba #2393230, anankei, CC BY 2.0 FR)"
    ],
    [
     "あげます",
@@ -10641,7 +10641,7 @@ window.SENTENCES = {
     "dekirudake",
     "cố hết mức có thể",
     "できるだけ早くね。",
-    "Đọc: できるだけはやくね。 · Be as quick as possible. (Tatoeba #11310764, small_snow, CC BY 2.0 FR)"
+    "Be as quick as possible. (Tatoeba #11310764, small_snow, CC BY 2.0 FR)"
    ],
    [
     "みじかく",
@@ -10662,7 +10662,7 @@ window.SENTENCES = {
     "tatoeba",
     "ví dụ",
     "例えば、英語が好きですか。",
-    "Đọc: たとえば、えいごがすきですか。 · For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
+    "For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
    ],
    [
     "キトク",
@@ -10690,14 +10690,14 @@ window.SENTENCES = {
     "rusu",
     "vắng nhà",
     "母は留守です。",
-    "Đọc: はははるすです。 · Mother is away from home. (Tatoeba #82839, bunbuku, CC BY 2.0 FR)"
+    "Mother is away from home. (Tatoeba #82839, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "るすばん",
     "rusuban",
     "trông nhà",
     "留守番しててね。",
-    "Đọc: るすばんしててね。 · Would you look after the place while I'm out? (Tatoeba #78219, mookeee, CC BY 2.0 FR)"
+    "Would you look after the place while I'm out? (Tatoeba #78219, mookeee, CC BY 2.0 FR)"
    ],
    [
     "［お］いわい",
@@ -10820,7 +10820,7 @@ window.SENTENCES = {
     "soosu",
     "nước sốt",
     "ソースは足りてますか？",
-    "Đọc: ソースはたりてますか？ · Is there enough gravy? (Tatoeba #8733064, bunbuku, CC BY 2.0 FR)"
+    "Is there enough gravy? (Tatoeba #8733064, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "たまねぎ",
@@ -10834,7 +10834,7 @@ window.SENTENCES = {
     "nabe",
     "cái nồi",
     "なべ物とはどんなものですか。",
-    "Đọc: なべものとはどんなものですか。 · What are nabemono like? (Tatoeba #199083, mookeee, CC BY 2.0 FR)"
+    "What are nabemono like? (Tatoeba #199083, mookeee, CC BY 2.0 FR)"
    ],
    [
     "どんぶり",
@@ -10855,7 +10855,7 @@ window.SENTENCES = {
     "oshiro",
     "lâu đài",
     "あれは古いお城です。",
-    "Đọc: あれはふるいおしろです。 · That is an old castle. (Tatoeba #229712, bunbuku, CC BY 2.0 FR)"
+    "That is an old castle. (Tatoeba #229712, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "スポーツクラブ",
@@ -10953,21 +10953,21 @@ window.SENTENCES = {
     "okyaku [san]",
     "khách",
     "あの店はお客さんが多い。",
-    "Đọc: あのみせはおきゃくさんがおおい。 · That shop has many customers. (Tatoeba #230538, KK_kaku_, CC BY 2.0 FR)"
+    "That shop has many customers. (Tatoeba #230538, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "ゆうべ",
     "yuube",
     "tối qua",
     "ゆうべ私に電話くれた？",
-    "Đọc: ゆうべわたしにでんわくれた？ · Did you call me last night? (Tatoeba #79133, bunbuku, CC BY 2.0 FR)"
+    "Did you call me last night? (Tatoeba #79133, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "さっき",
     "sakki",
     "lúc nãy",
     "さっきのメールどういう意味？",
-    "Đọc: さっきのメールどういういみ？ · What did you mean in that email you just sent? (Tatoeba #2313031, tommy_san, CC BY 2.0 FR)"
+    "What did you mean in that email you just sent? (Tatoeba #2313031, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "さどう",
@@ -10988,7 +10988,7 @@ window.SENTENCES = {
     "saki ni",
     "trước",
     "先に寝てていいよ。",
-    "Đọc: さきにねてていいよ。 · You can sleep first. (Tatoeba #141908, small_snow, CC BY 2.0 FR)"
+    "You can sleep first. (Tatoeba #141908, small_snow, CC BY 2.0 FR)"
    ],
    [
     "のせます",
@@ -11009,7 +11009,7 @@ window.SENTENCES = {
     "nigai",
     "đắng",
     "薬は苦い。",
-    "Đọc: くすりはにがい。 · The medicine is bitter. (Tatoeba #11825855, small_snow, CC BY 2.0 FR)"
+    "The medicine is bitter. (Tatoeba #11825855, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おやこどんぶり",
@@ -11023,7 +11023,7 @@ window.SENTENCES = {
     "zairyou",
     "nguyên liệu",
     "材料は何ですか？",
-    "Đọc: ざいりょうはなんですか？ · What are they made of? (Tatoeba #10808962, bunbuku, CC BY 2.0 FR)"
+    "What are they made of? (Tatoeba #10808962, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "たまねぎ",
@@ -11051,7 +11051,7 @@ window.SENTENCES = {
     "nabe",
     "nồi",
     "なべ物とはどんなものですか。",
-    "Đọc: なべものとはどんなものですか。 · What are nabemono like? (Tatoeba #199083, mookeee, CC BY 2.0 FR)"
+    "What are nabemono like? (Tatoeba #199083, mookeee, CC BY 2.0 FR)"
    ],
    [
     "ひ",
@@ -11107,7 +11107,7 @@ window.SENTENCES = {
     "kagu",
     "đồ nội thất",
     "家具屋に行きましょう。",
-    "Đọc: かぐやにいきましょう。 · Let's go to the furniture store. (Tatoeba #12484055, Lumi, CC BY 2.0 FR)"
+    "Let's go to the furniture store. (Tatoeba #12484055, Lumi, CC BY 2.0 FR)"
    ],
    [
     "キー",
@@ -11234,14 +11234,14 @@ window.SENTENCES = {
     "suihanki",
     "nồi cơm điện",
     "炊飯器のスイッチを入れてね。",
-    "Đọc: すいはんきのスイッチをいれてね。 · Turn on the rice cooker, please. (Tatoeba #143618, bunbuku, CC BY 2.0 FR)"
+    "Turn on the rice cooker, please. (Tatoeba #143618, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "カーテン",
     "kaaten",
     "rèm cửa",
     "カーテン閉めて。",
-    "Đọc: カーテンしめて。 · Close the curtain. (Tatoeba #11588302, small_snow, CC BY 2.0 FR)"
+    "Close the curtain. (Tatoeba #11588302, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひも",
@@ -11262,14 +11262,14 @@ window.SENTENCES = {
     "nikkou",
     "Nikko",
     "この夏休みは日光に行きたい。",
-    "Đọc: このなつやすみはにっこうにいきたい。 · We would like to visit Nikko during this summer vacation. (Tatoeba #222852, mookeee, CC BY 2.0 FR)"
+    "We would like to visit Nikko during this summer vacation. (Tatoeba #222852, mookeee, CC BY 2.0 FR)"
    ],
    [
     "アフリカ",
     "afurika",
     "châu Phi",
     "南アフリカは遠い。",
-    "Đọc: みなみアフリカはとおい。 · South Africa is far away. (Tatoeba #640529, arihato, CC BY 2.0 FR)"
+    "South Africa is far away. (Tatoeba #640529, arihato, CC BY 2.0 FR)"
    ],
    [
     "やこうバス",
@@ -11290,7 +11290,7 @@ window.SENTENCES = {
     "haikingu",
     "đi bộ đường dài",
     "私はハイキングに参加した。",
-    "Đọc: わたしはハイキングにさんかした。 · I went hiking with the group. (Tatoeba #159146, bunbuku, CC BY 2.0 FR)"
+    "I went hiking with the group. (Tatoeba #159146, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "こまります",
@@ -11318,14 +11318,14 @@ window.SENTENCES = {
     "tadashii",
     "đúng",
     "私、正しい？",
-    "Đọc: わたし、ただしい？ · Am I right? (Tatoeba #3488251, arnab, CC BY 2.0 FR)"
+    "Am I right? (Tatoeba #3488251, arnab, CC BY 2.0 FR)"
    ],
    [
     "むこう",
     "mukou",
     "phía bên kia",
     "城は川の向こうにある。",
-    "Đọc: しろはかわのむこうにある。 · The castle is across the river. (Tatoeba #146095, bunbuku, CC BY 2.0 FR)"
+    "The castle is across the river. (Tatoeba #146095, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きんじょ",
@@ -11346,14 +11346,14 @@ window.SENTENCES = {
     "kaigai",
     "nước ngoài, hải ngoại",
     "海外に行きたい。",
-    "Đọc: かいがいにいきたい。 · I want to go abroad. (Tatoeba #1200846, bunbuku, CC BY 2.0 FR)"
+    "I want to go abroad. (Tatoeba #1200846, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "やまのぼり",
     "yamanobori",
     "leo núi",
     "私は山登りが好きです。",
-    "Đọc: わたしはやまのぼりがすきです。 · I like climbing mountains. (Tatoeba #156654, tommy_san, CC BY 2.0 FR)"
+    "I like climbing mountains. (Tatoeba #156654, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "れきし",
@@ -11367,14 +11367,14 @@ window.SENTENCES = {
     "kikai",
     "cơ hội",
     "また、次の機会にでも。",
-    "Đọc: また、つぎのきかいにでも。 · May I take a rain check? (Tatoeba #195543, small_snow, CC BY 2.0 FR)"
+    "May I take a rain check? (Tatoeba #195543, small_snow, CC BY 2.0 FR)"
    ],
    [
     "きょか",
     "kyoka",
     "sự cho phép",
     "許可が必要ですか？",
-    "Đọc: きょかがひつようですか？ · Do I need permission? (Tatoeba #11782640, bunbuku, CC BY 2.0 FR)"
+    "Do I need permission? (Tatoeba #11782640, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "まる",
@@ -11416,7 +11416,7 @@ window.SENTENCES = {
     "kaaten",
     "rèm cửa",
     "カーテン閉めて。",
-    "Đọc: カーテンしめて。 · Close the curtain. (Tatoeba #11588302, small_snow, CC BY 2.0 FR)"
+    "Close the curtain. (Tatoeba #11588302, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひも",
@@ -11430,7 +11430,7 @@ window.SENTENCES = {
     "suihanki",
     "nồi cơm điện",
     "炊飯器のスイッチを入れてね。",
-    "Đọc: すいはんきのスイッチをいれてね。 · Turn on the rice cooker, please. (Tatoeba #143618, bunbuku, CC BY 2.0 FR)"
+    "Turn on the rice cooker, please. (Tatoeba #143618, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "は",
@@ -11451,7 +11451,7 @@ window.SENTENCES = {
     "motto",
     "hơn nữa",
     "もっと欲しい。",
-    "Đọc: もっとほしい。 · I want more. (Tatoeba #7486195, Ninja, CC BY 2.0 FR)"
+    "I want more. (Tatoeba #7486195, Ninja, CC BY 2.0 FR)"
    ],
    [
     "これで おわりましょう。",
@@ -11465,7 +11465,7 @@ window.SENTENCES = {
     "afurika",
     "châu Phi",
     "南アフリカは遠い。",
-    "Đọc: みなみアフリカはとおい。 · South Africa is far away. (Tatoeba #640529, arihato, CC BY 2.0 FR)"
+    "South Africa is far away. (Tatoeba #640529, arihato, CC BY 2.0 FR)"
    ],
    [
     "マンガミュージアム",
@@ -11486,7 +11486,7 @@ window.SENTENCES = {
     "sore nara",
     "nếu vậy thì",
     "それなら、なんの問題もないじゃないですか。",
-    "Đọc: それなら、なんのもんだいもないじゃないですか。 · If so, then there's no problem at all, is there? (Tatoeba #518584, nihonjin, CC BY 2.0 FR)"
+    "If so, then there's no problem at all, is there? (Tatoeba #518584, nihonjin, CC BY 2.0 FR)"
    ],
    [
     "やこうバス",
@@ -11549,7 +11549,7 @@ window.SENTENCES = {
     "kankei",
     "mối quan hệ",
     "私には関係ない。",
-    "Đọc: わたしにはかんけいない。 · This doesn't concern me. (Tatoeba #395840, cheeheerow, CC BY 2.0 FR)"
+    "This doesn't concern me. (Tatoeba #395840, cheeheerow, CC BY 2.0 FR)"
    ],
    [
     "なかよく します",
@@ -11563,7 +11563,7 @@ window.SENTENCES = {
     "hitsuyou [na]",
     "cần thiết",
     "何が必要ですか。",
-    "Đọc: なんがひつようですか。 · What do you need? (Tatoeba #187898, bunbuku, CC BY 2.0 FR)"
+    "What do you need? (Tatoeba #187898, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ひろいます",
@@ -11584,7 +11584,7 @@ window.SENTENCES = {
     "mezurashii",
     "hiếm, lạ",
     "ずいぶんと珍しいですね。",
-    "Đọc: ずいぶんとめずらしいですね。 · It's so rare. (Tatoeba #3506563, arnab, CC BY 2.0 FR)"
+    "It's so rare. (Tatoeba #3506563, arnab, CC BY 2.0 FR)"
    ],
    [
     "かた",
@@ -11605,7 +11605,7 @@ window.SENTENCES = {
     "haikingu",
     "đi bộ đường dài",
     "私はハイキングに参加した。",
-    "Đọc: わたしはハイキングにさんかした。 · I went hiking with the group. (Tatoeba #159146, bunbuku, CC BY 2.0 FR)"
+    "I went hiking with the group. (Tatoeba #159146, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "そうさ",
@@ -11619,7 +11619,7 @@ window.SENTENCES = {
     "houhou",
     "phương pháp",
     "方法はありません。",
-    "Đọc: ほうほうはありません。 · There's no way. (Tatoeba #2192113, acbarbosa, CC BY 2.0 FR)"
+    "There's no way. (Tatoeba #2192113, acbarbosa, CC BY 2.0 FR)"
    ],
    [
     "ふた",
@@ -11640,7 +11640,7 @@ window.SENTENCES = {
     "tanoshimi",
     "niềm vui, mong đợi",
     "旅行が楽しみです。",
-    "Đọc: りょこうがたのしみです。 · I am looking forward to the trip. (Tatoeba #152338, KK_kaku_, CC BY 2.0 FR)"
+    "I am looking forward to the trip. (Tatoeba #152338, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "はじめに",
@@ -11735,14 +11735,14 @@ window.SENTENCES = {
     "suiei",
     "bơi lội",
     "水泳は健康によい。",
-    "Đọc: すいえいはけんこうによい。 · Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
+    "Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きしゃ",
     "kisha",
     "tàu hơi nước",
     "あ、汽車が来た。",
-    "Đọc: あ、きしゃがきた。 · Here comes the train. (Tatoeba #234771, Sim5634, CC BY 2.0 FR)"
+    "Here comes the train. (Tatoeba #234771, Sim5634, CC BY 2.0 FR)"
    ],
    [
     "きせん",
@@ -11756,7 +11756,7 @@ window.SENTENCES = {
     "koujou",
     "nhà máy",
     "この村には工場は一つもない。",
-    "Đọc: このむらにはこうじょうはひとつもない。 · There is no factory in this village. (Tatoeba #220682, KK_kaku_, CC BY 2.0 FR)"
+    "There is no factory in this village. (Tatoeba #220682, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "タンゴ",
@@ -11798,7 +11798,7 @@ window.SENTENCES = {
     "uchuu",
     "vũ trụ",
     "宇宙旅行はもはや夢ではない。",
-    "Đọc: うちゅうりょこうはもはやゆめではない。 · Space travel is no longer a dream. (Tatoeba #189859, tommy__san, CC BY 2.0 FR)"
+    "Space travel is no longer a dream. (Tatoeba #189859, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "きょく",
@@ -11826,42 +11826,42 @@ window.SENTENCES = {
     "kanari",
     "khá",
     "かなり寒い。",
-    "Đọc: かなりさむい。 · It's pretty cold. (Tatoeba #226275, arnab, CC BY 2.0 FR)"
+    "It's pretty cold. (Tatoeba #226275, arnab, CC BY 2.0 FR)"
    ],
    [
     "かならず",
     "kanarazu",
     "nhất định",
     "必ずやります。",
-    "Đọc: かならずやります。 · I'll do it by all means. (Tatoeba #85476, Take32, CC BY 2.0 FR)"
+    "I'll do it by all means. (Tatoeba #85476, Take32, CC BY 2.0 FR)"
    ],
    [
     "ぜったいに",
     "zettai ni",
     "tuyệt đối",
     "絶対に無理！",
-    "Đọc: ぜったいにむり！ · When pigs fly! (Tatoeba #11572792, small_snow, CC BY 2.0 FR)"
+    "When pigs fly! (Tatoeba #11572792, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じょうずに",
     "jouzu ni",
     "một cách giỏi",
     "上手に歌えた。",
-    "Đọc: じょうずにうたえた。 · I sang well. (Tatoeba #13028930, small_snow, CC BY 2.0 FR)"
+    "I sang well. (Tatoeba #13028930, small_snow, CC BY 2.0 FR)"
    ],
    [
     "できるだけ",
     "dekirudake",
     "cố hết mức có thể",
     "できるだけ早くね。",
-    "Đọc: できるだけはやくね。 · Be as quick as possible. (Tatoeba #11310764, small_snow, CC BY 2.0 FR)"
+    "Be as quick as possible. (Tatoeba #11310764, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ほとんど",
     "hotondo",
     "hầu như",
     "本はほとんどない。",
-    "Đọc: ほんはほとんどない。 · They have few books. (Tatoeba #81647, bunbuku, CC BY 2.0 FR)"
+    "They have few books. (Tatoeba #81647, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ショパン",
@@ -11882,7 +11882,7 @@ window.SENTENCES = {
     "tokubetsu [na]",
     "đặc biệt",
     "特別に行きたい場所はありますか？",
-    "Đọc: とくべつにいきたいばしょはありますか？ · Is there any place special you want to go? (Tatoeba #8755628, bunbuku, CC BY 2.0 FR)"
+    "Is there any place special you want to go? (Tatoeba #8755628, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "して いらっしゃいます",
@@ -11896,14 +11896,14 @@ window.SENTENCES = {
     "suiei",
     "bơi lội",
     "水泳は健康によい。",
-    "Đọc: すいえいはけんこうによい。 · Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
+    "Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ちがいます",
     "chigaimasu",
     "khác, sai",
     "違いますか？",
-    "Đọc: ちがいますか？ · Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
+    "Isn't that so? (Tatoeba #3496743, arnab, CC BY 2.0 FR)"
    ],
    [
     "つかって いらっしゃるんですね。",
@@ -11924,7 +11924,7 @@ window.SENTENCES = {
     "kimochi",
     "tâm trạng",
     "気持ち悪い！",
-    "Đọc: きもちわるい！ · Gross! (Tatoeba #2393230, anankei, CC BY 2.0 FR)"
+    "Gross! (Tatoeba #2393230, anankei, CC BY 2.0 FR)"
    ],
    [
     "のりもの",
@@ -11945,14 +11945,14 @@ window.SENTENCES = {
     "tooku",
     "nơi xa",
     "遠くに家が見えた。",
-    "Đọc: とおくにいえがみえた。 · I saw a house in the distance. (Tatoeba #188672, bunbuku, CC BY 2.0 FR)"
+    "I saw a house in the distance. (Tatoeba #188672, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "めずらしい",
     "mezurashii",
     "hiếm, lạ",
     "ずいぶんと珍しいですね。",
-    "Đọc: ずいぶんとめずらしいですね。 · It's so rare. (Tatoeba #3506563, arnab, CC BY 2.0 FR)"
+    "It's so rare. (Tatoeba #3506563, arnab, CC BY 2.0 FR)"
    ],
    [
     "はこびます",
@@ -11973,7 +11973,7 @@ window.SENTENCES = {
     "jiyuu ni",
     "tự do",
     "自由になりたい。",
-    "Đọc: じゆうになりたい。 · I want freedom. (Tatoeba #5055280, hiroy, CC BY 2.0 FR)"
+    "I want freedom. (Tatoeba #5055280, hiroy, CC BY 2.0 FR)"
    ],
    [
     "ふとります",
@@ -11994,14 +11994,14 @@ window.SENTENCES = {
     "koujou",
     "nhà máy",
     "この村には工場は一つもない。",
-    "Đọc: このむらにはこうじょうはひとつもない。 · There is no factory in this village. (Tatoeba #220682, KK_kaku_, CC BY 2.0 FR)"
+    "There is no factory in this village. (Tatoeba #220682, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "けんこう",
     "kenkou",
     "sức khoẻ",
     "水泳は健康によい。",
-    "Đọc: すいえいはけんこうによい。 · Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
+    "Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "タンゴ",
@@ -12022,21 +12022,21 @@ window.SENTENCES = {
     "tobimasu",
     "bay",
     "ドイツに飛びます。",
-    "Đọc: ドイツにとびます。 · I'll be flying to Germany. (Tatoeba #11286127, small_snow, CC BY 2.0 FR)"
+    "I'll be flying to Germany. (Tatoeba #11286127, small_snow, CC BY 2.0 FR)"
    ],
    [
     "あんぜん［な］",
     "anzen [na]",
     "an toàn",
     "安全運転してね。",
-    "Đọc: あんぜんうんてんしてね。 · Drive safely. (Tatoeba #485448, bunbuku, CC BY 2.0 FR)"
+    "Drive safely. (Tatoeba #485448, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ちきゅう",
     "chikyuu",
     "Trái Đất",
     "地球は丸い。",
-    "Đọc: ちきゅうはまるい。 · The earth is round. (Tatoeba #126969, bunbuku, CC BY 2.0 FR)"
+    "The earth is round. (Tatoeba #126969, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ライトきょうだい",
@@ -12141,14 +12141,14 @@ window.SENTENCES = {
     "dorobou",
     "kẻ trộm",
     "泥棒が逃げた。",
-    "Đọc: どろぼうがにげた。 · The thief ran away. (Tatoeba #125376, small_snow, CC BY 2.0 FR)"
+    "The thief ran away. (Tatoeba #125376, small_snow, CC BY 2.0 FR)"
    ],
    [
     "けいかん",
     "keikan",
     "cảnh sát viên",
     "警官みたいですね。",
-    "Đọc: けいかんみたいですね。 · You look like a cop. (Tatoeba #3385029, e4zh1nmcz, CC BY 2.0 FR)"
+    "You look like a cop. (Tatoeba #3385029, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "ワールドカップ",
@@ -12176,7 +12176,7 @@ window.SENTENCES = {
     "porutogaru",
     "Bồ Đào Nha",
     "彼女はポルトガル語を話します。",
-    "Đọc: かのじょはポルトガルごをはなします。 · She speaks Portuguese. (Tatoeba #1113446, bunbuku, CC BY 2.0 FR)"
+    "She speaks Portuguese. (Tatoeba #1113446, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "サウジアラビア",
@@ -12225,7 +12225,7 @@ window.SENTENCES = {
     "kagakusha",
     "nhà khoa học",
     "彼は科学者です。",
-    "Đọc: かれはかがくしゃです。 · He is a scientist. (Tatoeba #109217, bunbuku, CC BY 2.0 FR)"
+    "He is a scientist. (Tatoeba #109217, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "むらさきしきぶ",
@@ -12274,7 +12274,7 @@ window.SENTENCES = {
     "tanomimasu",
     "nhờ",
     "私はこの料理を頼みます。",
-    "Đọc: わたしはこのりょうりをたのみます。 · I'll order this dish. (Tatoeba #10903677, small_snow, CC BY 2.0 FR)"
+    "I'll order this dish. (Tatoeba #10903677, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ちゅういします",
@@ -12372,14 +12372,14 @@ window.SENTENCES = {
     "dorobou",
     "kẻ trộm",
     "泥棒が逃げた。",
-    "Đọc: どろぼうがにげた。 · The thief ran away. (Tatoeba #125376, small_snow, CC BY 2.0 FR)"
+    "The thief ran away. (Tatoeba #125376, small_snow, CC BY 2.0 FR)"
    ],
    [
     "けいかん",
     "keikan",
     "cảnh sát",
     "警官みたいですね。",
-    "Đọc: けいかんみたいですね。 · You look like a cop. (Tatoeba #3385029, e4zh1nmcz, CC BY 2.0 FR)"
+    "You look like a cop. (Tatoeba #3385029, e4zh1nmcz, CC BY 2.0 FR)"
    ],
    [
     "－せいき",
@@ -12400,7 +12400,7 @@ window.SENTENCES = {
     "dareka",
     "ai đó",
     "誰か来たよ。",
-    "Đọc: だれかきたよ。 · Someone's at the door. (Tatoeba #10682365, small_snow, CC BY 2.0 FR)"
+    "Someone's at the door. (Tatoeba #10682365, small_snow, CC BY 2.0 FR)"
    ],
    [
     "よかったですね。",
@@ -12449,7 +12449,7 @@ window.SENTENCES = {
     "honmono",
     "đồ thật",
     "本物の花？",
-    "Đọc: ほんもののはな？ · Is the flower real? (Tatoeba #11940212, small_snow, CC BY 2.0 FR)"
+    "Is the flower real? (Tatoeba #11940212, small_snow, CC BY 2.0 FR)"
    ],
    [
     "－キロ",
@@ -12463,14 +12463,14 @@ window.SENTENCES = {
     "utsukushii",
     "đẹp",
     "美しいね。",
-    "Đọc: うつくしいね。 · She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
+    "She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
    ],
    [
     "ごうか［な］",
     "gouka [na]",
     "lộng lẫy",
     "豪華ですね。",
-    "Đọc: ごうかですね。 · It's gorgeous. (Tatoeba #10585415, small_snow, CC BY 2.0 FR)"
+    "It's gorgeous. (Tatoeba #10585415, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ちょうこく",
@@ -12505,14 +12505,14 @@ window.SENTENCES = {
     "nakama",
     "đồng nghiệp, bạn bè cùng nhóm",
     "私も仲間に入れて。",
-    "Đọc: わたしもなかまにいれて。 · Count me in. (Tatoeba #1153163, bunbuku, CC BY 2.0 FR)"
+    "Count me in. (Tatoeba #1153163, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "いっしょうけんめい",
     "isshoukenmei",
     "hết sức mình",
     "彼は一生懸命勉強した。",
-    "Đọc: かれはいっしょうけんめいべんきょうした。 · He studied very hard. (Tatoeba #109923, bunbuku, CC BY 2.0 FR)"
+    "He studied very hard. (Tatoeba #109923, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おこします",
@@ -12568,7 +12568,7 @@ window.SENTENCES = {
     "tochi",
     "đất đai",
     "石の多い土地ですね。",
-    "Đọc: いしのおおいとちですね。 · It's a very rocky soil, isn't it? (Tatoeba #518883, blay_paul, CC BY 2.0 FR)"
+    "It's a very rocky soil, isn't it? (Tatoeba #518883, blay_paul, CC BY 2.0 FR)"
    ],
    [
     "そうおん",
@@ -12674,7 +12674,7 @@ window.SENTENCES = {
     "akachan",
     "em bé",
     "赤ちゃんは大丈夫？",
-    "Đọc: あかちゃんはだいじょうぶ？ · Is the baby OK? (Tatoeba #8714261, bunbuku, CC BY 2.0 FR)"
+    "Is the baby OK? (Tatoeba #8714261, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しょうがっこう",
@@ -12688,7 +12688,7 @@ window.SENTENCES = {
     "chuugakkou",
     "trường trung học cơ sở",
     "父は中学校で英語を教えています。",
-    "Đọc: ちちはちゅうがっこうでえいごをおしえています。 · My father is teaching English in middle school. (Tatoeba #3050905, tommy_san, CC BY 2.0 FR)"
+    "My father is teaching English in middle school. (Tatoeba #3050905, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "かいがん",
@@ -12702,7 +12702,7 @@ window.SENTENCES = {
     "yubiwa",
     "nhẫn",
     "指輪がない。",
-    "Đọc: ゆびわがない。 · My ring is gone. (Tatoeba #10367619, small_snow, CC BY 2.0 FR)"
+    "My ring is gone. (Tatoeba #10367619, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はんこ",
@@ -12716,7 +12716,7 @@ window.SENTENCES = {
     "futago",
     "cặp song sinh",
     "私は双子です。",
-    "Đọc: わたしはふたごです。 · I'm a twin. (Tatoeba #2252498, tommy_san, CC BY 2.0 FR)"
+    "I'm a twin. (Tatoeba #2252498, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "げんばくドーム",
@@ -12765,14 +12765,14 @@ window.SENTENCES = {
     "akachan",
     "em bé",
     "赤ちゃんは大丈夫？",
-    "Đọc: あかちゃんはだいじょうぶ？ · Is the baby OK? (Tatoeba #8714261, bunbuku, CC BY 2.0 FR)"
+    "Is the baby OK? (Tatoeba #8714261, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "えきまえ",
     "ekimae",
     "khu vực trước ga",
     "駅前に銀行があるよ。",
-    "Đọc: えきまえにぎんこうがあるよ。 · There is a bank in front of the station. (Tatoeba #188824, bunbuku, CC BY 2.0 FR)"
+    "There is a bank in front of the station. (Tatoeba #188824, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "かいがん",
@@ -12786,7 +12786,7 @@ window.SENTENCES = {
     "koujou",
     "nhà máy",
     "この村には工場は一つもない。",
-    "Đọc: このむらにはこうじょうはひとつもない。 · There is no factory in this village. (Tatoeba #220682, KK_kaku_, CC BY 2.0 FR)"
+    "There is no factory in this village. (Tatoeba #220682, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "むら",
@@ -12807,28 +12807,28 @@ window.SENTENCES = {
     "yubiwa",
     "nhẫn",
     "指輪がない。",
-    "Đọc: ゆびわがない。 · My ring is gone. (Tatoeba #10367619, small_snow, CC BY 2.0 FR)"
+    "My ring is gone. (Tatoeba #10367619, small_snow, CC BY 2.0 FR)"
    ],
    [
     "でんげん",
     "dengen",
     "nguồn điện",
     "携帯の電源は切りました。",
-    "Đọc: けいたいのでんげんはきりました。 · I turned off my phone. (Tatoeba #11052131, small_snow, CC BY 2.0 FR)"
+    "I turned off my phone. (Tatoeba #11052131, small_snow, CC BY 2.0 FR)"
    ],
    [
     "しゅうかん",
     "shuukan",
     "thói quen, tập quán",
     "習慣になりました。",
-    "Đọc: しゅうかんになりました。 · It has become habit. (Tatoeba #11563298, small_snow, CC BY 2.0 FR)"
+    "It has become habit. (Tatoeba #11563298, small_snow, CC BY 2.0 FR)"
    ],
    [
     "けんこう",
     "kenkou",
     "sức khoẻ",
     "水泳は健康によい。",
-    "Đọc: すいえいはけんこうによい。 · Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
+    "Swimming is good for your health. (Tatoeba #143686, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おととし",
@@ -12870,7 +12870,7 @@ window.SENTENCES = {
     "kichinto",
     "gọn gàng, đàng hoàng",
     "彼は部屋をきちんと整理した。",
-    "Đọc: かれはへやをきちんとせいりした。 · He set things in order in his room. (Tatoeba #100289, bunbuku, CC BY 2.0 FR)"
+    "He set things in order in his room. (Tatoeba #100289, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "せいりします",
@@ -12884,7 +12884,7 @@ window.SENTENCES = {
     "houhou",
     "phương pháp",
     "方法はありません。",
-    "Đọc: ほうほうはありません。 · There's no way. (Tatoeba #2192113, acbarbosa, CC BY 2.0 FR)"
+    "There's no way. (Tatoeba #2192113, acbarbosa, CC BY 2.0 FR)"
    ],
    [
     "－さつ",
@@ -12905,14 +12905,14 @@ window.SENTENCES = {
     "futago",
     "cặp song sinh",
     "私は双子です。",
-    "Đọc: わたしはふたごです。 · I'm a twin. (Tatoeba #2252498, tommy_san, CC BY 2.0 FR)"
+    "I'm a twin. (Tatoeba #2252498, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "しまい",
     "shimai",
     "chị em gái",
     "姉妹はいますか？",
-    "Đọc: しまいはいますか？ · Do you have any sisters? (Tatoeba #168885, KK_kaku_, CC BY 2.0 FR)"
+    "Do you have any sisters? (Tatoeba #168885, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "５ねんせい",
@@ -12933,14 +12933,14 @@ window.SENTENCES = {
     "seikaku",
     "tính cách",
     "彼は性格がよい。",
-    "Đọc: かれはせいかくがよい。 · He has a nice personality. (Tatoeba #103394, bunbuku, CC BY 2.0 FR)"
+    "He has a nice personality. (Tatoeba #103394, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おとなしい",
     "otonashii",
     "hiền lành, trầm lặng",
     "この犬は、おとなしい。",
-    "Đọc: このいぬは、おとなしい。 · This dog is obedient. (Tatoeba #11263436, small_snow, CC BY 2.0 FR)"
+    "This dog is obedient. (Tatoeba #11263436, small_snow, CC BY 2.0 FR)"
    ],
    [
     "やさしい",
@@ -12968,7 +12968,7 @@ window.SENTENCES = {
     "daisuki [na]",
     "rất thích",
     "彼が大好き！",
-    "Đọc: かれがだいすき！ · I really like him! (Tatoeba #119670, bunbuku, CC BY 2.0 FR)"
+    "I really like him! (Tatoeba #119670, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "－てん",
@@ -12996,14 +12996,14 @@ window.SENTENCES = {
     "fushigi [na]",
     "kỳ lạ",
     "不思議ね。",
-    "Đọc: ふしぎね。 · It is strange. (Tatoeba #11571953, small_snow, CC BY 2.0 FR)"
+    "It is strange. (Tatoeba #11571953, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ねんれい",
     "nenrei",
     "tuổi tác",
     "年齢は関係ない。",
-    "Đọc: ねんれいはかんけいない。 · Age is just a number. (Tatoeba #10181518, Sim5634, CC BY 2.0 FR)"
+    "Age is just a number. (Tatoeba #10181518, Sim5634, CC BY 2.0 FR)"
    ],
    [
     "しかた",
@@ -13031,14 +13031,14 @@ window.SENTENCES = {
     "shorui",
     "giấy tờ",
     "その書類をもう一度調べた。",
-    "Đọc: そのしょるいをもういちどしらべた。 · We checked the document again. (Tatoeba #209397, bunbuku, CC BY 2.0 FR)"
+    "We checked the document again. (Tatoeba #209397, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "クラス",
     "kurasu",
     "lớp",
     "新しいクラスはどう？",
-    "Đọc: あたらしいクラスはどう？ · How is your new class? (Tatoeba #3642234, tommy_san, CC BY 2.0 FR)"
+    "How is your new class? (Tatoeba #3642234, tommy_san, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -13112,14 +13112,14 @@ window.SENTENCES = {
     "tsunami",
     "sóng thần",
     "津波が来ますので注意してください。",
-    "Đọc: つなみがきますのでちゅういしてください。 · A tsunami is coming, so please be on the alert. (Tatoeba #789592, arihato, CC BY 2.0 FR)"
+    "A tsunami is coming, so please be on the alert. (Tatoeba #789592, arihato, CC BY 2.0 FR)"
    ],
    [
     "たいふう",
     "taifuu",
     "bão",
     "台風が来てます。",
-    "Đọc: たいふうがきてます。 · A typhoon's coming. (Tatoeba #10227774, small_snow, CC BY 2.0 FR)"
+    "A typhoon's coming. (Tatoeba #10227774, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かみなり",
@@ -13133,14 +13133,14 @@ window.SENTENCES = {
     "kaji",
     "hoả hoạn",
     "冬は火事が多い。",
-    "Đọc: ふゆはかじがおおい。 · We often have fires in winter. (Tatoeba #124353, tommy__san, CC BY 2.0 FR)"
+    "We often have fires in winter. (Tatoeba #124353, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "じこ",
     "jiko",
     "tai nạn",
     "事故にあいました。",
-    "Đọc: じこにあいました。 · I had an accident. (Tatoeba #150868, small_snow, CC BY 2.0 FR)"
+    "I had an accident. (Tatoeba #150868, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おみあい",
@@ -13168,14 +13168,14 @@ window.SENTENCES = {
     "taoru",
     "khăn tắm",
     "タオルを忘れました。",
-    "Đọc: タオルをわすれました。 · I forgot my towel. (Tatoeba #12440075, small_snow, CC BY 2.0 FR)"
+    "I forgot my towel. (Tatoeba #12440075, small_snow, CC BY 2.0 FR)"
    ],
    [
     "せっけん",
     "sekken",
     "xà phòng",
     "せっけんで手を洗いました。",
-    "Đọc: せっけんでてをあらいました。 · I washed my hands with soap. (Tatoeba #10899704, bunbuku, CC BY 2.0 FR)"
+    "I washed my hands with soap. (Tatoeba #10899704, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "トラック",
@@ -13252,21 +13252,21 @@ window.SENTENCES = {
     "fukuzatsu [na]",
     "phức tạp",
     "複雑すぎます！",
-    "Đọc: ふくざつすぎます！ · That's too complicated! (Tatoeba #10287866, small_snow, CC BY 2.0 FR)"
+    "That's too complicated! (Tatoeba #10287866, small_snow, CC BY 2.0 FR)"
    ],
    [
     "じゃま［な］",
     "jama [na]",
     "vướng, cản trở",
     "あなた邪魔よ。",
-    "Đọc: あなたじゃまよ。 · You're in the way. (Tatoeba #10201385, small_snow, CC BY 2.0 FR)"
+    "You're in the way. (Tatoeba #10201385, small_snow, CC BY 2.0 FR)"
    ],
    [
     "きたない",
     "kitanai",
     "bẩn",
     "汚いかな？",
-    "Đọc: きたないかな？ · Is it dirty? (Tatoeba #10967393, small_snow, CC BY 2.0 FR)"
+    "Is it dirty? (Tatoeba #10967393, small_snow, CC BY 2.0 FR)"
    ],
    [
     "しゅしょう",
@@ -13280,7 +13280,7 @@ window.SENTENCES = {
     "haikingu",
     "đi bộ đường dài",
     "私はハイキングに参加した。",
-    "Đọc: わたしはハイキングにさんかした。 · I went hiking with the group. (Tatoeba #159146, bunbuku, CC BY 2.0 FR)"
+    "I went hiking with the group. (Tatoeba #159146, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "［お］みあい",
@@ -13315,7 +13315,7 @@ window.SENTENCES = {
     "-goushitsu",
     "phòng số ~",
     "私の部屋は何号室ですか。",
-    "Đọc: わたしのへやはなんごうしつですか。 · What is my room number? (Tatoeba #162732, bunbuku, CC BY 2.0 FR)"
+    "What is my room number? (Tatoeba #162732, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おおぜい",
@@ -13343,7 +13343,7 @@ window.SENTENCES = {
     "tochuu de",
     "giữa đường",
     "途中で私の車が故障した。",
-    "Đọc: とちゅうでわたしのくるまがこしょうした。 · My car broke down on the way. (Tatoeba #124578, mookeee, CC BY 2.0 FR)"
+    "My car broke down on the way. (Tatoeba #124578, mookeee, CC BY 2.0 FR)"
    ],
    [
     "トラック",
@@ -13357,7 +13357,7 @@ window.SENTENCES = {
     "butsukarimasu",
     "va, đâm",
     "ちょうど日曜日にぶつかりますね。",
-    "Đọc: ちょうどにちようびにぶつかりますね。 · It falls on Sunday. (Tatoeba #202889, small_snow, CC BY 2.0 FR)"
+    "It falls on Sunday. (Tatoeba #202889, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おとな",
@@ -13371,7 +13371,7 @@ window.SENTENCES = {
     "youfuku",
     "quần áo kiểu Tây",
     "デパートで新しい洋服を買いました。",
-    "Đọc: デパートであたらしいようふくをかいました。 · I bought new clothes at the department store. (Tatoeba #10899740, bunbuku, CC BY 2.0 FR)"
+    "I bought new clothes at the department store. (Tatoeba #10899740, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "せいようかします",
@@ -13413,14 +13413,14 @@ window.SENTENCES = {
     "chikoku shimasu",
     "đi muộn",
     "遅刻します。",
-    "Đọc: ちこくします。 · I'll be late. (Tatoeba #2465468, nihonjin, CC BY 2.0 FR)"
+    "I'll be late. (Tatoeba #2465468, nihonjin, CC BY 2.0 FR)"
    ],
    [
     "そうたいします",
     "soutai shimasu",
     "về sớm",
     "熱があるから早退しますね。",
-    "Đọc: ねつがあるからそうたいしますね。 · I have a fever, so I'll leave early. (Tatoeba #11030208, bunbuku, CC BY 2.0 FR)"
+    "I have a fever, so I'll leave early. (Tatoeba #11030208, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "でんわだい",
@@ -13515,7 +13515,7 @@ window.SENTENCES = {
     "tenkiyohou",
     "dự báo thời tiết",
     "天気予報はどうですか？",
-    "Đọc: てんきよほうはどうですか？ · What is the weather forecast? (Tatoeba #13118125, atitarev, CC BY 2.0 FR)"
+    "What is the weather forecast? (Tatoeba #13118125, atitarev, CC BY 2.0 FR)"
    ],
    [
     "ぼうねんかい",
@@ -13536,14 +13536,14 @@ window.SENTENCES = {
     "kontesuto",
     "cuộc thi",
     "彼女はそのコンテストに参加した。",
-    "Đọc: かのじょはそのコンテストにさんかした。 · She took part in the contest. (Tatoeba #92602, tommy__san, CC BY 2.0 FR)"
+    "She took part in the contest. (Tatoeba #92602, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "ズボン",
     "zubon",
     "quần dài",
     "ズボン返してよ。",
-    "Đọc: ズボンかえしてよ。 · Give me back my pants. (Tatoeba #10516098, small_snow, CC BY 2.0 FR)"
+    "Give me back my pants. (Tatoeba #10516098, small_snow, CC BY 2.0 FR)"
    ],
    [
     "オートバイ",
@@ -13564,7 +13564,7 @@ window.SENTENCES = {
     "untenshu",
     "tài xế",
     "運転手がドアを開けた。",
-    "Đọc: うんてんしゅがドアをあけた。 · The driver opened the door. (Tatoeba #12593302, small_snow, CC BY 2.0 FR)"
+    "The driver opened the door. (Tatoeba #12593302, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はんにん",
@@ -13592,7 +13592,7 @@ window.SENTENCES = {
     "nagasaki",
     "Nagasaki",
     "彼は長崎で生まれました。",
-    "Đọc: かれはながさきでうまれました。 · He was born in Nagasaki. (Tatoeba #102053, bunbuku, CC BY 2.0 FR)"
+    "He was born in Nagasaki. (Tatoeba #102053, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "せんだい",
@@ -13648,14 +13648,14 @@ window.SENTENCES = {
     "hitsuyou [na]",
     "cần thiết",
     "何が必要ですか。",
-    "Đọc: なんがひつようですか。 · What do you need? (Tatoeba #187898, bunbuku, CC BY 2.0 FR)"
+    "What do you need? (Tatoeba #187898, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "てんきよほう",
     "tenki yohou",
     "dự báo thời tiết",
     "天気予報はどうですか？",
-    "Đọc: てんきよほうはどうですか？ · What is the weather forecast? (Tatoeba #13118125, atitarev, CC BY 2.0 FR)"
+    "What is the weather forecast? (Tatoeba #13118125, atitarev, CC BY 2.0 FR)"
    ],
    [
     "まちがい",
@@ -13676,14 +13676,14 @@ window.SENTENCES = {
     "zubon",
     "quần dài",
     "ズボン返してよ。",
-    "Đọc: ズボンかえしてよ。 · Give me back my pants. (Tatoeba #10516098, small_snow, CC BY 2.0 FR)"
+    "Give me back my pants. (Tatoeba #10516098, small_snow, CC BY 2.0 FR)"
    ],
    [
     "［お］としより",
     "[o]toshiyori",
     "người già",
     "私の両親はまだ年寄りではない。",
-    "Đọc: わたしのりょうしんはまだとしよりではない。 · My parents aren't old yet. (Tatoeba #162434, mookeee, CC BY 2.0 FR)"
+    "My parents aren't old yet. (Tatoeba #162434, mookeee, CC BY 2.0 FR)"
    ],
    [
     "［－］びん",
@@ -13732,35 +13732,35 @@ window.SENTENCES = {
     "seiseki",
     "thành tích, điểm",
     "彼は学校の成績がいい。",
-    "Đọc: かれはがっこうのせいせきがいい。 · He is doing fine in school. (Tatoeba #108875, Yassan, CC BY 2.0 FR)"
+    "He is doing fine in school. (Tatoeba #108875, Yassan, CC BY 2.0 FR)"
    ],
    [
     "ところで",
     "tokoro de",
     "nhân tiện, à này",
     "ところであなたは今晩暇ですか。",
-    "Đọc: ところであなたはこんばんひまですか。 · By the way, are you free tonight? (Tatoeba #200844, nickyeow, CC BY 2.0 FR)"
+    "By the way, are you free tonight? (Tatoeba #200844, nickyeow, CC BY 2.0 FR)"
    ],
    [
     "いらっしゃいます",
     "irasshaimasu",
     "đến, đi, ở (kính ngữ)",
     "娘さんはいらっしゃいますか？",
-    "Đọc: むすめさんはいらっしゃいますか？ · Do you have a daughter? (Tatoeba #9942972, small_snow, CC BY 2.0 FR)"
+    "Do you have a daughter? (Tatoeba #9942972, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ようす",
     "yousu",
     "tình hình, vẻ ngoài",
     "様子を見て来て。",
-    "Đọc: ようすをみてきて。 · Go check on things. (Tatoeba #11258038, sh5555, CC BY 2.0 FR)"
+    "Go check on things. (Tatoeba #11258038, sh5555, CC BY 2.0 FR)"
    ],
    [
     "じけん",
     "jiken",
     "vụ việc",
     "私はその事件を調べた。",
-    "Đọc: わたしはそのじけんをしらべた。 · I looked into the incident. (Tatoeba #160108, bunbuku, CC BY 2.0 FR)"
+    "I looked into the incident. (Tatoeba #160108, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "つみます",
@@ -13774,7 +13774,7 @@ window.SENTENCES = {
     "untenshu",
     "tài xế",
     "運転手がドアを開けた。",
-    "Đọc: うんてんしゅがドアをあけた。 · The driver opened the door. (Tatoeba #12593302, small_snow, CC BY 2.0 FR)"
+    "The driver opened the door. (Tatoeba #12593302, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はなれた",
@@ -13788,7 +13788,7 @@ window.SENTENCES = {
     "kyuu ni",
     "đột ngột",
     "彼は急にやめた。",
-    "Đọc: かれはきゅうにやめた。 · He quit without notice. (Tatoeba #2250894, bunbuku, CC BY 2.0 FR)"
+    "He quit without notice. (Tatoeba #2250894, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "うごかします",
@@ -13802,7 +13802,7 @@ window.SENTENCES = {
     "isshoukenmei",
     "hết sức mình",
     "彼は一生懸命勉強した。",
-    "Đọc: かれはいっしょうけんめいべんきょうした。 · He studied very hard. (Tatoeba #109923, bunbuku, CC BY 2.0 FR)"
+    "He studied very hard. (Tatoeba #109923, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "はんにん",
@@ -13830,21 +13830,21 @@ window.SENTENCES = {
     "ima demo",
     "đến bây giờ vẫn",
     "今でもまだ悲しい？",
-    "Đọc: いまでもまだかなしい？ · Are you still sad? (Tatoeba #8777776, bunbuku, CC BY 2.0 FR)"
+    "Are you still sad? (Tatoeba #8777776, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きけん［な］",
     "kiken [na]",
     "nguy hiểm",
     "火は危険です。",
-    "Đọc: ひはきけんです。 · Fire is dangerous. (Tatoeba #12202886, small_snow, CC BY 2.0 FR)"
+    "Fire is dangerous. (Tatoeba #12202886, small_snow, CC BY 2.0 FR)"
    ],
    [
     "へんじ",
     "henji",
     "câu trả lời",
     "返事がない。",
-    "Đọc: へんじがない。 · There is no reply. (Tatoeba #10901650, small_snow, CC BY 2.0 FR)"
+    "There is no reply. (Tatoeba #10901650, small_snow, CC BY 2.0 FR)"
    ],
    [
     "もうしこみ",
@@ -13981,7 +13981,7 @@ window.SENTENCES = {
     "omocha",
     "đồ chơi",
     "おもちゃ、直して。",
-    "Đọc: おもちゃ、なおして。 · Fix my toy. (Tatoeba #11875901, small_snow, CC BY 2.0 FR)"
+    "Fix my toy. (Tatoeba #11875901, small_snow, CC BY 2.0 FR)"
    ],
    [
     "えほん",
@@ -14016,14 +14016,14 @@ window.SENTENCES = {
     "kutsushita",
     "tất",
     "私の赤い靴下どこ？",
-    "Đọc: わたしのあかいくつしたどこ？ · Where are my red socks? (Tatoeba #11436376, bunbuku, CC BY 2.0 FR)"
+    "Where are my red socks? (Tatoeba #11436376, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "てぶくろ",
     "tebukuro",
     "găng tay",
     "私の手袋どこ？",
-    "Đọc: わたしのてぶくろどこ？ · Where are my gloves? (Tatoeba #8653978, bunbuku, CC BY 2.0 FR)"
+    "Where are my gloves? (Tatoeba #8653978, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ようちえん",
@@ -14086,7 +14086,7 @@ window.SENTENCES = {
     "kudasaimasu",
     "cho (tôi) (kính ngữ)",
     "はさみを貸してくださいますか。",
-    "Đọc: はさみをかしてくださいますか。 · Can I borrow your scissors? (Tatoeba #198275, tommy_san, CC BY 2.0 FR)"
+    "Can I borrow your scissors? (Tatoeba #198275, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "やります",
@@ -14114,14 +14114,14 @@ window.SENTENCES = {
     "mezurashii",
     "hiếm, lạ",
     "ずいぶんと珍しいですね。",
-    "Đọc: ずいぶんとめずらしいですね。 · It's so rare. (Tatoeba #3506563, arnab, CC BY 2.0 FR)"
+    "It's so rare. (Tatoeba #3506563, arnab, CC BY 2.0 FR)"
    ],
    [
     "おいわい",
     "oiwai",
     "quà chúc mừng",
     "友達の誕生日をみんなでお祝いした。",
-    "Đọc: ともだちのたんじょうびをみんなでおいわいした。 · We all celebrated for our friend's birthday. (Tatoeba #13176269, Gardenia, CC BY 2.0 FR)"
+    "We all celebrated for our friend's birthday. (Tatoeba #13176269, Gardenia, CC BY 2.0 FR)"
    ],
    [
     "おとしだま",
@@ -14135,21 +14135,21 @@ window.SENTENCES = {
     "[o]mimai",
     "thăm bệnh, quà thăm bệnh",
     "息子がときどき私の見舞いにきてくれた。",
-    "Đọc: むすこがときどきわたしのみまいにきてくれた。 · My son came to see me from time to time. (Tatoeba #140204, small_snow, CC BY 2.0 FR)"
+    "My son came to see me from time to time. (Tatoeba #140204, small_snow, CC BY 2.0 FR)"
    ],
    [
     "きょうみ",
     "kyoumi",
     "sự quan tâm",
     "音楽に興味ある？",
-    "Đọc: おんがくにきょうみある？ · Are you interested in music? (Tatoeba #9096671, bunbuku, CC BY 2.0 FR)"
+    "Are you interested in music? (Tatoeba #9096671, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "じょうほう",
     "jouhou",
     "thông tin",
     "この情報は正しいか。",
-    "Đọc: このじょうほうはただしいか。 · Is this information right? (Tatoeba #221079, shanghainese, CC BY 2.0 FR)"
+    "Is this information right? (Tatoeba #221079, shanghainese, CC BY 2.0 FR)"
    ],
    [
     "さる",
@@ -14170,7 +14170,7 @@ window.SENTENCES = {
     "omocha",
     "đồ chơi",
     "おもちゃ、直して。",
-    "Đọc: おもちゃ、なおして。 · Fix my toy. (Tatoeba #11875901, small_snow, CC BY 2.0 FR)"
+    "Fix my toy. (Tatoeba #11875901, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ドライバー",
@@ -14226,14 +14226,14 @@ window.SENTENCES = {
     "futari",
     "hai người, cặp đôi",
     "二人は結婚した。",
-    "Đọc: ふたりはけっこんした。 · They got married. (Tatoeba #123072, mookeee, CC BY 2.0 FR)"
+    "They got married. (Tatoeba #123072, mookeee, CC BY 2.0 FR)"
    ],
    [
     "おたく",
     "otaku",
     "nhà (của người khác)",
     "お宅はどちらですか？",
-    "Đọc: おたくはどちらですか？ · Where is your house? (Tatoeba #3508032, arnab, CC BY 2.0 FR)"
+    "Where is your house? (Tatoeba #3508032, arnab, CC BY 2.0 FR)"
    ],
    [
     "どうぞ おしあわせに。",
@@ -14303,7 +14303,7 @@ window.SENTENCES = {
     "suru to",
     "thế là",
     "私がああすると痛い？",
-    "Đọc: わたしがああするといたい？ · Does it hurt when I do that? (Tatoeba #9065795, small_snow, CC BY 2.0 FR)"
+    "Does it hurt when I do that? (Tatoeba #9065795, small_snow, CC BY 2.0 FR)"
    ],
    [
     "けむり",
@@ -14317,7 +14317,7 @@ window.SENTENCES = {
     "masshiro [na]",
     "trắng tinh",
     "真っ白です。",
-    "Đọc: まっしろです。 · It's really snow white. (Tatoeba #145002, bunbuku, CC BY 2.0 FR)"
+    "It's really snow white. (Tatoeba #145002, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "なかみ",
@@ -14338,7 +14338,7 @@ window.SENTENCES = {
     "yobimasu",
     "gọi, mời",
     "英語ではこの鳥をなんと呼びますか。",
-    "Đọc: えいごではこのとりをなんとよびますか。 · What do you call this bird in English? (Tatoeba #189227, bunbuku, CC BY 2.0 FR)"
+    "What do you call this bird in English? (Tatoeba #189227, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "とりかえます",
@@ -14352,7 +14352,7 @@ window.SENTENCES = {
     "yubiwa",
     "nhẫn",
     "指輪がない。",
-    "Đọc: ゆびわがない。 · My ring is gone. (Tatoeba #10367619, small_snow, CC BY 2.0 FR)"
+    "My ring is gone. (Tatoeba #10367619, small_snow, CC BY 2.0 FR)"
    ],
    [
     "バッグ",
@@ -14366,7 +14366,7 @@ window.SENTENCES = {
     "ototoshi",
     "năm kia",
     "おととし、オーストラリアに引っ越しました。",
-    "Đọc: おととし、オーストラリアにひっこしました。 · I moved to Australia the year before last. (Tatoeba #10901488, small_snow, CC BY 2.0 FR)"
+    "I moved to Australia the year before last. (Tatoeba #10901488, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はあ",
@@ -14401,7 +14401,7 @@ window.SENTENCES = {
     "tasukarimasu",
     "đỡ quá, nhờ có",
     "とても助かります。",
-    "Đọc: とてもたすかります。 · That helps a lot. (Tatoeba #4378691, bunbuku, CC BY 2.0 FR)"
+    "That helps a lot. (Tatoeba #4378691, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "［お］しろ",
@@ -14415,7 +14415,7 @@ window.SENTENCES = {
     "tanoshiku",
     "một cách vui vẻ",
     "楽しくやりましょう。",
-    "Đọc: たのしくやりましょう。 · Let's have some fun. (Tatoeba #184155, small_snow, CC BY 2.0 FR)"
+    "Let's have some fun. (Tatoeba #184155, small_snow, CC BY 2.0 FR)"
    ],
    [
     "さげます",
@@ -14429,7 +14429,7 @@ window.SENTENCES = {
     "oiwai",
     "quà chúc mừng",
     "友達の誕生日をみんなでお祝いした。",
-    "Đọc: ともだちのたんじょうびをみんなでおいわいした。 · We all celebrated for our friend's birthday. (Tatoeba #13176269, Gardenia, CC BY 2.0 FR)"
+    "We all celebrated for our friend's birthday. (Tatoeba #13176269, Gardenia, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -14580,7 +14580,7 @@ window.SENTENCES = {
     "beetooben",
     "Beethoven",
     "ベートーベンのお父さんは、歌手でした。",
-    "Đọc: ベートーベンのおとうさんは、かしゅでした。 · Beethoven's father was a singer. (Tatoeba #12121016, small_snow, CC BY 2.0 FR)"
+    "Beethoven's father was a singer. (Tatoeba #12121016, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ポーランド",
@@ -14657,21 +14657,21 @@ window.SENTENCES = {
     "kodomotachi",
     "bọn trẻ",
     "私の子どもたちは動物が大好きです。",
-    "Đọc: わたしのこどもたちはどうぶつがだいすきです。 · My children really like animals. (Tatoeba #163523, Blanka_Meduzo, CC BY 2.0 FR)"
+    "My children really like animals. (Tatoeba #163523, Blanka_Meduzo, CC BY 2.0 FR)"
    ],
    [
     "しぜん",
     "shizen",
     "thiên nhiên",
     "自然に治りますよ。",
-    "Đọc: しぜんになおりますよ。 · It'll cure itself naturally. (Tatoeba #150103, bunbuku, CC BY 2.0 FR)"
+    "It'll cure itself naturally. (Tatoeba #150103, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "もくてき",
     "mokuteki",
     "mục đích",
     "旅行の目的は何ですか。",
-    "Đọc: りょこうのもくてきはなんですか。 · What's the purpose of your trip? (Tatoeba #78160, mookeee, CC BY 2.0 FR)"
+    "What's the purpose of your trip? (Tatoeba #78160, mookeee, CC BY 2.0 FR)"
    ],
    [
     "ろんぶん",
@@ -14685,7 +14685,7 @@ window.SENTENCES = {
     "tanoshimi",
     "niềm vui, thú vui",
     "旅行が楽しみです。",
-    "Đọc: りょこうがたのしみです。 · I am looking forward to the trip. (Tatoeba #152338, KK_kaku_, CC BY 2.0 FR)"
+    "I am looking forward to the trip. (Tatoeba #152338, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "ミキサー",
@@ -14748,14 +14748,14 @@ window.SENTENCES = {
     "zairyou",
     "nguyên liệu",
     "材料は何ですか？",
-    "Đọc: ざいりょうはなんですか？ · What are they made of? (Tatoeba #10808962, bunbuku, CC BY 2.0 FR)"
+    "What are they made of? (Tatoeba #10808962, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "いっしょうけんめい",
     "isshoukenmei",
     "hết sức mình",
     "彼は一生懸命勉強した。",
-    "Đọc: かれはいっしょうけんめいべんきょうした。 · He studied very hard. (Tatoeba #109923, bunbuku, CC BY 2.0 FR)"
+    "He studied very hard. (Tatoeba #109923, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "なぜ",
@@ -14769,7 +14769,7 @@ window.SENTENCES = {
     "dono kurai",
     "khoảng bao nhiêu",
     "どのくらい高い？",
-    "Đọc: どのくらいたかい？ · How high is it? (Tatoeba #200413, bunbuku, CC BY 2.0 FR)"
+    "How high is it? (Tatoeba #200413, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "こくれん",
@@ -14790,14 +14790,14 @@ window.SENTENCES = {
     "beetooben",
     "Beethoven",
     "ベートーベンのお父さんは、歌手でした。",
-    "Đọc: ベートーベンのおとうさんは、かしゅでした。 · Beethoven's father was a singer. (Tatoeba #12121016, small_snow, CC BY 2.0 FR)"
+    "Beethoven's father was a singer. (Tatoeba #12121016, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はんぶん",
     "hanbun",
     "một nửa",
     "半分よこせ。",
-    "Đọc: はんぶんよこせ。 · Give me half of it. (Tatoeba #121255, tommy__san, CC BY 2.0 FR)"
+    "Give me half of it. (Tatoeba #121255, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "ローン",
@@ -14853,7 +14853,7 @@ window.SENTENCES = {
     "futari",
     "hai người",
     "二人は結婚した。",
-    "Đọc: ふたりはけっこんした。 · They got married. (Tatoeba #123072, mookeee, CC BY 2.0 FR)"
+    "They got married. (Tatoeba #123072, mookeee, CC BY 2.0 FR)"
    ],
    [
     "いし",
@@ -14888,21 +14888,21 @@ window.SENTENCES = {
     "ato",
     "còn lại",
     "あとで電話します。",
-    "Đọc: あとででんわします。 · I'll call you later. (Tatoeba #234305, small_snow, CC BY 2.0 FR)"
+    "I'll call you later. (Tatoeba #234305, small_snow, CC BY 2.0 FR)"
    ],
    [
     "なべ",
     "nabe",
     "nồi",
     "なべ物とはどんなものですか。",
-    "Đọc: なべものとはどんなものですか。 · What are nabemono like? (Tatoeba #199083, mookeee, CC BY 2.0 FR)"
+    "What are nabemono like? (Tatoeba #199083, mookeee, CC BY 2.0 FR)"
    ],
    [
     "カップ",
     "kappu",
     "cốc",
     "カップが割れた。",
-    "Đọc: カップがわれた。 · The cup broke. (Tatoeba #226319, arnab, CC BY 2.0 FR)"
+    "The cup broke. (Tatoeba #226319, arnab, CC BY 2.0 FR)"
    ],
    [
     "また",
@@ -15001,21 +15001,21 @@ window.SENTENCES = {
     "gasorin",
     "xăng",
     "あ！まずい！ガソリンが切れてきた。",
-    "Đọc: あ！まずい！ガソリンがきれてきた。 · Oh, no! We're running out of gas. (Tatoeba #234772, Sim5634, CC BY 2.0 FR)"
+    "Oh, no! We're running out of gas. (Tatoeba #234772, Sim5634, CC BY 2.0 FR)"
    ],
    [
     "パンフレット",
     "panfuretto",
     "tờ rơi, cuốn giới thiệu",
     "こちらのパンフレットは無料です。",
-    "Đọc: こちらのパンフレットはむりょうです。 · This pamphlet is free of charge. (Tatoeba #223295, bunbuku, CC BY 2.0 FR)"
+    "This pamphlet is free of charge. (Tatoeba #223295, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ばら",
     "bara",
     "hoa hồng",
     "庭にはばらがありません。",
-    "Đọc: にわにはばらがありません。 · There are no roses in the garden. (Tatoeba #536773, tomkun01, CC BY 2.0 FR)"
+    "There are no roses in the garden. (Tatoeba #536773, tomkun01, CC BY 2.0 FR)"
    ],
    [
     "ドライブ",
@@ -15029,7 +15029,7 @@ window.SENTENCES = {
     "kaiin",
     "hội viên",
     "私は会員でした。",
-    "Đọc: わたしはかいいんでした。 · I was a member. (Tatoeba #3552071, arnab, CC BY 2.0 FR)"
+    "I was a member. (Tatoeba #3552071, arnab, CC BY 2.0 FR)"
    ],
    [
     "へん［な］",
@@ -15043,7 +15043,7 @@ window.SENTENCES = {
     "shiawase [na]",
     "hạnh phúc",
     "幸せです。",
-    "Đọc: しあわせです。 · I am happy. (Tatoeba #5869869, eirik174, CC BY 2.0 FR)"
+    "I am happy. (Tatoeba #5869869, eirik174, CC BY 2.0 FR)"
    ],
    [
     "らく［な］",
@@ -15057,7 +15057,7 @@ window.SENTENCES = {
     "umai",
     "ngon, giỏi",
     "料理うまいね。",
-    "Đọc: りょうりうまいね。 · You are a good cook, aren't you? (Tatoeba #77955, mookeee, CC BY 2.0 FR)"
+    "You are a good cook, aren't you? (Tatoeba #77955, mookeee, CC BY 2.0 FR)"
    ],
    [
     "まずい",
@@ -15085,7 +15085,7 @@ window.SENTENCES = {
     "gasorin",
     "xăng",
     "あ！まずい！ガソリンが切れてきた。",
-    "Đọc: あ！まずい！ガソリンがきれてきた。 · Oh, no! We're running out of gas. (Tatoeba #234772, Sim5634, CC BY 2.0 FR)"
+    "Oh, no! We're running out of gas. (Tatoeba #234772, Sim5634, CC BY 2.0 FR)"
    ],
    [
     "ひ",
@@ -15099,7 +15099,7 @@ window.SENTENCES = {
     "panfuretto",
     "tờ rơi",
     "こちらのパンフレットは無料です。",
-    "Đọc: こちらのパンフレットはむりょうです。 · This pamphlet is free of charge. (Tatoeba #223295, bunbuku, CC BY 2.0 FR)"
+    "This pamphlet is free of charge. (Tatoeba #223295, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "いまにも",
@@ -15120,7 +15120,7 @@ window.SENTENCES = {
     "bara",
     "hoa hồng",
     "庭にはばらがありません。",
-    "Đọc: にわにはばらがありません。 · There are no roses in the garden. (Tatoeba #536773, tomkun01, CC BY 2.0 FR)"
+    "There are no roses in the garden. (Tatoeba #536773, tomkun01, CC BY 2.0 FR)"
    ],
    [
     "ドライブ",
@@ -15134,7 +15134,7 @@ window.SENTENCES = {
     "riyuu",
     "lý do",
     "理由はいろいろある。",
-    "Đọc: りゆうはいろいろある。 · There are many reasons. (Tatoeba #10908693, SomeHungryBois, CC BY 2.0 FR)"
+    "There are many reasons. (Tatoeba #10908693, SomeHungryBois, CC BY 2.0 FR)"
    ],
    [
     "あやまります",
@@ -15162,14 +15162,14 @@ window.SENTENCES = {
     "sensu",
     "gu, óc thẩm mỹ",
     "彼はユーモアのセンスがある。",
-    "Đọc: かれはユーモアのセンスがある。 · He has a sense of humor. (Tatoeba #2295511, bunbuku, CC BY 2.0 FR)"
+    "He has a sense of humor. (Tatoeba #2295511, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "かいいん",
     "kaiin",
     "hội viên",
     "私は会員でした。",
-    "Đọc: わたしはかいいんでした。 · I was a member. (Tatoeba #3552071, arnab, CC BY 2.0 FR)"
+    "I was a member. (Tatoeba #3552071, arnab, CC BY 2.0 FR)"
    ],
    [
     "てきとう［な］",
@@ -15183,14 +15183,14 @@ window.SENTENCES = {
     "nenrei",
     "tuổi tác",
     "年齢は関係ない。",
-    "Đọc: ねんれいはかんけいない。 · Age is just a number. (Tatoeba #10181518, Sim5634, CC BY 2.0 FR)"
+    "Age is just a number. (Tatoeba #10181518, Sim5634, CC BY 2.0 FR)"
    ],
    [
     "しゅうにゅう",
     "shuunyuu",
     "thu nhập",
     "教師の収入はどれくらいですか。",
-    "Đọc: きょうしのしゅうにゅうはどれくらいですか。 · How much money does a teacher make? (Tatoeba #8606694, bunbuku, CC BY 2.0 FR)"
+    "How much money does a teacher make? (Tatoeba #8606694, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ぴったり",
@@ -15289,14 +15289,14 @@ window.SENTENCES = {
     "kuuki",
     "không khí",
     "月には空気がない。",
-    "Đọc: つきにはくうきがない。 · There is no air on the moon. (Tatoeba #175663, arnab, CC BY 2.0 FR)"
+    "There is no air on the moon. (Tatoeba #175663, arnab, CC BY 2.0 FR)"
    ],
    [
     "わしょく",
     "washoku",
     "món ăn Nhật",
     "和食が好きです。",
-    "Đọc: わしょくがすきです。 · I like Japanese food. (Tatoeba #9360079, small_snow, CC BY 2.0 FR)"
+    "I like Japanese food. (Tatoeba #9360079, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ようしょく",
@@ -15331,7 +15331,7 @@ window.SENTENCES = {
     "sentakumono",
     "đồ giặt",
     "洗濯物入れてきて。",
-    "Đọc: せんたくものいれてきて。 · Bring the laundry in. (Tatoeba #141201, small_snow, CC BY 2.0 FR)"
+    "Bring the laundry in. (Tatoeba #141201, small_snow, CC BY 2.0 FR)"
    ],
    [
     "DVD",
@@ -15345,7 +15345,7 @@ window.SENTENCES = {
     "katto",
     "cắt tóc",
     "それは半分にカットして。",
-    "Đọc: それははんぶんにカットして。 · Cut it in half. (Tatoeba #11961643, bunbuku, CC BY 2.0 FR)"
+    "Cut it in half. (Tatoeba #11961643, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "シャンプー",
@@ -15408,28 +15408,28 @@ window.SENTENCES = {
     "anzen [na]",
     "an toàn",
     "安全運転してね。",
-    "Đọc: あんぜんうんてんしてね。 · Drive safely. (Tatoeba #485448, bunbuku, CC BY 2.0 FR)"
+    "Drive safely. (Tatoeba #485448, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きけん［な］",
     "kiken [na]",
     "nguy hiểm",
     "火は危険です。",
-    "Đọc: ひはきけんです。 · Fire is dangerous. (Tatoeba #12202886, small_snow, CC BY 2.0 FR)"
+    "Fire is dangerous. (Tatoeba #12202886, small_snow, CC BY 2.0 FR)"
    ],
    [
     "あつい",
     "atsui",
     "dày",
     "この本はとても厚い。",
-    "Đọc: このほんはとてもあつい。 · This book is very thick. (Tatoeba #1278238, mandel59, CC BY 2.0 FR)"
+    "This book is very thick. (Tatoeba #1278238, mandel59, CC BY 2.0 FR)"
    ],
    [
     "くうき",
     "kuuki",
     "không khí",
     "月には空気がない。",
-    "Đọc: つきにはくうきがない。 · There is no air on the moon. (Tatoeba #175663, arnab, CC BY 2.0 FR)"
+    "There is no air on the moon. (Tatoeba #175663, arnab, CC BY 2.0 FR)"
    ],
    [
     "なみだ",
@@ -15464,7 +15464,7 @@ window.SENTENCES = {
     "sentakumono",
     "đồ giặt",
     "洗濯物入れてきて。",
-    "Đọc: せんたくものいれてきて。 · Bring the laundry in. (Tatoeba #141201, small_snow, CC BY 2.0 FR)"
+    "Bring the laundry in. (Tatoeba #141201, small_snow, CC BY 2.0 FR)"
    ],
    [
     "DVD",
@@ -15485,7 +15485,7 @@ window.SENTENCES = {
     "katto",
     "cắt tóc",
     "それは半分にカットして。",
-    "Đọc: それははんぶんにカットして。 · Cut it in half. (Tatoeba #11961643, bunbuku, CC BY 2.0 FR)"
+    "Cut it in half. (Tatoeba #11961643, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "シャンプー",
@@ -15555,21 +15555,21 @@ window.SENTENCES = {
     "anshin [na]",
     "yên tâm",
     "安心して。",
-    "Đọc: あんしんして。 · Set your mind at ease. (Tatoeba #11040345, small_snow, CC BY 2.0 FR)"
+    "Set your mind at ease. (Tatoeba #11040345, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ひょうげん",
     "hyougen",
     "cách diễn đạt",
     "自分の気持ちを表現できない。",
-    "Đọc: じぶんのきもちをひょうげんできない。 · I cannot describe my feelings. (Tatoeba #149882, small_snow, CC BY 2.0 FR)"
+    "I cannot describe my feelings. (Tatoeba #149882, small_snow, CC BY 2.0 FR)"
    ],
    [
     "たとえば",
     "tatoeba",
     "ví dụ",
     "例えば、英語が好きですか。",
-    "Đọc: たとえば、えいごがすきですか。 · For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
+    "For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
    ],
    [
     "わかれます",
@@ -15583,7 +15583,7 @@ window.SENTENCES = {
     "korera",
     "những cái này",
     "これらは鳥です。",
-    "Đọc: これらはとりです。 · These are birds. (Tatoeba #749660, gracefully, CC BY 2.0 FR)"
+    "These are birds. (Tatoeba #749660, gracefully, CC BY 2.0 FR)"
    ],
    [
     "えんぎが わるい",
@@ -15597,21 +15597,21 @@ window.SENTENCES = {
     "teinei [na]",
     "lịch sự, cẩn thận",
     "彼女は私に丁寧に頭を下げた。",
-    "Đọc: かのじょはわたしにていねいにあたまをさげた。 · She bowed to me politely. (Tatoeba #89463, small_snow, CC BY 2.0 FR)"
+    "She bowed to me politely. (Tatoeba #89463, small_snow, CC BY 2.0 FR)"
    ],
    [
     "こまかい",
     "komakai",
     "nhỏ, chi tiết",
     "細かいのは必要でない。",
-    "Đọc: こまかいのはひつようでない。 · The details aren't necessary. (Tatoeba #4808818, Chimera, CC BY 2.0 FR)"
+    "The details aren't necessary. (Tatoeba #4808818, Chimera, CC BY 2.0 FR)"
    ],
    [
     "はんぶん",
     "hanbun",
     "một nửa",
     "半分よこせ。",
-    "Đọc: はんぶんよこせ。 · Give me half of it. (Tatoeba #121255, tommy__san, CC BY 2.0 FR)"
+    "Give me half of it. (Tatoeba #121255, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "たんす",
@@ -15625,7 +15625,7 @@ window.SENTENCES = {
     "riyuu",
     "lý do",
     "理由はいろいろある。",
-    "Đọc: りゆうはいろいろある。 · There are many reasons. (Tatoeba #10908693, SomeHungryBois, CC BY 2.0 FR)"
+    "There are many reasons. (Tatoeba #10908693, SomeHungryBois, CC BY 2.0 FR)"
    ]
   ],
   "grammar": [
@@ -15714,14 +15714,14 @@ window.SENTENCES = {
     "ryoushuusho",
     "biên lai",
     "領収書をください。",
-    "Đọc: りょうしゅうしょをください。 · Please give me a receipt. (Tatoeba #13714023, GreySquirrel, CC BY 2.0 FR)"
+    "Please give me a receipt. (Tatoeba #13714023, GreySquirrel, CC BY 2.0 FR)"
    ],
    [
     "キャンプ",
     "kyanpu",
     "cắm trại",
     "これが初めてのキャンプです。",
-    "Đọc: これがはじめてのキャンプです。 · This is my first camping trip. (Tatoeba #11545588, small_snow, CC BY 2.0 FR)"
+    "This is my first camping trip. (Tatoeba #11545588, small_snow, CC BY 2.0 FR)"
    ],
    [
     "うめ",
@@ -15749,7 +15749,7 @@ window.SENTENCES = {
     "okurimono",
     "quà tặng",
     "贈り物があります。",
-    "Đọc: おくりものがあります。 · I have some gifts. (Tatoeba #1323417, bunbuku, CC BY 2.0 FR)"
+    "I have some gifts. (Tatoeba #1323417, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "レバー",
@@ -15763,7 +15763,7 @@ window.SENTENCES = {
     "shinjimasu",
     "tin",
     "彼女はいつでも私を信じます。",
-    "Đọc: かのじょはいつでもわたしをしんじます。 · She always believes me. (Tatoeba #794261, arihato, CC BY 2.0 FR)"
+    "She always believes me. (Tatoeba #794261, arihato, CC BY 2.0 FR)"
    ],
    [
     "キャンセルします",
@@ -15791,14 +15791,14 @@ window.SENTENCES = {
     "ryoushuusho",
     "biên lai",
     "領収書をください。",
-    "Đọc: りょうしゅうしょをください。 · Please give me a receipt. (Tatoeba #13714023, GreySquirrel, CC BY 2.0 FR)"
+    "Please give me a receipt. (Tatoeba #13714023, GreySquirrel, CC BY 2.0 FR)"
    ],
    [
     "キャンプ",
     "kyanpu",
     "cắm trại",
     "これが初めてのキャンプです。",
-    "Đọc: これがはじめてのキャンプです。 · This is my first camping trip. (Tatoeba #11545588, small_snow, CC BY 2.0 FR)"
+    "This is my first camping trip. (Tatoeba #11545588, small_snow, CC BY 2.0 FR)"
    ],
    [
     "ちゅうし",
@@ -15826,7 +15826,7 @@ window.SENTENCES = {
     "kyuu ni",
     "đột ngột",
     "彼は急にやめた。",
-    "Đọc: かれはきゅうにやめた。 · He quit without notice. (Tatoeba #2250894, bunbuku, CC BY 2.0 FR)"
+    "He quit without notice. (Tatoeba #2250894, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "むりに",
@@ -15875,14 +15875,14 @@ window.SENTENCES = {
     "nayami",
     "nỗi phiền muộn",
     "それは、どこの国でも同じ悩みです。",
-    "Đọc: それは、どこのくにでもおなじなやみです。 · No matter which country, it's the same trouble. (Tatoeba #11257877, sh5555, CC BY 2.0 FR)"
+    "No matter which country, it's the same trouble. (Tatoeba #11257877, sh5555, CC BY 2.0 FR)"
    ],
    [
     "めざまし［どけい］",
     "mezamashi [dokei]",
     "[đồng hồ] báo thức",
     "目覚ましはセットした？",
-    "Đọc: めざましはセットした？ · Have you set the alarm clock? (Tatoeba #12934034, small_snow, CC BY 2.0 FR)"
+    "Have you set the alarm clock? (Tatoeba #12934034, small_snow, CC BY 2.0 FR)"
    ],
    [
     "めが さめます",
@@ -15896,21 +15896,21 @@ window.SENTENCES = {
     "daigakusei",
     "sinh viên đại học",
     "大学生です。",
-    "Đọc: だいがくせいです。 · I am a university student. (Tatoeba #137609, tommy_san, CC BY 2.0 FR)"
+    "I am a university student. (Tatoeba #137609, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "かいとう",
     "kaitou",
     "câu trả lời",
     "金曜日までに回答が必要です。",
-    "Đọc: きんようびまでにかいとうがひつようです。 · I need to know your answer by Friday. (Tatoeba #179610, bunbuku, CC BY 2.0 FR)"
+    "I need to know your answer by Friday. (Tatoeba #179610, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "なります",
     "narimasu",
     "reo (chuông)",
     "遅くなります。",
-    "Đọc: おそくなります。 · I'll be late. (Tatoeba #2465471, nihonjin, CC BY 2.0 FR)"
+    "I'll be late. (Tatoeba #2465471, nihonjin, CC BY 2.0 FR)"
    ],
    [
     "セットします",
@@ -15924,7 +15924,7 @@ window.SENTENCES = {
     "soredemo",
     "dù vậy",
     "私はそれでもかまいませんよ。",
-    "Đọc: わたしはそれでもかまいませんよ。 · That sounds good to me. (Tatoeba #159765, KK_kaku_, CC BY 2.0 FR)"
+    "That sounds good to me. (Tatoeba #159765, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "あやまります",
@@ -15952,7 +15952,7 @@ window.SENTENCES = {
     "okurimono",
     "quà tặng",
     "贈り物があります。",
-    "Đọc: おくりものがあります。 · I have some gifts. (Tatoeba #1323417, bunbuku, CC BY 2.0 FR)"
+    "I have some gifts. (Tatoeba #1323417, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "まちがいでんわ",
@@ -15987,7 +15987,7 @@ window.SENTENCES = {
     "chanto",
     "đúng đắn, đàng hoàng",
     "ストーブちゃんと消した？",
-    "Đọc: ストーブちゃんとけした？ · Did you turn off the stove? (Tatoeba #2800309, tommy_san, CC BY 2.0 FR)"
+    "Did you turn off the stove? (Tatoeba #2800309, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "ねむります",
@@ -16075,7 +16075,7 @@ window.SENTENCES = {
     "chuusha",
     "mũi tiêm",
     "注射をしましょう。",
-    "Đọc: ちゅうしゃをしましょう。 · I'll give you a shot. (Tatoeba #126332, bunbuku, CC BY 2.0 FR)"
+    "I'll give you a shot. (Tatoeba #126332, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ゆか",
@@ -16089,7 +16089,7 @@ window.SENTENCES = {
     "beru",
     "chuông",
     "ベルの音がしたよ。",
-    "Đọc: ベルのおとがしたよ。 · I heard a bell ringing. (Tatoeba #10802288, small_snow, CC BY 2.0 FR)"
+    "I heard a bell ringing. (Tatoeba #10802288, small_snow, CC BY 2.0 FR)"
    ],
    [
     "システム",
@@ -16117,14 +16117,14 @@ window.SENTENCES = {
     "yakimasu",
     "nướng",
     "パンを焼きますか？",
-    "Đọc: パンをやきますか？ · Do you bake bread? (Tatoeba #8026857, Ninja, CC BY 2.0 FR)"
+    "Do you bake bread? (Tatoeba #8026857, Ninja, CC BY 2.0 FR)"
    ],
    [
     "るす",
     "rusu",
     "vắng nhà",
     "母は留守です。",
-    "Đọc: はははるすです。 · Mother is away from home. (Tatoeba #82839, bunbuku, CC BY 2.0 FR)"
+    "Mother is away from home. (Tatoeba #82839, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "たくはいびん",
@@ -16138,35 +16138,35 @@ window.SENTENCES = {
     "gen'in",
     "nguyên nhân",
     "何が原因ですか。",
-    "Đọc: なんがげんいんですか。 · What's the cause? (Tatoeba #187972, bunbuku, CC BY 2.0 FR)"
+    "What's the cause? (Tatoeba #187972, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "こちら",
     "kochira",
     "phía chúng tôi, bên này",
     "こちらは母です。",
-    "Đọc: こちらはははです。 · This is my mother. (Tatoeba #373214, kotobaboke, CC BY 2.0 FR)"
+    "This is my mother. (Tatoeba #373214, kotobaboke, CC BY 2.0 FR)"
    ],
    [
     "はんとし",
     "hantoshi",
     "nửa năm",
     "学生時代、イギリスに半年留学しました。",
-    "Đọc: がくせいじだい、イギリスにはんとしりゅうがくしました。 · I studied in England for six months when I was a student. (Tatoeba #184224, tommy_san, CC BY 2.0 FR)"
+    "I studied in England for six months when I was a student. (Tatoeba #184224, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "ちょうど",
     "choudo",
     "vừa đúng",
     "ちょうど今は忙しい。",
-    "Đọc: ちょうどいまはいそがしい。 · I'm busy at the moment. (Tatoeba #202918, bunbuku, CC BY 2.0 FR)"
+    "I'm busy at the moment. (Tatoeba #202918, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "たったいま",
     "tatta ima",
     "vừa ngay lúc nãy",
     "彼はたった今でかけました。",
-    "Đọc: かれはたったいまでかけました。 · He went out just now. (Tatoeba #112022, bunbuku, CC BY 2.0 FR)"
+    "He went out just now. (Tatoeba #112022, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "いま いいですか。",
@@ -16201,7 +16201,7 @@ window.SENTENCES = {
     "guai",
     "tình trạng",
     "具合悪いの？",
-    "Đọc: ぐあいわるいの？ · Are you feeling under the weather? (Tatoeba #179506, tommy_san, CC BY 2.0 FR)"
+    "Are you feeling under the weather? (Tatoeba #179506, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "もうしわけありません。",
@@ -16257,7 +16257,7 @@ window.SENTENCES = {
     "awatete",
     "vội vã",
     "私はあわてて逃げた。",
-    "Đọc: わたしはあわててにげた。 · I ran away in a hurry. (Tatoeba #161460, tommy_san, CC BY 2.0 FR)"
+    "I ran away in a hurry. (Tatoeba #161460, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "じゅんばんに",
@@ -16278,21 +16278,21 @@ window.SENTENCES = {
     "chuusha",
     "mũi tiêm",
     "注射をしましょう。",
-    "Đọc: ちゅうしゃをしましょう。 · I'll give you a shot. (Tatoeba #126332, bunbuku, CC BY 2.0 FR)"
+    "I'll give you a shot. (Tatoeba #126332, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しょくよく",
     "shokuyoku",
     "cảm giác thèm ăn",
     "私は食欲がない。",
-    "Đọc: わたしはしょくよくがない。 · I have no appetite. (Tatoeba #155779, tommy_san, CC BY 2.0 FR)"
+    "I have no appetite. (Tatoeba #155779, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "パンフレット",
     "panfuretto",
     "tờ rơi",
     "こちらのパンフレットは無料です。",
-    "Đọc: こちらのパンフレットはむりょうです。 · This pamphlet is free of charge. (Tatoeba #223295, bunbuku, CC BY 2.0 FR)"
+    "This pamphlet is free of charge. (Tatoeba #223295, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ステレオ",
@@ -16306,7 +16306,7 @@ window.SENTENCES = {
     "chishiki",
     "kiến thức",
     "あの人には知識も経験もある。",
-    "Đọc: あのひとにはちしきもけいけんもある。 · He has knowledge, and experience as well. (Tatoeba #230767, tommy__san, CC BY 2.0 FR)"
+    "He has knowledge, and experience as well. (Tatoeba #230767, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "ほうこ",
@@ -16327,7 +16327,7 @@ window.SENTENCES = {
     "tatoeba",
     "ví dụ",
     "例えば、英語が好きですか。",
-    "Đọc: たとえば、えいごがすきですか。 · For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
+    "For example, do you like English? (Tatoeba #337412, Swift, CC BY 2.0 FR)"
    ],
    [
     "キーワード",
@@ -16444,7 +16444,7 @@ window.SENTENCES = {
     "kyuukyuusha",
     "xe cấp cứu",
     "救急車、来たよ。",
-    "Đọc: きゅうきゅうしゃ、きたよ。 · The ambulance has arrived. (Tatoeba #12816970, small_snow, CC BY 2.0 FR)"
+    "The ambulance has arrived. (Tatoeba #12816970, small_snow, CC BY 2.0 FR)"
    ],
    [
     "だいとうりょう",
@@ -16486,21 +16486,21 @@ window.SENTENCES = {
     "kariforunia",
     "California",
     "カリフォルニアは果物で有名です。",
-    "Đọc: カリフォルニアはくだものでゆうめいです。 · California is famous for its fruit. (Tatoeba #226168, tommy_san, CC BY 2.0 FR)"
+    "California is famous for its fruit. (Tatoeba #226168, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "イラン",
     "iran",
     "Iran",
     "イランから来ました。",
-    "Đọc: イランからきました。 · I came from Iran. (Tatoeba #3373645, tommy_san, CC BY 2.0 FR)"
+    "I came from Iran. (Tatoeba #3373645, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "じんこう",
     "jinkou",
     "dân số",
     "インドは人口が多い。",
-    "Đọc: インドはじんこうがおおい。 · India is populous. (Tatoeba #228369, mookeee, CC BY 2.0 FR)"
+    "India is populous. (Tatoeba #228369, mookeee, CC BY 2.0 FR)"
    ],
    [
     "なくなります",
@@ -16521,21 +16521,21 @@ window.SENTENCES = {
     "hidoi",
     "tệ, kinh khủng",
     "ひどい天気！",
-    "Đọc: ひどいてんき！ · What horrible weather! (Tatoeba #2456862, tommy_san, CC BY 2.0 FR)"
+    "What horrible weather! (Tatoeba #2456862, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "こわい",
     "kowai",
     "đáng sợ",
     "私、怖い！",
-    "Đọc: わたし、こわい！ · I'm scared. (Tatoeba #3488403, arnab, CC BY 2.0 FR)"
+    "I'm scared. (Tatoeba #3488403, arnab, CC BY 2.0 FR)"
    ],
    [
     "じっけん",
     "jikken",
     "thí nghiệm",
     "彼は実験を続けた。",
-    "Đọc: かれはじっけんをつづけた。 · He carried on with his experiment. (Tatoeba #104718, bunbuku, CC BY 2.0 FR)"
+    "He carried on with his experiment. (Tatoeba #104718, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "データ",
@@ -16549,7 +16549,7 @@ window.SENTENCES = {
     "jinkou",
     "dân số",
     "インドは人口が多い。",
-    "Đọc: インドはじんこうがおおい。 · India is populous. (Tatoeba #228369, mookeee, CC BY 2.0 FR)"
+    "India is populous. (Tatoeba #228369, mookeee, CC BY 2.0 FR)"
    ],
    [
     "におい",
@@ -16570,21 +16570,21 @@ window.SENTENCES = {
     "kyuukyuusha",
     "xe cấp cứu",
     "救急車、来たよ。",
-    "Đọc: きゅうきゅうしゃ、きたよ。 · The ambulance has arrived. (Tatoeba #12816970, small_snow, CC BY 2.0 FR)"
+    "The ambulance has arrived. (Tatoeba #12816970, small_snow, CC BY 2.0 FR)"
    ],
    [
     "さんせい",
     "sansei",
     "tán thành",
     "賛成です。",
-    "Đọc: さんせいです。 · I agree. (Tatoeba #5070, bunbuku, CC BY 2.0 FR)"
+    "I agree. (Tatoeba #5070, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "はんたい",
     "hantai",
     "phản đối",
     "反対です。",
-    "Đọc: はんたいです。 · I disagree. (Tatoeba #5254853, daichan, CC BY 2.0 FR)"
+    "I disagree. (Tatoeba #5254853, daichan, CC BY 2.0 FR)"
    ],
    [
     "だいとうりょう",
@@ -16605,7 +16605,7 @@ window.SENTENCES = {
     "doumo",
     "dường như (đi với ようです)",
     "どうも、元気か？",
-    "Đọc: どうも、げんきか？ · Hi, how are you? (Tatoeba #1680680, aka_aj, CC BY 2.0 FR)"
+    "Hi, how are you? (Tatoeba #1680680, aka_aj, CC BY 2.0 FR)"
    ],
    [
     "こいびと",
@@ -16619,7 +16619,7 @@ window.SENTENCES = {
     "aite",
     "đối phương",
     "これは学生相手の店です。",
-    "Đọc: これはがくせいあいてのみせです。 · This is a store that caters specially to students. (Tatoeba #184210, Scott, CC BY 2.0 FR)"
+    "This is a store that caters specially to students. (Tatoeba #184210, Scott, CC BY 2.0 FR)"
    ],
    [
     "しりあいます",
@@ -16633,7 +16633,7 @@ window.SENTENCES = {
     "keshou",
     "trang điểm",
     "彼女は化粧が濃い。",
-    "Đọc: かのじょはけしょうがこい。 · She wears a lot of makeup. (Tatoeba #90943, mookeee, CC BY 2.0 FR)"
+    "She wears a lot of makeup. (Tatoeba #90943, mookeee, CC BY 2.0 FR)"
    ],
    [
     "せわを します",
@@ -16647,28 +16647,28 @@ window.SENTENCES = {
     "nagaiki",
     "sống lâu",
     "彼女は長生きした。",
-    "Đọc: かのじょはながいきした。 · She lived a long life. (Tatoeba #87839, bunbuku, CC BY 2.0 FR)"
+    "She lived a long life. (Tatoeba #87839, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "りゆう",
     "riyuu",
     "lý do",
     "理由はいろいろある。",
-    "Đọc: りゆうはいろいろある。 · There are many reasons. (Tatoeba #10908693, SomeHungryBois, CC BY 2.0 FR)"
+    "There are many reasons. (Tatoeba #10908693, SomeHungryBois, CC BY 2.0 FR)"
    ],
    [
     "かんけい",
     "kankei",
     "quan hệ",
     "私には関係ない。",
-    "Đọc: わたしにはかんけいない。 · This doesn't concern me. (Tatoeba #395840, cheeheerow, CC BY 2.0 FR)"
+    "This doesn't concern me. (Tatoeba #395840, cheeheerow, CC BY 2.0 FR)"
    ],
    [
     "てんきよほう",
     "tenki yohou",
     "dự báo thời tiết",
     "天気予報はどうですか？",
-    "Đọc: てんきよほうはどうですか？ · What is the weather forecast? (Tatoeba #13118125, atitarev, CC BY 2.0 FR)"
+    "What is the weather forecast? (Tatoeba #13118125, atitarev, CC BY 2.0 FR)"
    ],
    [
     "はっぴょう",
@@ -16724,7 +16724,7 @@ window.SENTENCES = {
     "shirabe",
     "kết quả khảo sát",
     "辞書で調べます。",
-    "Đọc: じしょでしらべます。 · I will look it up in the dictionary. (Tatoeba #159702, KK_kaku_, CC BY 2.0 FR)"
+    "I will look it up in the dictionary. (Tatoeba #159702, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "きびしい",
@@ -16820,7 +16820,7 @@ window.SENTENCES = {
     "seito",
     "học sinh",
     "彼はよい生徒です。",
-    "Đọc: かれはよいせいとです。 · He is a good student. (Tatoeba #110462, bunbuku, CC BY 2.0 FR)"
+    "He is a good student. (Tatoeba #110462, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しょうがくせい",
@@ -16848,21 +16848,21 @@ window.SENTENCES = {
     "supiido",
     "tốc độ",
     "スピード出してたの？",
-    "Đọc: スピードだしてたの？ · Were you speeding? (Tatoeba #8796944, bunbuku, CC BY 2.0 FR)"
+    "Were you speeding? (Tatoeba #8796944, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "スケジュール",
     "sukejuuru",
     "lịch trình",
     "スケジュール変えたよ。",
-    "Đọc: スケジュールかえたよ。 · I rescheduled. (Tatoeba #10666305, KF, CC BY 2.0 FR)"
+    "I rescheduled. (Tatoeba #10666305, KF, CC BY 2.0 FR)"
    ],
    [
     "ファイル",
     "fairu",
     "tập tin, bìa hồ sơ",
     "正しいファイルどれですか。",
-    "Đọc: ただしいファイルどれですか。 · Which one is the correct file? (Tatoeba #1187323, FiRez, CC BY 2.0 FR)"
+    "Which one is the correct file? (Tatoeba #1187323, FiRez, CC BY 2.0 FR)"
    ],
    [
     "おろします",
@@ -16911,21 +16911,21 @@ window.SENTENCES = {
     "seito",
     "học sinh",
     "彼はよい生徒です。",
-    "Đọc: かれはよいせいとです。 · He is a good student. (Tatoeba #110462, bunbuku, CC BY 2.0 FR)"
+    "He is a good student. (Tatoeba #110462, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ファイル",
     "fairu",
     "tập tin",
     "正しいファイルどれですか。",
-    "Đọc: ただしいファイルどれですか。 · Which one is the correct file? (Tatoeba #1187323, FiRez, CC BY 2.0 FR)"
+    "Which one is the correct file? (Tatoeba #1187323, FiRez, CC BY 2.0 FR)"
    ],
    [
     "じゆうに",
     "jiyuu ni",
     "tự do",
     "自由になりたい。",
-    "Đọc: じゆうになりたい。 · I want freedom. (Tatoeba #5055280, hiroy, CC BY 2.0 FR)"
+    "I want freedom. (Tatoeba #5055280, hiroy, CC BY 2.0 FR)"
    ],
    [
     "いい ことですね。",
@@ -16946,7 +16946,7 @@ window.SENTENCES = {
     "eigyou",
     "kinh doanh, bán hàng",
     "車の営業は何年目？",
-    "Đọc: くるまのえいぎょうはなんねんめ？ · How many years have you been selling cars? (Tatoeba #11559608, small_snow, CC BY 2.0 FR)"
+    "How many years have you been selling cars? (Tatoeba #11559608, small_snow, CC BY 2.0 FR)"
    ],
    [
     "それまでに",
@@ -17009,7 +17009,7 @@ window.SENTENCES = {
     "futsuu no",
     "bình thường",
     "これは普通のこと？",
-    "Đọc: これはふつうのこと？ · Is this normal? (Tatoeba #8693575, bunbuku, CC BY 2.0 FR)"
+    "Is this normal? (Tatoeba #8693575, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きびしい",
@@ -17023,7 +17023,7 @@ window.SENTENCES = {
     "sukejuuru",
     "lịch trình",
     "スケジュール変えたよ。",
-    "Đọc: スケジュールかえたよ。 · I rescheduled. (Tatoeba #10666305, KF, CC BY 2.0 FR)"
+    "I rescheduled. (Tatoeba #10666305, KF, CC BY 2.0 FR)"
    ],
    [
     "もの",
@@ -17051,7 +17051,7 @@ window.SENTENCES = {
     "hisashiburi",
     "lâu rồi mới",
     "久しぶり。",
-    "Đọc: ひさしぶり。 · Long time, no see. (Tatoeba #417007, mookeee, CC BY 2.0 FR)"
+    "Long time, no see. (Tatoeba #417007, mookeee, CC BY 2.0 FR)"
    ],
    [
     "もともと",
@@ -17079,7 +17079,7 @@ window.SENTENCES = {
     "supiido",
     "tốc độ",
     "スピード出してたの？",
-    "Đọc: スピードだしてたの？ · Were you speeding? (Tatoeba #8796944, bunbuku, CC BY 2.0 FR)"
+    "Were you speeding? (Tatoeba #8796944, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "きょうそうします",
@@ -17107,7 +17107,7 @@ window.SENTENCES = {
     "utsukushii",
     "đẹp",
     "美しいね。",
-    "Đọc: うつくしいね。 · She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
+    "She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
    ],
    [
     "すがた",
@@ -17206,7 +17206,7 @@ window.SENTENCES = {
     "basutei",
     "trạm xe buýt",
     "これはバス停よ。",
-    "Đọc: これはバスていよ。 · This is a bus stop. (Tatoeba #12041849, small_snow, CC BY 2.0 FR)"
+    "This is a bus stop. (Tatoeba #12041849, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はいざら",
@@ -17241,21 +17241,21 @@ window.SENTENCES = {
     "sakka",
     "nhà văn",
     "彼は作家です。",
-    "Đọc: かれはさっかです。 · He writes books. (Tatoeba #106830, bunbuku, CC BY 2.0 FR)"
+    "He writes books. (Tatoeba #106830, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "とうきょうだいがく",
     "toukyoudaigaku",
     "Đại học Tokyo",
     "彼はこの春東京大学に入学した。",
-    "Đọc: かれはこのはるとうきょうだいがくににゅうがくした。 · He entered Tokyo University this spring. (Tatoeba #113757, tommy__san, CC BY 2.0 FR)"
+    "He entered Tokyo University this spring. (Tatoeba #113757, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "いがくぶ",
     "igakubu",
     "khoa y",
     "私は医学部に行きました。",
-    "Đọc: わたしはいがくぶにいきました。 · I went to medical school. (Tatoeba #6695774, jovecidasilva, CC BY 2.0 FR)"
+    "I went to medical school. (Tatoeba #6695774, jovecidasilva, CC BY 2.0 FR)"
    ],
    [
     "りようします",
@@ -17269,35 +17269,35 @@ window.SENTENCES = {
     "sugoshimasu",
     "trải qua, sống",
     "クリスマスは、家族みんなで過ごします。",
-    "Đọc: クリスマスは、かぞくみんなですごします。 · I spend Christmas together with my whole family. (Tatoeba #10578189, small_snow, CC BY 2.0 FR)"
+    "I spend Christmas together with my whole family. (Tatoeba #10578189, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いらっしゃいます",
     "irasshaimasu",
     "đi, đến, ở (kính ngữ)",
     "娘さんはいらっしゃいますか？",
-    "Đọc: むすめさんはいらっしゃいますか？ · Do you have a daughter? (Tatoeba #9942972, small_snow, CC BY 2.0 FR)"
+    "Do you have a daughter? (Tatoeba #9942972, small_snow, CC BY 2.0 FR)"
    ],
    [
     "めしあがります",
     "meshiagarimasu",
     "ăn, uống (kính ngữ)",
     "何を召し上がりますか。",
-    "Đọc: なんをめしあがりますか。 · What would you like to eat? (Tatoeba #187552, small_snow, CC BY 2.0 FR)"
+    "What would you like to eat? (Tatoeba #187552, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おっしゃいます",
     "osshaimasu",
     "nói (kính ngữ)",
     "名前は何とおっしゃいますか。",
-    "Đọc: なまえはなんとおっしゃいますか。 · May I have your name, please? (Tatoeba #80777, mookeee, CC BY 2.0 FR)"
+    "May I have your name, please? (Tatoeba #80777, mookeee, CC BY 2.0 FR)"
    ],
    [
     "なさいます",
     "nasaimasu",
     "làm (kính ngữ)",
     "何になさいますか。",
-    "Đọc: なんになさいますか。 · What will you have to eat? (Tatoeba #187730, Ianagisacos, CC BY 2.0 FR)"
+    "What will you have to eat? (Tatoeba #187730, Ianagisacos, CC BY 2.0 FR)"
    ],
    [
     "ごらんに なります",
@@ -17311,7 +17311,7 @@ window.SENTENCES = {
     "gozonji desu",
     "biết (kính ngữ)",
     "歌舞伎はご存じですか。",
-    "Đọc: かぶきはごぞんじですか。 · Do you know kabuki? (Tatoeba #186776, small_snow, CC BY 2.0 FR)"
+    "Do you know kabuki? (Tatoeba #186776, small_snow, CC BY 2.0 FR)"
    ],
    [
     "あいさつ",
@@ -17332,7 +17332,7 @@ window.SENTENCES = {
     "basutei",
     "trạm xe buýt",
     "これはバス停よ。",
-    "Đọc: これはバスていよ。 · This is a bus stop. (Tatoeba #12041849, small_snow, CC BY 2.0 FR)"
+    "This is a bus stop. (Tatoeba #12041849, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おくさま",
@@ -17346,7 +17346,7 @@ window.SENTENCES = {
     "tama ni",
     "thỉnh thoảng",
     "たまには電話してね。",
-    "Đọc: たまにはでんわしてね。 · Call me once in a while. (Tatoeba #9963895, small_snow, CC BY 2.0 FR)"
+    "Call me once in a while. (Tatoeba #9963895, small_snow, CC BY 2.0 FR)"
    ],
    [
     "どなたでも",
@@ -17388,7 +17388,7 @@ window.SENTENCES = {
     "igakubu",
     "khoa y",
     "私は医学部に行きました。",
-    "Đọc: わたしはいがくぶにいきました。 · I went to medical school. (Tatoeba #6695774, jovecidasilva, CC BY 2.0 FR)"
+    "I went to medical school. (Tatoeba #6695774, jovecidasilva, CC BY 2.0 FR)"
    ],
    [
     "めざします",
@@ -17486,14 +17486,14 @@ window.SENTENCES = {
     "chittomo",
     "chẳng ~ chút nào",
     "今日はちっとも風がない。",
-    "Đọc: きょうはちっともかぜがない。 · There is not the least wind today. (Tatoeba #171757, KK_kaku_, CC BY 2.0 FR)"
+    "There is not the least wind today. (Tatoeba #171757, KK_kaku_, CC BY 2.0 FR)"
    ],
    [
     "えんりょなく",
     "enryo naku",
     "xin cứ tự nhiên",
     "どうぞ遠慮なく。",
-    "Đọc: どうぞえんりょなく。 · Be my guest. (Tatoeba #201301, small_snow, CC BY 2.0 FR)"
+    "Be my guest. (Tatoeba #201301, small_snow, CC BY 2.0 FR)"
    ],
    [
     "では",
@@ -17521,21 +17521,21 @@ window.SENTENCES = {
     "sekaiteki ni",
     "mang tầm thế giới",
     "彼女は世界的に有名です。",
-    "Đọc: かのじょはせかいてきにゆうめいです。 · Her name is known all over the world. (Tatoeba #93915, small_snow, CC BY 2.0 FR)"
+    "Her name is known all over the world. (Tatoeba #93915, small_snow, CC BY 2.0 FR)"
    ],
    [
     "さっか",
     "sakka",
     "nhà văn",
     "彼は作家です。",
-    "Đọc: かれはさっかです。 · He writes books. (Tatoeba #106830, bunbuku, CC BY 2.0 FR)"
+    "He writes books. (Tatoeba #106830, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ちょうなん",
     "chounan",
     "con trai cả",
     "彼は長男です。",
-    "Đọc: かれはちょうなんです。 · He's the oldest son. (Tatoeba #115424, bunbuku, CC BY 2.0 FR)"
+    "He's the oldest son. (Tatoeba #115424, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しょうがい",
@@ -17549,28 +17549,28 @@ window.SENTENCES = {
     "omochi desu",
     "có (kính ngữ)",
     "車をお持ちですか？",
-    "Đọc: くるまをおもちですか？ · Do you have a car? (Tatoeba #1142563, bunbuku, CC BY 2.0 FR)"
+    "Do you have a car? (Tatoeba #1142563, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "さっきょく",
     "sakkyoku",
     "sáng tác nhạc",
     "作曲をしています。",
-    "Đọc: さっきょくをしています。 · I write songs. (Tatoeba #13894076, small_snow, CC BY 2.0 FR)"
+    "I write songs. (Tatoeba #13894076, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かつどう",
     "katsudou",
     "hoạt động",
     "ボランティア活動をしたことがありますか。",
-    "Đọc: ボランティアかつどうをしたことがありますか。 · Have you ever done any volunteer work? (Tatoeba #1533033, bunbuku, CC BY 2.0 FR)"
+    "Have you ever done any volunteer work? (Tatoeba #1533033, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "それでは",
     "sore dewa",
     "vậy thì",
     "それでは、天気予報の時間です。",
-    "Đọc: それでは、てんきよほうのじかんです。 · Now it's time for the weather forecast. (Tatoeba #1602097, jathonjet, CC BY 2.0 FR)"
+    "Now it's time for the weather forecast. (Tatoeba #1602097, jathonjet, CC BY 2.0 FR)"
    ],
    [
     "おおえ けんざぶろう",
@@ -17584,7 +17584,7 @@ window.SENTENCES = {
     "toukyou daigaku",
     "Đại học Tokyo",
     "彼はこの春東京大学に入学した。",
-    "Đọc: かれはこのはるとうきょうだいがくににゅうがくした。 · He entered Tokyo University this spring. (Tatoeba #113757, tommy__san, CC BY 2.0 FR)"
+    "He entered Tokyo University this spring. (Tatoeba #113757, tommy__san, CC BY 2.0 FR)"
    ],
    [
     "ノーベルぶんがくしょう",
@@ -17705,14 +17705,14 @@ window.SENTENCES = {
     "arubamu",
     "album ảnh",
     "彼はアルバムを見せてくれた。",
-    "Đọc: かれはアルバムをみせてくれた。 · He showed me his album. (Tatoeba #544742, vastalto, CC BY 2.0 FR)"
+    "He showed me his album. (Tatoeba #544742, vastalto, CC BY 2.0 FR)"
    ],
    [
     "こうがい",
     "kougai",
     "ngoại ô",
     "私の家は郊外にある。",
-    "Đọc: わたしのいえはこうがいにある。 · My house is in the suburbs. (Tatoeba #163959, bunbuku, CC BY 2.0 FR)"
+    "My house is in the suburbs. (Tatoeba #163959, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "しょうきん",
@@ -17726,14 +17726,14 @@ window.SENTENCES = {
     "mairimasu",
     "đi, đến (khiêm nhường)",
     "すぐ参ります。",
-    "Đọc: すぐまいります。 · I'm coming. (Tatoeba #214787, bunbuku, CC BY 2.0 FR)"
+    "I'm coming. (Tatoeba #214787, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "おります",
     "orimasu",
     "ở, có mặt (khiêm nhường)",
     "楽しみにしております。",
-    "Đọc: たのしみにしております。 · I'm looking forward to it. (Tatoeba #184148, small_snow, CC BY 2.0 FR)"
+    "I'm looking forward to it. (Tatoeba #184148, small_snow, CC BY 2.0 FR)"
    ],
    [
     "いただきます",
@@ -17754,7 +17754,7 @@ window.SENTENCES = {
     "itashimasu",
     "làm (khiêm nhường)",
     "お知らせいたします。",
-    "Đọc: おしらせいたします。 · I will inform you. (Tatoeba #10982402, small_snow, CC BY 2.0 FR)"
+    "I will inform you. (Tatoeba #10982402, small_snow, CC BY 2.0 FR)"
    ],
    [
     "はいけんします",
@@ -17775,7 +17775,7 @@ window.SENTENCES = {
     "ukagaimasu",
     "hỏi, đến thăm, nghe (khiêm nhường)",
     "伺います。",
-    "Đọc: うかがいます。 · We'll visit you. (Tatoeba #11257893, small_snow, CC BY 2.0 FR)"
+    "We'll visit you. (Tatoeba #11257893, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おめに かかります",
@@ -17810,14 +17810,14 @@ window.SENTENCES = {
     "meeru adoresu",
     "địa chỉ thư điện tử",
     "メールアドレス何？",
-    "Đọc: メールアドレスなん？ · What is your email address? (Tatoeba #13224748, atitarev, CC BY 2.0 FR)"
+    "What is your email address? (Tatoeba #13224748, atitarev, CC BY 2.0 FR)"
    ],
    [
     "スケジュール",
     "sukejuuru",
     "lịch trình",
     "スケジュール変えたよ。",
-    "Đọc: スケジュールかえたよ。 · I rescheduled. (Tatoeba #10666305, KF, CC BY 2.0 FR)"
+    "I rescheduled. (Tatoeba #10666305, KF, CC BY 2.0 FR)"
    ],
    [
     "さらいしゅう",
@@ -17894,21 +17894,21 @@ window.SENTENCES = {
     "kokoro kara",
     "từ tận đáy lòng",
     "心から感謝します。",
-    "Đọc: こころからかんしゃします。 · I really appreciate it. (Tatoeba #145608, small_snow, CC BY 2.0 FR)"
+    "I really appreciate it. (Tatoeba #145608, small_snow, CC BY 2.0 FR)"
    ],
    [
     "かんしゃします",
     "kansha shimasu",
     "cảm tạ",
     "心から感謝します。",
-    "Đọc: こころからかんしゃします。 · I really appreciate it. (Tatoeba #145608, small_snow, CC BY 2.0 FR)"
+    "I really appreciate it. (Tatoeba #145608, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おれい",
     "orei",
     "lời cảm ơn, quà đáp lễ",
     "お礼が言いたいです。",
-    "Đọc: おれいがいいたいです。 · I would like to thank you. (Tatoeba #11851906, small_snow, CC BY 2.0 FR)"
+    "I would like to thank you. (Tatoeba #11851906, small_snow, CC BY 2.0 FR)"
    ],
    [
     "おげんきで いらっしゃいますか。",
@@ -17957,35 +17957,35 @@ window.SENTENCES = {
     "kougai",
     "ngoại ô",
     "私の家は郊外にある。",
-    "Đọc: わたしのいえはこうがいにある。 · My house is in the suburbs. (Tatoeba #163959, bunbuku, CC BY 2.0 FR)"
+    "My house is in the suburbs. (Tatoeba #163959, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "アルバム",
     "arubamu",
     "album ảnh",
     "彼はアルバムを見せてくれた。",
-    "Đọc: かれはアルバムをみせてくれた。 · He showed me his album. (Tatoeba #544742, vastalto, CC BY 2.0 FR)"
+    "He showed me his album. (Tatoeba #544742, vastalto, CC BY 2.0 FR)"
    ],
    [
     "はんとし",
     "hantoshi",
     "nửa năm",
     "学生時代、イギリスに半年留学しました。",
-    "Đọc: がくせいじだい、イギリスにはんとしりゅうがくしました。 · I studied in England for six months when I was a student. (Tatoeba #184224, tommy_san, CC BY 2.0 FR)"
+    "I studied in England for six months when I was a student. (Tatoeba #184224, tommy_san, CC BY 2.0 FR)"
    ],
    [
     "さいしょに",
     "saisho ni",
     "trước tiên",
     "彼が最初に来た。",
-    "Đọc: かれがさいしょにきた。 · He was the first to come. (Tatoeba #120345, bunbuku, CC BY 2.0 FR)"
+    "He was the first to come. (Tatoeba #120345, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "さいごに",
     "saigo ni",
     "cuối cùng",
     "彼女は最後にきた。",
-    "Đọc: かのじょはさいごにきた。 · She came last. (Tatoeba #89937, bunbuku, CC BY 2.0 FR)"
+    "She came last. (Tatoeba #89937, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ただいま",
@@ -18006,7 +18006,7 @@ window.SENTENCES = {
     "shizen",
     "thiên nhiên",
     "自然に治りますよ。",
-    "Đọc: しぜんになおりますよ。 · It'll cure itself naturally. (Tatoeba #150103, bunbuku, CC BY 2.0 FR)"
+    "It'll cure itself naturally. (Tatoeba #150103, bunbuku, CC BY 2.0 FR)"
    ],
    [
     "ぞう",
@@ -18041,7 +18041,7 @@ window.SENTENCES = {
     "utsukushii",
     "đẹp",
     "美しいね。",
-    "Đọc: うつくしいね。 · She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
+    "She is beautiful. (Tatoeba #13231300, atitarev, CC BY 2.0 FR)"
    ],
    [
     "［お］しろ",

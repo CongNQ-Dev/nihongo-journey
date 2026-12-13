@@ -1,9 +1,6 @@
 """Tìm câu ví dụ Tatoeba (CC BY 2.0 FR) cho từ vựng khoá học, chỉ nhận câu mà MỌI từ đều thuộc từ vựng/ngữ pháp đã học tới bài đó.
 
-    python3 -I tools/tatoeba_match.py DIR [OUT.json] [--missing EXISTING.json]
-
---missing: chỉ xét các mục chưa có trong EXISTING.json (để bổ sung, không đụng câu đã rà). Mục có "～" trong khoá
-(mẫu ngữ pháp) bị bỏ qua. Kết quả luôn cần đọc lại bằng mắt trước khi dùng.
+    python3 -I tools/tatoeba_match.py DIR [OUT.json]
 
 DIR chứa jpn_sentences_detailed.tsv, jpn-eng_links.tsv, eng_sentences.tsv (giải nén từ
 https://downloads.tatoeba.org/exports/per_language/...). Không lưu dữ liệu Tatoeba nguyên bản vào repo, chỉ lưu câu được chọn.
@@ -14,8 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from minna_vocab import VOCAB
 from minna_data import LESSONS
 
-MAXLEN = 24
-MINLEN = 5   # bỏ câu chỉ một-hai từ: không cho thấy cách dùng
+MAXLEN = 22
 # trợ từ / ngữ pháp: (bài tệp tối thiểu = Minna + 11)
 FUNC = {
     12: "は の も か です ね よ これ それ あれ この その あの ここ そこ あそこ だれ なん なに いくつ いくら と",
@@ -114,21 +110,17 @@ def load(d):
 
 def main():
     d = sys.argv[1]
-    out = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else None
+    out = sys.argv[2] if len(sys.argv) > 2 else None
     jp, links, en = load(d)
     cands = [(i, t, u, en[links[i][0]], links[i][0]) for i, (t, u) in jp.items() if i in links and links[i][0] in en]
-    cands = [c for c in cands if len(c[1]) >= MINLEN]
     cands.sort(key=lambda c: len(c[1]))
-    have = set(json.load(open(sys.argv[sys.argv.index("--missing") + 1], encoding="utf-8"))) if "--missing" in sys.argv else set()
     res, tot = {}, 0
     cache = {}
     items = [(v[0], v[1], v[2], "VOCAB") for v in VOCAB] + [(m, w[0], w[1], "words") for m, L in LESSONS.items() for w in L["words"]]
     for n, kana, kanji, src in sorted(items):
         tot += 1
-        if f"{src}|{n}|{kana}" in have or ("--missing" in sys.argv and "～" in kana):
-            continue
         # từ có chữ Hán: chỉ khớp bằng chữ Hán, hoặc kana đủ dài (kana ngắn dễ trùng từ khác: さる, かみ...)
-        fs = [f for f in forms(kana, kanji) if len(f) >= 2 and (not kanji or re.search(r"[一-龯]", f) or len(f) >= 4) and (re.search(r"[一-龯]", f) or len(f) >= 3)]
+        fs = [f for f in forms(kana, kanji) if len(f) >= 2 and (not kanji or re.search(r"[一-龯]", f) or len(f) >= 4)]
         if not fs:
             continue
         known = cache.setdefault(n, build_known(n))

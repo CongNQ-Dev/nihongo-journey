@@ -17,6 +17,10 @@ def _clean_word(w):
     return re.sub(r"[\[［（(].*?[\]］）)]", "", w).strip()
 
 
+from tatoeba_apply import ruby
+from taekim_map import html as tk_html
+
+
 def vocab_cards(images):
     """Thẻ ảnh cho từ có ảnh; THẺ CHỮ (không ảnh) cho từ chưa có ảnh và cho từ chức năng / câu cố định.
     Id thẻ chữ của từ có trong VOCAB giữ nguyên (v-...), nên khi sau này có ảnh thì thẻ tự có ảnh mà không mất tiến độ ôn."""
@@ -31,6 +35,7 @@ def vocab_cards(images):
         c = dict(id=vid, lesson=v[0], type="vocab", word=v[1], kanji=v[2], romaji=v[3], meaning=v[4], ex=v[6], exvn=v[7])
         if im:
             c.update(img=im["file"], credit=f'{im["artist"][:40]} · {im["license"]}')
+        if ruby(c["ex"]): c["exf"] = ruby(c["ex"])
         out.append(c)
     for n in sorted(LESSONS):
         L = LESSONS[n]
@@ -48,6 +53,7 @@ def vocab_cards(images):
             ro = re.sub(r"[～〜]", "", w[2].split("/")[0]).strip()
             out.append(dict(id=cid, lesson=n, type="vocab", word=word, kanji=(w[1] or "").split("／")[0] if w[1] else "",
                             romaji=ro, meaning=w[3], ex=ex[0], exvn=ex[1]))
+            if ruby(ex[0]): out[-1]["exf"] = ruby(ex[0])
     return out
 
 
@@ -102,8 +108,7 @@ def lesson_html(n, files, page):
   <h1>{L['title']} <span class="jp">{L['jp']}</span></h1>
   <p class="lede">{L['lede']}</p>
 </header>
-<div class="win"><strong>Thành quả của bài này</strong>{L['win']}</div>
-{source_note(m)}"""]
+<div class="win"><strong>Thành quả của bài này</strong>{L['win']}</div>"""]
     s = 1
     out.append(section(s, "Ôn lại trước khi học"))
     out.append('<p>Làm hết thẻ đến hạn ở <a href="../flashcards.html">trang ôn flashcard</a> trước. Rồi trả lời 3 câu này <strong>từ trí nhớ</strong> — đừng mở lại bài cũ.</p>')
@@ -205,14 +210,6 @@ def lesson_html(n, files, page):
     out.append('<div class="recall">Nghỉ 5 phút, rồi không nhìn màn hình:<ol>' + "".join(f"<li>{r}</li>" for r in L["recall"])
                + '</ol>Tự chấm bằng bài này và <a href="../reference/minna-grammar.html">bảng ngữ pháp</a>. Chỗ phải cố mới nhớ ra chính là chỗ đang được ghi vào trí nhớ dài hạn.</div>')
 
-    s += 1
-    u, t, d = L["primary"]
-    out.append(section(s, "Nguồn nên đọc"))
-    out.append(f'<p><strong>Chính:</strong> phần giải thích ngữ pháp bài {m} trong <em>bản dịch & giải thích ngữ pháp tiếng Việt</em> của Minna no Nihongo I (3A Corporation) — bạn đã có sách. '
-               f'<strong>Đọc thêm trực tuyến:</strong> <a href="{u}">{t}</a> — {d}</p>')
-    used = sorted({k for k in C if C[k][0] in "".join(g[2] for g in L["grammar"])})
-    if used:
-        out.append('<ol class="sources">' + "".join(f'<li><a href="{C[k][0]}">{C[k][1]}</a></li>' for k in used) + "</ol>")
     out.append('<div class="ask"><strong>Hỏi lại giáo viên</strong>Mình (Claude) là giáo viên của bạn. Chỗ nào chưa rõ — trợ từ, ngữ điệu, câu trong sách, muốn đổi ảnh thẻ — cứ hỏi trong phiên chat. Làm xong phần “Nhớ lại”, báo kết quả để mình ghi nhận tiến độ.</div>')
     out.append(f'<p class="hint"><a href="../kanji.html#bai-{n}">Kanji của bài này →</a> · <a href="../practice.html">Luyện tự chọn: bốc từ vựng ngẫu nhiên →</a></p>')
     p, nx = files.get(n - 1), files.get(n + 1)
@@ -302,7 +299,7 @@ def numbers_reference(page):
 <h2>0 – 10</h2><div class="table-wrap"><table>{t1}</table></div>
 <p>4 còn đọc し, 7 còn đọc しち, 9 còn đọc く — gặp lại trong giờ và tháng. Ghép số: 11 じゅういち, 20 にじゅう, 47 よんじゅうなな.</p>
 <h2>Hàng trăm, nghìn, vạn</h2><div class="table-wrap"><table>{t2}</table></div>
-<p>Tiếng Nhật nhóm số theo <strong>vạn</strong> (4 chữ số): 23.000 = にまん さんぜん; 150.000 = じゅうごまん.<sup class="cite"><a href="{C['num'][0]}">[Tae Kim]</a></sup></p>
+<p>Tiếng Nhật nhóm số theo <strong>vạn</strong> (4 chữ số): 23.000 = にまん さんぜん; 150.000 = じゅうごまん.</p>
 <h2>Giờ và phút</h2><div class="table-wrap"><table><tr><th></th><th>giờ</th><th>phút</th></tr>{t3}</table></div>
 <p>Phút 20, 30…: にじゅっぷん, さんじゅっぷん; 30 phút còn nói <span class="jp">はん</span>. Sáng / chiều: ごぜん／ごご đứng trước giờ.</p>
 <h2>Thứ trong tuần</h2><div class="table-wrap"><table>{t6}</table></div>
