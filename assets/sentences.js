@@ -3896,7 +3896,7 @@ window.SENTENCES = {
    [
     "いい（よい）",
     "ii (yoi)",
-    "tốt (quá khứ: よかったです)",
+    "tốt (quá khứ: よかったです); ［コーヒーが］いいです = thích [cà phê] hơn",
     "きのうは てんきが よかったです。",
     "Hôm qua thời tiết đẹp."
    ],
@@ -4493,7 +4493,7 @@ window.SENTENCES = {
    [
     "コピーします",
     "kopii shimasu",
-    "photo",
+    "photocopy: sao chép, photo",
     "この しりょうを コピーして ください。",
     "Hãy photo tài liệu này."
    ],

@@ -12588,7 +12588,7 @@ window.CARDS = [
   "word": "いい",
   "kanji": "",
   "romaji": "ii (yoi)",
-  "meaning": "tốt (quá khứ: よかったです)",
+  "meaning": "tốt (quá khứ: よかったです); ［コーヒーが］いいです = thích [cà phê] hơn",
   "ex": "きのうは てんきが よかったです。",
   "exvn": "Hôm qua thời tiết đẹp."
  },
@@ -13185,7 +13185,7 @@ window.CARDS = [
   "word": "コピーします",
   "kanji": "",
   "romaji": "kopii shimasu",
-  "meaning": "photo",
+  "meaning": "photocopy: sao chép, photo",
   "ex": "この しりょうを コピーして ください。",
   "exvn": "Hãy photo tài liệu này."
  },
