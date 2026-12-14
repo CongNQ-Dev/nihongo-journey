@@ -20140,17 +20140,6 @@ window.CARDS = [
   "exvn": "Tôi đã đọc truyện tranh ở Bảo tàng Manga."
  },
  {
-  "id": "w46-minnanogakkou",
-  "lesson": 46,
-  "type": "vocab",
-  "word": "みんなの がっこう",
-  "kanji": "みんなの 学校",
-  "romaji": "minna no gakkou",
-  "meaning": "“Trường học của mọi người” (trường tiếng Nhật hư cấu)",
-  "ex": "みんなの がっこうで にほんごを べんきょうして います。",
-  "exvn": "Tôi đang học tiếng Nhật ở “Trường học của mọi người”."
- },
- {
   "id": "w46-sorenara",
   "lesson": 46,
   "type": "vocab",

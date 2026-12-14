@@ -11475,13 +11475,6 @@ window.SENTENCES = {
     "Tôi đã đọc truyện tranh ở Bảo tàng Manga."
    ],
    [
-    "みんなの がっこう",
-    "minna no gakkou",
-    "“Trường học của mọi người” (trường tiếng Nhật hư cấu)",
-    "みんなの がっこうで にほんごを べんきょうして います。",
-    "Tôi đang học tiếng Nhật ở “Trường học của mọi người”."
-   ],
-   [
     "それなら",
     "sore nara",
     "nếu vậy thì",

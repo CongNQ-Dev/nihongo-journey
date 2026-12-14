@@ -8,6 +8,7 @@
 - Đối chiếu từ điển mở (`tools/verify_dict.py`): 251 chữ Hán vs KANJIDIC2; 1450 cặp (cách đọc, chữ viết) vs JMdict, 1386 khớp, 64 không khớp là tên riêng, viết tắt, câu giao tiếp, cụm đếm, vài dạng chia.
 - Câu ví dụ Tatoeba (CC BY 2.0 FR): 931 mục, đã đọc từng câu, kèm furigana do Tatoeba tạo (`tools/tatoeba_furi.py`). Bản dịch chỉ có tiếng Anh.
 - Bảng đối chiếu từng bài với giáo trình (`reference/doi-chieu/`, `tools/doi_chieu.py`), liên kết Tae Kim đúng mục (`tools/taekim_map.py`), đề thử kiểu JLPT N5/N4 tự sinh từ từ vựng đã đối chiếu JMdict (`jlpt.html`).
+- Đã so nghĩa tiếng Việt của 2651 từ với gloss tiếng Anh/Pháp của MinnaNoDS (không phải sách giấy); sửa コピーします, いい, ～さん. Đã xoá tên trường hư cấu "みんなの がっこう"; checker bỏ qua mục sách ghi "fictive".
 - Ghi nguồn: EDRDG, KanjiVG, Wikimedia Commons, Tatoeba ở trang ghi nguồn, README, NOTES.
 
 ## Chưa có nguồn hoặc chưa đối chiếu (nói rõ khi báo cáo với người học)

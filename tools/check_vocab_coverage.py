@@ -77,7 +77,8 @@ def main():
             continue
         mine = by[m]; miss = []; moved = []; n = 0
         for w in ds[key]:
-            if not include_fic and "fictitious" in (w["meaning"].get("en") or ""):
+            mean = (w["meaning"].get("en") or "") + " " + (w["meaning"].get("fr") or "")
+            if not include_fic and ("fictitious" in mean or "fictive" in mean):
                 continue
             n += 1
             cand = variants(w["kana"]) | variants(w.get("kanji"))
