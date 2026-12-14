@@ -12588,7 +12588,7 @@ window.CARDS = [
   "word": "いい",
   "kanji": "",
   "romaji": "ii (yoi)",
-  "meaning": "tốt (quá khứ: よかったです)",
+  "meaning": "tốt (quá khứ: よかったです); ［コーヒーが］いいです = thích [cà phê] hơn",
   "ex": "きのうは てんきが よかったです。",
   "exvn": "Hôm qua thời tiết đẹp."
  },
@@ -13185,7 +13185,7 @@ window.CARDS = [
   "word": "コピーします",
   "kanji": "",
   "romaji": "kopii shimasu",
-  "meaning": "photo",
+  "meaning": "photocopy: sao chép, photo",
   "ex": "この しりょうを コピーして ください。",
   "exvn": "Hãy photo tài liệu này."
  },
@@ -20138,17 +20138,6 @@ window.CARDS = [
   "meaning": "Bảo tàng Manga Kyoto",
   "ex": "マンガミュージアムで マンガを よみました。",
   "exvn": "Tôi đã đọc truyện tranh ở Bảo tàng Manga."
- },
- {
-  "id": "w46-minnanogakkou",
-  "lesson": 46,
-  "type": "vocab",
-  "word": "みんなの がっこう",
-  "kanji": "みんなの 学校",
-  "romaji": "minna no gakkou",
-  "meaning": "“Trường học của mọi người” (trường tiếng Nhật hư cấu)",
-  "ex": "みんなの がっこうで にほんごを べんきょうして います。",
-  "exvn": "Tôi đang học tiếng Nhật ở “Trường học của mọi người”."
  },
  {
   "id": "w46-sorenara",

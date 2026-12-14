@@ -3896,7 +3896,7 @@ window.SENTENCES = {
    [
     "いい（よい）",
     "ii (yoi)",
-    "tốt (quá khứ: よかったです)",
+    "tốt (quá khứ: よかったです); ［コーヒーが］いいです = thích [cà phê] hơn",
     "きのうは てんきが よかったです。",
     "Hôm qua thời tiết đẹp."
    ],
@@ -4493,7 +4493,7 @@ window.SENTENCES = {
    [
     "コピーします",
     "kopii shimasu",
-    "photo",
+    "photocopy: sao chép, photo",
     "この しりょうを コピーして ください。",
     "Hãy photo tài liệu này."
    ],
@@ -11473,13 +11473,6 @@ window.SENTENCES = {
     "Bảo tàng Manga Kyoto",
     "マンガミュージアムで マンガを よみました。",
     "Tôi đã đọc truyện tranh ở Bảo tàng Manga."
-   ],
-   [
-    "みんなの がっこう",
-    "minna no gakkou",
-    "“Trường học của mọi người” (trường tiếng Nhật hư cấu)",
-    "みんなの がっこうで にほんごを べんきょうして います。",
-    "Tôi đang học tiếng Nhật ở “Trường học của mọi người”."
    ],
    [
     "それなら",

@@ -38,7 +38,7 @@ _w41 = [
     ("まご／おまごさん", "孫／お孫さん", "mago / omagosan", "cháu (của mình / người khác)", "おまごさんに おもちゃを やりました。", "Tôi đã cho cháu của anh đồ chơi."),
     ("おじ／おじさん／おば／おばさん", "", "oji / ojisan / oba / obasan", "chú, bác (của mình / người khác), cô, dì", "おばさんに かわいい ふくを いただきました。", "Tôi nhận được bộ quần áo dễ thương từ dì."),
     ("かんりにん", "管理人", "kanrinin", "người quản lý toà nhà", "かんりにんが てつだって くださいました。", "Người quản lý đã giúp tôi."),
-    ("～さん", "", "-san", "hậu tố (ví dụ ～ちゃん)", "おまごさんは かわいいですね。", "Cháu của anh dễ thương nhỉ."),
+    ("～さん", "", "-san", "hậu tố thêm vào tên nghề để gọi người làm nghề đó (ví dụ: はなやさん = chủ tiệm hoa)", "おまごさんは かわいいですね。", "Cháu của anh dễ thương nhỉ."),
     ("このあいだ", "この間", "kono aida", "hôm nọ", "このあいだ ぶちょうに ごちそうして いただきました。", "Hôm nọ tôi được trưởng phòng đãi."),
     ("ひとこと", "", "hitokoto", "vài lời", "ひとこと おねがいします。", "Xin nói vài lời."),
     ("～ずつ", "", "-zutsu", "mỗi ~", "ふたりに ひとつずつ くださいました。", "Họ cho mỗi người một cái."),
