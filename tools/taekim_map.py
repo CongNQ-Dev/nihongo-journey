@@ -40,13 +40,15 @@ MAP = {
     41: [("favors", "Giving and Receiving", "やる／くれる／もらう và dạng lịch sự"), ("honorific", "Honorific and Humble Forms", "いただく／くださる")],
     43: [("similarity", "Similarity or hearsay", "phần 「～そう」 (trông có vẻ)")],
     44: [("easyhard", "Actions that are easy or hard to do", "「～やすい」／「～にくい」"), ("surunaru", "Using する and なる with the に particle", "「～くする」, 「～にする」")],
+    45: [("compound", "Compound Sentences", "phần 「のに」 nghĩa “mặc dù”")],
     46: [("timeactions", "Time-specific actions", "phần 「ばかり」 (vừa mới)"), ("should", "Things that should be a certain way", "phần 「はず」")],
     47: [("similarity", "Similarity or hearsay", "「みたい」, 「よう」, 「そうだ」 (nghe nói)")],
     48: [("causepass", "Causative and Passive Verbs", "phần Causative Verbs")],
     49: [("honorific", "Honorific and Humble Forms", "phần Honorific")],
     50: [("honorific", "Honorific and Humble Forms", "phần Humble")],
 }
-# Bài chưa có mục khớp xác nhận (giữ link mục lục): 34 (とおりに／あとで), 42 (ために／のに), 45 (ばあい／のに).
+# Bài chưa có mục khớp xác nhận (giữ link mục lục): 34 (とおりに／あとで／ないで), 42 (ために／のに chỉ mục đích).
+# Đã tải và tìm chuỗi trong các trang Tae Kim liên quan (2026-12-19): không có phần nào về とおりに, あとで, ために; 「ばあい」 chỉ lướt qua trong feasibility. Bài 45 chỉ khớp phần 「のに」.
 
 
 def html(m):

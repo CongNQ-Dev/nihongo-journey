@@ -15,8 +15,10 @@
 - Khoảng 1650 mục còn dùng câu ví dụ tự soạn. Mục nhiều từ (／) và mục ngữ pháp (～) chưa có câu Tatoeba. Furigana của Tatoeba không có chuyên gia duyệt.
 - Nghĩa tiếng Việt, hội thoại, giải thích ngữ pháp, việc chọn chữ Hán: do người soạn tự viết, chưa có nguồn.
 - Hán Việt của 着 lấy từ Wiktionary, nên đối chiếu thêm từ điển Hán Việt giấy.
-- Đề thử JLPT chỉ là đề tự sinh (từ vựng/chữ Hán), không phải đề chính thức. Chưa có chặng N3 trở lên.
+- Đề thử JLPT chỉ là đề tự sinh (từ vựng/chữ Hán và điền trợ từ を／へ／から／まで từ câu ví dụ), không phải đề chính thức. Dạng điền trợ từ có thể có câu khác cũng đúng. Chưa có đọc hiểu, chưa có chặng N3 trở lên.
 - Chưa có người Nhật kiểm tra câu ví dụ.
+- `tools/taekim_map.py` không còn được `minna_pages.py` import (link Tae Kim đã bỏ khỏi trang bài). Bài 34 và 42 không có mục Tae Kim khớp (đã tìm ngày 2026-12-19); bài 45 chỉ khớp phần 「のに」.
+- Không nới điều kiện lọc Tatoeba: nới sẽ đưa vào câu có từ chưa học tới bài đó, trái quy tắc câu ví dụ trong `CLAUDE.md`.
 - 104 từ còn thẻ chữ vì chưa tìm được ảnh đúng nghĩa. Wikimedia trả 429 khi tải từ IP cloud, nên tìm ảnh nên làm trên máy cá nhân (`tools/fetch_images.py`, ứng viên ở `tools/candidates.json`).
 
 ## Quy trình sau mỗi thay đổi (theo `CLAUDE.md`)
