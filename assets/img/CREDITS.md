@@ -246,6 +246,7 @@
 | v-mikan.jpg | [Citrus unshiu 20101118 a.jpg](https://commons.wikimedia.org/wiki/File:Citrus_unshiu_20101118_a.jpg) | Batholith (talk) | Public domain |
 | v-sandoicchi.jpg | [Sandwiches Vienna.jpg](https://commons.wikimedia.org/wiki/File:Sandwiches_Vienna.jpg) | Jebulon | CC0 |
 | v-karee.jpg | [Beef curry rice 003.jpg](https://commons.wikimedia.org/wiki/File:Beef_curry_rice_003.jpg) | Ocdp | CC0 |
+| v-hagaki.jpg | [Burns on Ayr Postcard 1899.jpg](https://commons.wikimedia.org/wiki/File:Burns_on_Ayr_Postcard_1899.jpg) | Unknown author. | Public domain |
 | v-fuutou.jpg | [Convert ru kosmos065.jpg](https://commons.wikimedia.org/wiki/File:Convert_ru_kosmos065.jpg) | Anizotropia | Public domain |
 | v-hikouki.jpg | [B737-800 - F-HUYM from Transavia during refueling.jpg](https://commons.wikimedia.org/wiki/File:B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg) | Hugo LUC | CC BY-SA 4.0 |
 | v-onigiri.jpg | [Onigiri 001.jpg](https://commons.wikimedia.org/wiki/File:Onigiri_001.jpg) | Ocdp | CC0 |
@@ -268,15 +269,18 @@
 | v-suizokukan.jpg | [Okinawa Aquarium.jpg](https://commons.wikimedia.org/wiki/File:Okinawa_Aquarium.jpg) | Jordy Meow | CC BY-SA 3.0 |
 | v-eakon.jpg | [Packaged terminal air conditioner.jpg](https://commons.wikimedia.org/wiki/File:Packaged_terminal_air_conditioner.jpg) | Central Avenue | CC BY 4.0 |
 | v-pasupooto.jpg | [Indian Biometric Passport (2026) 01.jpg](https://commons.wikimedia.org/wiki/File:Indian_Biometric_Passport_(2026)_01.jpg) | Gpkp | CC BY-SA 4.0 |
+| v-chizu.jpg | [Atlas de Wit 1698-pl044-Utrecht-KB PPN 145205088.jpg](https://commons.wikimedia.org/wiki/File:Atlas_de_Wit_1698-pl044-Utrecht-KB_PPN_145205088.jpg) | Frederik de Wit | Public domain |
 | v-shio.jpg | [Salt, sugar and pepper shakers.jpg](https://commons.wikimedia.org/wiki/File:Salt,_sugar_and_pepper_shakers.jpg) | Paul Goyette | CC BY-SA 2.0 |
 | v-satou.jpg | [Sugar 2xmacro.jpg](https://commons.wikimedia.org/wiki/File:Sugar_2xmacro.jpg) | Lauri Andler (Phantom) | CC BY-SA 3.0 |
 | v-denki.jpg | [Lâmpadas.jpg](https://commons.wikimedia.org/wiki/File:L%C3%A2mpadas.jpg) | Marcello Casal Jr/Agência Brasil | CC BY 3.0 br |
 | v-sutoobu.jpg | [JapaneseKeroseneHeater.jpg](https://commons.wikimedia.org/wiki/File:JapaneseKeroseneHeater.jpg) | Douglas P. Perkins | CC BY 3.0 |
 | v-terebi.jpg | [Polytechnical Museum television set Šilelis-405D 20150214 165008.JPG](https://commons.wikimedia.org/wiki/File:Polytechnical_Museum_television_set_%C5%A0ilelis-405D_20150214_165008.JPG) | Svetlov Artem | CC BY 4.0 |
+| v-katarogu.jpg | [Sears, Robuck & Co. letterhead 1907.jpg](https://commons.wikimedia.org/wiki/File:Sears,_Robuck_%26_Co._letterhead_1907.jpg) | Sears, Roebuck &amp; Co. | Public domain |
 | v-jikokuhyou.jpg | [202506 Last train timetable in Kyoto-Kawaramachi Station.jpg](https://commons.wikimedia.org/wiki/File:202506_Last_train_timetable_in_Kyoto-Kawaramachi_Station.jpg) | Jonashtand | CC BY-SA 4.0 |
 | v-fuku.jpg | [Clothes stall, Pool Market, Cornwall - October 2022 (1).jpg](https://commons.wikimedia.org/wiki/File:Clothes_stall,_Pool_Market,_Cornwall_-_October_2022_(1).jpg) | Mutney | CC0 |
 | v-haisha.jpg | [A dental chair in a dentist clinic in North Carolina, United States.jpg](https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg) | Harrison Keely | CC BY 4.0 |
 | v-tokoya.jpg | [Barber Shop "Kinotoko" in the Museum Meiji Mura.jpg](https://commons.wikimedia.org/wiki/File:Barber_Shop_%22Kinotoko%22_in_the_Museum_Meiji_Mura.jpg) | Motokoka | CC BY-SA 4.0 |
+| v-chuushajou.jpg | [Car park sensor.jpg](https://commons.wikimedia.org/wiki/File:Car_park_sensor.jpg) | ProjectManhattan | CC0 |
 | v-tatemono.jpg | [TOKYO PORTCITY TAKESHIBA OFFICE TOWER 01.jpg](https://commons.wikimedia.org/wiki/File:TOKYO_PORTCITY_TAKESHIBA_OFFICE_TOWER_01.jpg) | ノボホショコロトソ | CC BY 4.0 |
 | v-shawaa.jpg | [High speed shower filtered.jpg](https://commons.wikimedia.org/wiki/File:High_speed_shower_filtered.jpg) | JovanCormac | CC BY 2.0 |
 | v-otera.jpg | [Exterior facade of Kannon Hall Buddhist temple with Goshikimaku Buddhist flags Ninna-ji Kyoto Japan.jpg](https://commons.wikimedia.org/wiki/File:Exterior_facade_of_Kannon_Hall_Buddhist_temple_with_Goshikimaku_Buddhist_flags_Ninna-ji_Kyoto_Japan.jpg) | Basile Morin | CC BY-SA 4.0 |
@@ -288,51 +292,75 @@
 | v-ofuro.jpg | [Japanese bathtub.jpg](https://commons.wikimedia.org/wiki/File:Japanese_bathtub.jpg) | BradBeattie | CC BY-SA 3.0 |
 | v-gomibako.jpg | [Notice to stop using trash can by Covid-19 Pandemic.jpg](https://commons.wikimedia.org/wiki/File:Notice_to_stop_using_trash_can_by_Covid-19_Pandemic.jpg) | KKPCW | CC BY-SA 4.0 |
 | v-taionkei.jpg | [2023 Elektroniczny termometr lekarski.jpg](https://commons.wikimedia.org/wiki/File:2023_Elektroniczny_termometr_lekarski.jpg) | Jacek Halicki | CC BY-SA 4.0 |
+| v-hokenshou.jpg | [Health Expenditure per capita OECD 2013.png](https://commons.wikimedia.org/wiki/File:Health_Expenditure_per_capita_OECD_2013.png) | ZH8000 | CC BY-SA 3.0 |
+| v-repooto.jpg | [President Trump and First Lady Melania Trump's Trip to the United Kingdom (47995720426).jpg](https://commons.wikimedia.org/wiki/File:President_Trump_and_First_Lady_Melania_Trump%27s_Trip_to_the_United_Kingdom_(47995720426).jpg) | The White House from Washington, DC | Public domain |
 | v-uma.jpg | [Horse standing on the Beach.jpg](https://commons.wikimedia.org/wiki/File:Horse_standing_on_the_Beach.jpg) | Alnitak-Alnilam-Mintaka | CC BY-SA 4.0 |
 | v-doubutsuen.jpg | [Hiroshima City Asa Zoological Park 1.jpg](https://commons.wikimedia.org/wiki/File:Hiroshima_City_Asa_Zoological_Park_1.jpg) | Spiegel さん https://www.flickr.com/photos/spiegel/ | CC BY 2.0 |
+| v-nikki.jpg | [The Diary of a Young Girl at the Anne Frank Zentrum.jpg](https://commons.wikimedia.org/wiki/File:The_Diary_of_a_Young_Girl_at_the_Anne_Frank_Zentrum.jpg) | Rodrigo Galindez | CC BY 2.0 |
 | v-genkin.jpg | [10 Yen (Japan).jpg](https://commons.wikimedia.org/wiki/File:10_Yen_(Japan).jpg) | AKS.9955 | Public domain |
 | v-gorufu.jpg | [Putting green at the Royal Canberra Golf Club 4.JPG](https://commons.wikimedia.org/wiki/File:Putting_green_at_the_Royal_Canberra_Golf_Club_4.JPG) | Neuroxic | CC BY 4.0 |
 | v-sumou.jpg | [Jungyo 2026 Paris sumo tournament.jpg](https://commons.wikimedia.org/wiki/File:Jungyo_2026_Paris_sumo_tournament.jpg) | OtharLuin | CC0 |
 | v-pachinko.jpg | [Pachinko parlor (2623498000).jpg](https://commons.wikimedia.org/wiki/File:Pachinko_parlor_(2623498000).jpg) | KimonBerlin | CC BY-SA 2.0 |
 | v-sadou.jpg | [Japanese tea ceremony 20100502 Japan Matsuri 07.jpg](https://commons.wikimedia.org/wiki/File:Japanese_tea_ceremony_20100502_Japan_Matsuri_07.jpg) | Georges Seguin (Okki) | CC BY-SA 3.0 |
 | v-ikebana.jpg | [Ikebana exhibition at Meguro Gajoen 2018 10.jpg](https://commons.wikimedia.org/wiki/File:Ikebana_exhibition_at_Meguro_Gajoen_2018_10.jpg) | Gryffindor | CC0 |
+| v-biza.jpg | [ROC National Without Registration Passport Datapage.jpg](https://commons.wikimedia.org/wiki/File:ROC_National_Without_Registration_Passport_Datapage.jpg) | National Immigration Agency, Republic of China | Public domain |
 | v-kimono.jpg | [Woman in kimono (52291892512).jpg](https://commons.wikimedia.org/wiki/File:Woman_in_kimono_(52291892512).jpg) | Sergiy Galyonkin from Raleigh, USA | CC BY-SA 2.0 |
+| v-sarariiman.jpg | [Rush hour Tokyo.jpg](https://commons.wikimedia.org/wiki/File:Rush_hour_Tokyo.jpg) | Chris 73 | CC BY-SA 3.0 |
 | v-sakkaa.jpg | [Championship-Soccer-Stadium-SW-View-2024-08-03.jpg](https://commons.wikimedia.org/wiki/File:Championship-Soccer-Stadium-SW-View-2024-08-03.jpg) | Haruhi8 | CC0 |
 | v-paatii.jpg | [Party in Hammond Louisiana - 30 is the new 20 - Tricia Mylet Anthony.jpg](https://commons.wikimedia.org/wiki/File:Party_in_Hammond_Louisiana_-_30_is_the_new_20_-_Tricia_Mylet_Anthony.jpg) | Tammy Anthony Baker | CC BY 2.0 |
 | v-nyuusu.jpg | [News Studio Mohona TV-Rezowan.jpg](https://commons.wikimedia.org/wiki/File:News_Studio_Mohona_TV-Rezowan.jpg) | Rezowan | CC BY-SA 4.0 |
 | v-supiichi.jpg | [Secretary Blinken Delivers Keynote Speech at RSA Conference 2024.jpg](https://commons.wikimedia.org/wiki/File:Secretary_Blinken_Delivers_Keynote_Speech_at_RSA_Conference_2024.jpg) | U.S. Department of State | Public domain |
+| v-shushou.jpg | [Emblem of the Prime Minister of Japan (Red).png](https://commons.wikimedia.org/wiki/File:Emblem_of_the_Prime_Minister_of_Japan_(Red).png) | Zagyoso, Barryob, DerFuchs, and Ayumu Ozaki / Prime Minister | Public domain |
+| v-kooto.jpg | [Covert Coat.jpg](https://commons.wikimedia.org/wiki/File:Covert_Coat.jpg) | Toxophilus | CC BY-SA 4.0 |
+| v-suutsu.jpg | [Three Piece (SBW) Tweed – Yellow-Olive-Taupe Windowpane Harris Tweed Suit.jpg](https://commons.wikimedia.org/wiki/File:Three_Piece_(SBW)_Tweed_%E2%80%93_Yellow-Olive-Taupe_Windowpane_Harris_Tweed_Suit.jpg) | BNTailor | CC BY-SA 4.0 |
 | v-boushi.jpg | [Sun hat caps.jpg](https://commons.wikimedia.org/wiki/File:Sun_hat_caps.jpg) | Ikhadeejatu | CC BY-SA 4.0 |
 | v-megane.jpg | [Glasses black.jpg](https://commons.wikimedia.org/wiki/File:Glasses_black.jpg) | عدنان حليم | CC BY-SA 4.0 |
 | v-futon.jpg | [Futon and desk in a Ryokan.jpg](https://commons.wikimedia.org/wiki/File:Futon_and_desk_in_a_Ryokan.jpg) | David McKelvey | CC BY 2.0 |
+| v-oshiire.jpg | [Futons ranges.jpg](https://commons.wikimedia.org/wiki/File:Futons_ranges.jpg) | Ruizo at French Wikipedia | Public domain |
 | v-apaato.jpg | [Apartment building in unidentified location in Japan - 画像 022.jpg](https://commons.wikimedia.org/wiki/File:Apartment_building_in_unidentified_location_in_Japan_-_%E7%94%BB%E5%83%8F_022.jpg) | ぶーーーーーた | CC BY-SA 3.0 |
+| v-shingou.jpg | [Japanese signal aokibashi.jpg](https://commons.wikimedia.org/wiki/File:Japanese_signal_aokibashi.jpg) | わいはま | CC BY-SA 3.0 |
 | v-kousaten.jpg | [Tokyo Shibuya Scramble Crossing 2018-10-09.jpg](https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg) | Benh LIEU SONG (Flickr) | CC BY-SA 2.0 |
 | v-kouban.jpg | [Koban (police box) from Sudo-cho.jpg](https://commons.wikimedia.org/wiki/File:Koban_(police_box)_from_Sudo-cho.jpg) | MichaelMaggs | CC BY-SA 3.0 |
 | v-gasorinsutando.jpg | [Gas Station, Tokyo outskirts, Japan.jpg](https://commons.wikimedia.org/wiki/File:Gas_Station,_Tokyo_outskirts,_Japan.jpg) | AhmedAlElg | CC BY-SA 4.0 |
 | v-okashi.jpg | [Summer wagashi 10.jpg](https://commons.wikimedia.org/wiki/File:Summer_wagashi_10.jpg) | Douglas Perkins | CC0 |
 | v-hikkoshi.jpg | [Mayflower Moving Truck Ypsilanti Michigan.JPG](https://commons.wikimedia.org/wiki/File:Mayflower_Moving_Truck_Ypsilanti_Michigan.JPG) | Dwight Burdette | CC BY 3.0 |
+| v-hoomusutei.jpg | [Family eating meal.jpg](https://commons.wikimedia.org/wiki/File:Family_eating_meal.jpg) | National Cancer Institute | Public domain |
+| v-ojiisan.jpg | [My Grandfather Photo from January 17.JPG](https://commons.wikimedia.org/wiki/File:My_Grandfather_Photo_from_January_17.JPG) | Diego Grez | CC BY-SA 3.0 |
+| v-obaasan.jpg | [Grandmother and granddaughter＿taiwan.jpg](https://commons.wikimedia.org/wiki/File:Grandmother_and_granddaughter%EF%BC%BFtaiwan.jpg) | 邱鈺鋒 | CC BY-SA 4.0 |
 | v-inaka.jpg | [Field of green (6088657138).jpg](https://commons.wikimedia.org/wiki/File:Field_of_green_(6088657138).jpg) | rumpleteaser from Nagoya, Japan | CC BY 2.0 |
 | v-taishikan.jpg | [Chinese flag on the building of Chinese Embassy in the Portland Palace in London, June 2013.jpg](https://commons.wikimedia.org/wiki/File:Chinese_flag_on_the_building_of_Chinese_Embassy_in_the_Portland_Palace_in_London,_June_2013.jpg) | Chmee2 | CC BY-SA 3.0 |
 | v-kagi.jpg | [Various keys on keyring.jpg](https://commons.wikimedia.org/wiki/File:Various_keys_on_keyring.jpg) | Pittigrilli | CC BY-SA 4.0 |
+| v-gomi.jpg | [Lixo-reciclável-UFRN.jpg](https://commons.wikimedia.org/wiki/File:Lixo-recicl%C3%A1vel-UFRN.jpg) | Patrick – Patrick | CC BY-SA 3.0 |
 | v-bin.jpg | [Glass bottles next to glass recycling containers, Hillegersberg, Rotterdam (2021) 05.jpg](https://commons.wikimedia.org/wiki/File:Glass_bottles_next_to_glass_recycling_containers,_Hillegersberg,_Rotterdam_(2021)_05.jpg) | Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © | CC BY-SA 4.0 |
 | v-kan.jpg | [Berber limited Edition, 2019.jpg](https://commons.wikimedia.org/wiki/File:Berber_limited_Edition,_2019.jpg) | Habib M'henni | CC BY-SA 4.0 |
 | v-koosu.jpg | [Language course class room, Nov 2021 Bonn.jpg](https://commons.wikimedia.org/wiki/File:Language_course_class_room,_Nov_2021_Bonn.jpg) | Ibrahim Husain Meraj | CC BY-SA 4.0 |
+| v-chikoku.jpg | [2010-07-20 Black windup alarm clock face.jpg](https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg) | Sun Ladder | CC BY-SA 3.0 |
 | v-petto.jpg | [Cat and Dog Cuddling.jpg](https://commons.wikimedia.org/wiki/File:Cat_and_Dog_Cuddling.jpg) | SeanT313 | CC BY-SA 4.0 |
 | v-tori.jpg | [Small Minivet in Saswad August 2025 by Tisha Mukherjee 01.jpg](https://commons.wikimedia.org/wiki/File:Small_Minivet_in_Saswad_August_2025_by_Tisha_Mukherjee_01.jpg) | Tisha Mukherjee | CC BY-SA 4.0 |
 | v-hanabi.jpg | [Sumidagawa Fireworks Festival 2023 (53327943742).jpg](https://commons.wikimedia.org/wiki/File:Sumidagawa_Fireworks_Festival_2023_(53327943742).jpg) | Dick Thomas Johnson from Tokyo, Japan | CC BY 2.0 |
 | v-keshiki.jpg | [Mt Technical from Lewis tops, Lewis Pass Scenic Reserve, New Zealand 06.jpg](https://commons.wikimedia.org/wiki/File:Mt_Technical_from_Lewis_tops,_Lewis_Pass_Scenic_Reserve,_New_Zealand_06.jpg) | Michal Klajban | CC BY-SA 4.0 |
 | v-dougu.jpg | [Caisse à outils avec petit outillage.JPG](https://commons.wikimedia.org/wiki/File:Caisse_%C3%A0_outils_avec_petit_outillage.JPG) | Rieul Techer | CC BY-SA 4.0 |
+| v-dorama.jpg | [RCA 630-TS Television.jpg](https://commons.wikimedia.org/wiki/File:RCA_630-TS_Television.jpg) | Fletcher6 | CC BY-SA 3.0 |
 | v-kashu.jpg | [DSC 7919 A singer performs on stage at the Central Pattaya Beach Food Festival holding a microphone and delivering a song under the event lights.jpg](https://commons.wikimedia.org/wiki/File:DSC_7919_A_singer_performs_on_stage_at_the_Central_Pattaya_Beach_Food_Festival_holding_a_microphone_and_delivering_a_song_under_the_event_lights.jpg) | PattayaPatrol | CC BY-SA 4.0 |
+| v-kyuuryou.jpg | [10000 Yenes (Anverso).jpg](https://commons.wikimedia.org/wiki/File:10000_Yenes_(Anverso).jpg) | Fer1997 | Public domain |
 | v-memo.jpg | [Giấy ghi việc in sẵn-Preprinted Post it notes.JPG](https://commons.wikimedia.org/wiki/File:Gi%E1%BA%A5y_ghi_vi%E1%BB%87c_in_s%E1%BA%B5n-Preprinted_Post_it_notes.JPG) | Newone | Public domain |
+| v-bangumi.jpg | [MDR Kripo live.jpg](https://commons.wikimedia.org/wiki/File:MDR_Kripo_live.jpg) | không rõ | CC BY-SA 3.0 |
 | v-saifu.jpg | [Leather bi-fold wallet by Eugene Pik (2021) 04.jpg](https://commons.wikimedia.org/wiki/File:Leather_bi-fold_wallet_by_Eugene_Pik_(2021)_04.jpg) | Eugenepik | CC BY-SA 4.0 |
+| v-koppu.jpg | [Drinkware.jpg](https://commons.wikimedia.org/wiki/File:Drinkware.jpg) | rawpixel.com | CC0 |
 | v-fukuro.jpg | [Hemdchentuete.jpg](https://commons.wikimedia.org/wiki/File:Hemdchentuete.jpg) | Phrontis | CC BY-SA 3.0 |
+| v-wasuremono.jpg | [TfL lost property office on Baker Street - geograph.org.uk - 1404542.jpg](https://commons.wikimedia.org/wiki/File:TfL_lost_property_office_on_Baker_Street_-_geograph.org.uk_-_1404542.jpg) | Andy F | CC BY-SA 2.0 |
 | v-kasa.jpg | [M0354 000727-005 1.jpg](https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg) | MONNIN Jacques | CC BY-SA 3.0 |
+| v-posutaa.jpg | [Chemin de fer du Midi - Tauzin Louis (1910).jpg](https://commons.wikimedia.org/wiki/File:Chemin_de_fer_du_Midi_-_Tauzin_Louis_(1910).jpg) | Louis Tauzin | Public domain |
 | v-karendaa.jpg | [WallCalendar.jpg](https://commons.wikimedia.org/wiki/File:WallCalendar.jpg) | Claudio Elias | Public domain |
 | v-hondana.jpg | [Part of a bookshelf containing books by ancient philosophers (1.1).jpg](https://commons.wikimedia.org/wiki/File:Part_of_a_bookshelf_containing_books_by_ancient_philosophers_(1.1).jpg) | Roman Eisele | CC BY-SA 4.0 |
+| v-kabe.jpg | [Dry Stone Wall - Blackmile Lane, Grendon, Northamptonshire.jpg](https://commons.wikimedia.org/wiki/File:Dry_Stone_Wall_-_Blackmile_Lane,_Grendon,_Northamptonshire.jpg) | The original uploader was Brookie at English Wikipedia. | CC BY-SA 3.0 |
 | v-reizouko.jpg | [Freezer door open on refrigerator in home kitchen in New Orleans, March 2025.jpg](https://commons.wikimedia.org/wiki/File:Freezer_door_open_on_refrigerator_in_home_kitchen_in_New_Orleans,_March_2025.jpg) | Infrogmation of New Orleans | CC BY-SA 2.0 |
 | v-tenrankai.jpg | [Melaka Art Gallery - Exhibition Hall.jpg](https://commons.wikimedia.org/wiki/File:Melaka_Art_Gallery_-_Exhibition_Hall.jpg) | Chongkian | CC BY-SA 4.0 |
 | v-kekkonshiki.jpg | [Japanese wedding. Before 1902.jpg](https://commons.wikimedia.org/wiki/File:Japanese_wedding._Before_1902.jpg) | Unknown authorUnknown author | Public domain |
 | v-kyoukai.jpg | [Cedar Grove Christian Church Dott PA1.jpg](https://commons.wikimedia.org/wiki/File:Cedar_Grove_Christian_Church_Dott_PA1.jpg) | Acroterion | CC BY-SA 4.0 |
+| v-daigakuin.jpg | [2024 Yasuda Auditorium - Tokyo University.jpg](https://commons.wikimedia.org/wiki/File:2024_Yasuda_Auditorium_-_Tokyo_University.jpg) | Kakidai | CC BY-SA 4.0 |
 | v-eigakan.jpg | [Tengis Movie Theater - Screen.jpg](https://commons.wikimedia.org/wiki/File:Tengis_Movie_Theater_-_Screen.jpg) | Fred Cherrygarden | CC BY-SA 4.0 |
+| v-mura.jpg | [Bourton-on-the-Water 2010 PD 09.JPG](https://commons.wikimedia.org/wiki/File:Bourton-on-the-Water_2010_PD_09.JPG) | Bin im Garten | CC BY-SA 3.0 |
 | v-tokai.jpg | [The Big Apple.jpg](https://commons.wikimedia.org/wiki/File:The_Big_Apple.jpg) | Kenny Louie | CC BY 2.0 |
 | v-uenokouen.jpg | [Hanami Matsuri picknick in Ueno park, Tokyo Japan.jpg](https://commons.wikimedia.org/wiki/File:Hanami_Matsuri_picknick_in_Ueno_park,_Tokyo_Japan.jpg) | EllieBellie25 | CC BY-SA 4.0 |
 | v-pikaso.jpg | [The Blue Room, by Pablo Picasso.jpg](https://commons.wikimedia.org/wiki/File:The_Blue_Room,_by_Pablo_Picasso.jpg) | Pablo Picasso | Public domain |
@@ -343,13 +371,17 @@
 | v-taiyou.jpg | [Bright Shades Of Sky Ans Sparkling Sun , Aligarh.jpg](https://commons.wikimedia.org/wiki/File:Bright_Shades_Of_Sky_Ans_Sparkling_Sun_,_Aligarh.jpg) | Khanahmedsam | CC BY-SA 4.0 |
 | v-hoshi.jpg | [Stars in the night sky above the boreal forest, Chisasibi, Quebec, Canada.jpg](https://commons.wikimedia.org/wiki/File:Stars_in_the_night_sky_above_the_boreal_forest,_Chisasibi,_Quebec,_Canada.jpg) | Carl Young | CC BY-SA 4.0 |
 | v-kaze.jpg | [Flickr - ronsaunders47 - I wonder which way the wind normally blows around here.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_I_wonder_which_way_the_wind_normally_blows_around_here.jpg) | Ronald Saunders from Warrington, UK | CC BY-SA 2.0 |
+| v-infuruenza.jpg | [Defense.gov News Photo 041028-N-9864S-021.jpg](https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_041028-N-9864S-021.jpg) | Airman Joseph R Schmitt, U.S. Navy | Public domain |
 | v-enjin.jpg | [Двигатель ВАЗ-2108, вид сверху, экземпляр музея АвтоВАЗ.jpg](https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C_%D0%92%D0%90%D0%97-2108,_%D0%B2%D0%B8%D0%B4_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83,_%D1%8D%D0%BA%D0%B7%D0%B5%D0%BC%D0%BF%D0%BB%D1%8F%D1%80_%D0%BC%D1%83%D0%B7%D0%B5%D1%8F_%D0%90%D0%B2%D1%82%D0%BE%D0%92%D0%90%D0%97.jpg) | U51N433 | CC BY 4.0 |
 | v-chiimu.jpg | [Volleyball players who attack each other.jpg](https://commons.wikimedia.org/wiki/File:Volleyball_players_who_attack_each_other.jpg) | Alfian bhatok | CC BY-SA 4.0 |
 | v-orinpikku.jpg | [The Olympic Rings in Tokyo 04.jpg](https://commons.wikimedia.org/wiki/File:The_Olympic_Rings_in_Tokyo_04.jpg) | RuinDig/Yuki Uchida | CC BY 4.0 |
 | v-takarakuji.jpg | [Lottery ticket issued by the Formosan Government 1906.jpg](https://commons.wikimedia.org/wiki/File:Lottery_ticket_issued_by_the_Formosan_Government_1906.jpg) | Unknown authorUnknown author | Public domain |
 | v-ishi.jpg | [A small potential rocking stone, Warley Moor - geograph.org.uk - 6932323.jpg](https://commons.wikimedia.org/wiki/File:A_small_potential_rocking_stone,_Warley_Moor_-_geograph.org.uk_-_6932323.jpg) | Humphrey Bolton | CC BY-SA 2.0 |
+| v-oushiza.jpg | [Sidney Hall - Urania's Mirror - Taurus.jpg](https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Taurus.jpg) | Sidney Hall / Adam Cuerden | Public domain |
 | v-koibito.jpg | [Couple holding hands in Kauai (7635480262).jpg](https://commons.wikimedia.org/wiki/File:Couple_holding_hands_in_Kauai_(7635480262).jpg) | Christopher Michel | CC BY 2.0 |
 | v-suidou.jpg | [Water Fountain Frisch.jpg](https://commons.wikimedia.org/wiki/File:Water_Fountain_Frisch.jpg) | Andreas Lischka | CC0 |
+| v-keisatsu.jpg | [HH Polizeihauptmeister MZ.jpg](https://commons.wikimedia.org/wiki/File:HH_Polizeihauptmeister_MZ.jpg) | Daniel Schwen | CC BY-SA 2.5 |
+| v-iriguchi.jpg | [Entrance to Tsurugaoka Hachiman Shrine.jpg](https://commons.wikimedia.org/wiki/File:Entrance_to_Tsurugaoka_Hachiman_Shrine.jpg) | Chris 73 | CC BY-SA 3.0 |
 | v-deguchi.jpg | [Aomori station exit guide sign.jpg](https://commons.wikimedia.org/wiki/File:Aomori_station_exit_guide_sign.jpg) | 運動会プロテインパワー | CC BY-SA 4.0 |
 | v-hijouguchi.jpg | [Taiwan exit sign white backgrounded.jpg](https://commons.wikimedia.org/wiki/File:Taiwan_exit_sign_white_backgrounded.jpg) | Oakw | Public domain |
 | v-sentakuki.jpg | [SAMSUNG WASHING MACHINE.jpg](https://commons.wikimedia.org/wiki/File:SAMSUNG_WASHING_MACHINE.jpg) | Dinkun Chen | CC BY-SA 4.0 |
@@ -358,6 +390,7 @@
 | v-jishin.jpg | [Καταστροφές από σεισμό 28-9-2021 Χουμέρι 0457.jpg](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B1%CF%84%CE%B1%CF%83%CF%84%CF%81%CE%BF%CF%86%CE%AD%CF%82_%CE%B1%CF%80%CF%8C_%CF%83%CE%B5%CE%B9%CF%83%CE%BC%CF%8C_28-9-2021_%CE%A7%CE%BF%CF%85%CE%BC%CE%AD%CF%81%CE%B9_0457.jpg) | C messier | CC BY-SA 4.0 |
 | v-shouyu.jpg | [Soy sauce (5846027636).jpg](https://commons.wikimedia.org/wiki/File:Soy_sauce_(5846027636).jpg) | Dom Pates | CC BY 2.0 |
 | v-soosu.jpg | [Condiments (6888702288).jpg](https://commons.wikimedia.org/wiki/File:Condiments_(6888702288).jpg) | James Petts from London, England | CC BY-SA 2.0 |
+| v-tamanegi.jpg | [Mixed onions.jpg](https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg) | Colin | CC BY-SA 3.0 |
 | v-nabe.jpg | [Yukihira Nabe - Nakao Alumi.jpg](https://commons.wikimedia.org/wiki/File:Yukihira_Nabe_-_Nakao_Alumi.jpg) | Quercus acuta | CC BY-SA 4.0 |
 | v-donburi.jpg | [Pork Chashu Rice Bowl (M) - Kitokito 2023-06-09.jpg](https://commons.wikimedia.org/wiki/File:Pork_Chashu_Rice_Bowl_(M)_-_Kitokito_2023-06-09.jpg) | Andy Li | CC0 |
 | v-oyakodonburi.jpg | [Oyakodon 003.jpg](https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg) | Ocdp | CC0 |
@@ -368,6 +401,7 @@
 | v-shiitoberuto.jpg | [Car seat belt 20160810.jpg](https://commons.wikimedia.org/wiki/File:Car_seat_belt_20160810.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
 | v-shima.jpg | [Islet in the Sea of Japan, Shakotan Peninsula, Hokkaido.jpg? Islet in the Sea of Japan, Shakotan Peninsula, Hokkaido 2.jpg](https://commons.wikimedia.org/wiki/File:Islet_in_the_Sea_of_Japan,_Shakotan_Peninsula,_Hokkaido.jpg%3F_Islet_in_the_Sea_of_Japan,_Shakotan_Peninsula,_Hokkaido_2.jpg) | OKJaguar | CC BY-SA 4.0 |
 | v-minato.jpg | [2024-09-11 HAPPINESS BULKER - IMO 9919515 – Port Angeles WA USA.jpg](https://commons.wikimedia.org/wiki/File:2024-09-11_HAPPINESS_BULKER_-_IMO_9919515_%E2%80%93_Port_Angeles_WA_USA.jpg) | Gordon Leggett | CC BY 4.0 |
+| v-okujou.jpg | [30 Rockefeller Center rooftop.jpg](https://commons.wikimedia.org/wiki/File:30_Rockefeller_Center_rooftop.jpg) | Jwilly77 | CC BY-SA 3.0 |
 | v-rekishi.jpg | [Ancient Egyptian Bronze Spears in Cairo Egyptian Museum 2.jpg](https://commons.wikimedia.org/wiki/File:Ancient_Egyptian_Bronze_Spears_in_Cairo_Egyptian_Museum_2.jpg) | Gary Lee Todd, Ph.D. | CC0 |
 | v-suihanki.jpg | [Rice cooker (240031398).jpg](https://commons.wikimedia.org/wiki/File:Rice_cooker_(240031398).jpg) | allegro Takahi from sendai, Japan | CC BY 2.0 |
 | v-kaaten.jpg | [Gordijnen aan venster.JPG](https://commons.wikimedia.org/wiki/File:Gordijnen_aan_venster.JPG) | Nieuw~commonswiki | CC BY-SA 3.0 |
@@ -377,17 +411,20 @@
 | v-afurika.jpg | [Savanna Elephants (Loxodonta africana) female and young ... (52731073161).jpg](https://commons.wikimedia.org/wiki/File:Savanna_Elephants_(Loxodonta_africana)_female_and_young_..._(52731073161).jpg) | Bernard DUPONT from FRANCE | CC BY-SA 2.0 |
 | v-yakoubasu.jpg | [Tokyu Transses SI3561 PIRATES Aero Queen 1 ex Keikyu Bus.jpg](https://commons.wikimedia.org/wiki/File:Tokyu_Transses_SI3561_PIRATES_Aero_Queen_1_ex_Keikyu_Bus.jpg) | Comyu | CC BY-SA 4.0 |
 | v-sukiijou.jpg | [Naeba ski resort, January 2026 (87653).jpg](https://commons.wikimedia.org/wiki/File:Naeba_ski_resort,_January_2026_(87653).jpg) | Syced | CC0 |
+| v-haikingu.jpg | [Hiking to the Ice Lakes. San Juan National Forest, Colorado.jpg](https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg) | Paxson Woelber | CC BY-SA 4.0 |
 | v-kendou.jpg | [Kendo Jigeiko Dasma 03.jpg](https://commons.wikimedia.org/wiki/File:Kendo_Jigeiko_Dasma_03.jpg) | Ominae | CC BY-SA 4.0 |
 | v-suiei.jpg | [U.S. Army Capt. Shaun McIntosh trains for a swimming race in the pool at Camp Taji, Iraq, May 19, 2011 110519-A-KN258-915.jpg](https://commons.wikimedia.org/wiki/File:U.S._Army_Capt._Shaun_McIntosh_trains_for_a_swimming_race_in_the_pool_at_Camp_Taji,_Iraq,_May_19,_2011_110519-A-KN258-915.jpg) | Staff Sgt. Michael Appleby | Public domain |
 | v-kisha.jpg | [Rostov-on-Don. Museum of North Caucasus Railway, steam locomotive LV-0333 P9161402 2350.jpg](https://commons.wikimedia.org/wiki/File:Rostov-on-Don._Museum_of_North_Caucasus_Railway,_steam_locomotive_LV-0333_P9161402_2350.jpg) | Alexxx1979 | CC BY-SA 4.0 |
 | v-kisen.jpg | [Old dominion steamship company LCCN2004666887.jpg](https://commons.wikimedia.org/wiki/File:Old_dominion_steamship_company_LCCN2004666887.jpg) | Popular Graphic Arts | Public domain |
 | v-koujou.jpg | [A-Factory 20200621.jpg](https://commons.wikimedia.org/wiki/File:A-Factory_20200621.jpg) | 掬茶 | CC BY-SA 4.0 |
 | v-tango.jpg | [Tango Porteño.jpg](https://commons.wikimedia.org/wiki/File:Tango_Porte%C3%B1o.jpg) | Manticora87 | CC BY-SA 4.0 |
+| v-shopan.jpg | [Chopin, by Wodzinska.JPG](https://commons.wikimedia.org/wiki/File:Chopin,_by_Wodzinska.JPG) | Maria Wodzińska | Public domain |
 | v-raitokyoudai.jpg | [First flight3.jpg](https://commons.wikimedia.org/wiki/File:First_flight3.jpg) | John T. Daniels | Public domain |
 | v-kome.jpg | [Short-grain rice (japonica).jpg](https://commons.wikimedia.org/wiki/File:Short-grain_rice_(japonica).jpg) | ch1310 | CC0 |
 | v-mugi.jpg | [Sunset-over-the-wheat-field-featured.jpg](https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg) | Dreamy Pixel | CC BY 4.0 |
 | v-sekiyu.jpg | [Rig Attaka by bloesafir - panoramio - Bloesafir Pamanjagau (1).jpg](https://commons.wikimedia.org/wiki/File:Rig_Attaka_by_bloesafir_-_panoramio_-_Bloesafir_Pamanjagau_(1).jpg) | Bloesafir Pamanjagau | CC BY 3.0 |
 | v-insutantoraamen.jpg | [Nissin Cup noodle and Soup noodle 2.jpg](https://commons.wikimedia.org/wiki/File:Nissin_Cup_noodle_and_Soup_noodle_2.jpg) | Corpse Reviver | CC BY 3.0 |
+| v-dorobou.jpg | [Burglar.jpg](https://commons.wikimedia.org/wiki/File:Burglar.jpg) | Unknown authorUnknown author | Public domain |
 | v-keikan.jpg | [USMC-090403-M-2577D-031.jpg](https://commons.wikimedia.org/wiki/File:USMC-090403-M-2577D-031.jpg) | Unknown authorUnknown author | Public domain |
 | v-waarudokappu.jpg | [Germany champions 2014 FIFA World Cup.jpg](https://commons.wikimedia.org/wiki/File:Germany_champions_2014_FIFA_World_Cup.jpg) | Danilo Borges/Portal da Copa copa2014.gov.br Licença Creativ | CC BY 3.0 |
 | v-toudaiji.jpg | [Golden Hall of Todaiji Temple in Nara, Japan, 20240819 1621 4846.jpg](https://commons.wikimedia.org/wiki/File:Golden_Hall_of_Todaiji_Temple_in_Nara,_Japan,_20240819_1621_4846.jpg) | Jakub Hałun | CC BY 4.0 |
@@ -401,11 +438,13 @@
 | v-kenchikuka.jpg | [Hugman-Silber-Architects-blueprint-1.jpg](https://commons.wikimedia.org/wiki/File:Hugman-Silber-Architects-blueprint-1.jpg) | Answir | CC BY-SA 4.0 |
 | v-kagakusha.jpg | [Scientist in a laboratory Esculab.jpg](https://commons.wikimedia.org/wiki/File:Scientist_in_a_laboratory_Esculab.jpg) | Esculab | CC0 |
 | v-murasakishikibu.jpg | [Murasaki-Shikibu-composing-Genji-Monogatari.png](https://commons.wikimedia.org/wiki/File:Murasaki-Shikibu-composing-Genji-Monogatari.png) | Tosa Mitsuoki (1617 - 1691) | Public domain |
+| v-sekaiisan.jpg | [Himeji castle in may 2015.jpg](https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg) | Nikos Kitsakis | CC BY-SA 4.0 |
 | v-akachan.jpg | [A smiling baby.jpg](https://commons.wikimedia.org/wiki/File:A_smiling_baby.jpg) | Kenny Louie from Vancouver, Canada | CC BY 2.0 |
 | v-shougakkou.jpg | [Suzuka City Kasado Elementary School (Mie pref. Japan、July 27, 2020)1.jpg](https://commons.wikimedia.org/wiki/File:Suzuka_City_Kasado_Elementary_School_(Mie_pref._Japan%E3%80%81July_27,_2020)1.jpg) | Edotih Yno | CC BY-SA 4.0 |
 | v-chuugakkou.jpg | [Asahichō junior high school (Matsudo) 911435612760573.jpg](https://commons.wikimedia.org/wiki/File:Asahich%C5%8D_junior_high_school_(Matsudo)_911435612760573.jpg) | Higa4 | CC0 |
 | v-kaigan.jpg | [Miyako seashore (52204538824).jpg](https://commons.wikimedia.org/wiki/File:Miyako_seashore_(52204538824).jpg) | Raita Futo from Tokyo, Japan | CC BY 2.0 |
 | v-yubiwa.jpg | [Silver ring with chalcedony and peaches by ASQ.jpg](https://commons.wikimedia.org/wiki/File:Silver_ring_with_chalcedony_and_peaches_by_ASQ.jpg) | W.carter | CC BY 4.0 |
+| v-hanko.jpg | [A East Asian Seal used to belong to a merchant in the 1930s and 40s.jpg](https://commons.wikimedia.org/wiki/File:A_East_Asian_Seal_used_to_belong_to_a_merchant_in_the_1930s_and_40s.jpg) | 損齋 | CC BY-SA 4.0 |
 | v-futago.jpg | [Twins 2004.jpg](https://commons.wikimedia.org/wiki/File:Twins_2004.jpg) | Glow at Danish Wikipedia | CC BY-SA 3.0 |
 | v-genbakudoomu.jpg | [Genbaku Dome04-r.JPG](https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG) | Oilstreet | CC BY 2.5 |
 | v-izumotaisha.jpg | [Izumo-taisha shrine, Izumo City; March 2014 (32).jpg](https://commons.wikimedia.org/wiki/File:Izumo-taisha_shrine,_Izumo_City;_March_2014_(32).jpg) | senngokujidai4434 | CC BY 2.0 |
@@ -416,18 +455,28 @@
 | v-kaminari.jpg | [Lightning Storm (115334089).jpeg](https://commons.wikimedia.org/wiki/File:Lightning_Storm_(115334089).jpeg) | Jan Bambach | CC BY-SA 3.0 |
 | v-kaji.jpg | [Firefighters hold open house for Fire Prevention Week (8682149).jpg](https://commons.wikimedia.org/wiki/File:Firefighters_hold_open_house_for_Fire_Prevention_Week_(8682149).jpg) | U.S. Air Force photo by Senior Airman Viviam Chiu | Public domain |
 | v-jiko.jpg | [Japanese car accident.jpg](https://commons.wikimedia.org/wiki/File:Japanese_car_accident.jpg) | Shuets Udono | CC BY-SA 2.0 |
+| v-omiai.jpg | [Aisin-Gioro Pǔjié and Lady Hiro Saga 1937 wedding photo.jpg](https://commons.wikimedia.org/wiki/File:Aisin-Gioro_P%C7%94ji%C3%A9_and_Lady_Hiro_Saga_1937_wedding_photo.jpg) | Unknown authorUnknown author | Public domain |
+| v-kaijou.jpg | [AICC Arusha.jpg](https://commons.wikimedia.org/wiki/File:AICC_Arusha.jpg) | Vince Smith | CC BY-SA 2.0 |
 | v-furonto.jpg | [Reception, front desk 1 - Paris Opera Cadet Hotel.jpg](https://commons.wikimedia.org/wiki/File:Reception,_front_desk_1_-_Paris_Opera_Cadet_Hotel.jpg) | Opera Cadet from PARIS, FRANCE | CC BY-SA 2.0 |
 | v-taoru.jpg | [White Towels - Hotel Room (52858681302).jpg](https://commons.wikimedia.org/wiki/File:White_Towels_-_Hotel_Room_(52858681302).jpg) | Tony Webster | CC BY 2.0 |
 | v-sekken.jpg | [Nature Bar soap.jpg](https://commons.wikimedia.org/wiki/File:Nature_Bar_soap.jpg) | MarliesVH | CC BY 4.0 |
 | v-torakku.jpg | [Pakistani truck in Karakoram Highway, Passu, Northern Areas, Pakistan.jpg](https://commons.wikimedia.org/wiki/File:Pakistani_truck_in_Karakoram_Highway,_Passu,_Northern_Areas,_Pakistan.jpg) | katorisi | CC BY-SA 3.0 |
+| v-otona.jpg | [Outdoors-man-portrait (cropped).jpg](https://commons.wikimedia.org/wiki/File:Outdoors-man-portrait_(cropped).jpg) | Abhi Puthenpurackal | CC0 |
 | v-seijinshiki.jpg | [Coming of Age Day 成人の日 5.jpg](https://commons.wikimedia.org/wiki/File:Coming_of_Age_Day_%E6%88%90%E4%BA%BA%E3%81%AE%E6%97%A5_5.jpg) | AshleyBrownPix | CC BY-SA 4.0 |
+| v-ase.jpg | [Sweaty runner.jpg](https://commons.wikimedia.org/wiki/File:Sweaty_runner.jpg) | Chris Hunkeler | CC BY-SA 2.0 |
+| v-tenkiyohou.jpg | [Weather chart example RMetS 2021.png](https://commons.wikimedia.org/wiki/File:Weather_chart_example_RMetS_2021.png) | RMetS | Public domain |
+| v-bounenkai.jpg | [Robatayaki.jpg](https://commons.wikimedia.org/wiki/File:Robatayaki.jpg) | Schellack | CC BY 3.0 |
 | v-marason.jpg | [Runners during marathon Rotterdam.JPG](https://commons.wikimedia.org/wiki/File:Runners_during_marathon_Rotterdam.JPG) | Peter van der Sluijs | CC BY-SA 3.0 |
+| v-kontesuto.jpg | [Celebración del 7 Festival de Tradiciones Canarias en Cuba (2010), princesa dácil.jpg](https://commons.wikimedia.org/wiki/File:Celebraci%C3%B3n_del_7_Festival_de_Tradiciones_Canarias_en_Cuba_(2010),_princesa_d%C3%A1cil.jpg) | Tomas Fernando Camargo | CC BY-SA 4.0 |
 | v-zubon.jpg | [Cotton Trousers of salem.jpg](https://commons.wikimedia.org/wiki/File:Cotton_Trousers_of_salem.jpg) | Thamizhpparithi Maari | CC BY-SA 4.0 |
 | v-ootobai.jpg | [Five children on a motorcycle.jpg](https://commons.wikimedia.org/wiki/File:Five_children_on_a_motorcycle.jpg) | Basile Morin | CC BY-SA 4.0 |
+| v-bakudan.jpg | [B-61 bomb.jpg](https://commons.wikimedia.org/wiki/File:B-61_bomb.jpg) | Unknown authorUnknown author | Public domain |
 | v-untenshu.jpg | [Sleeping taxi driver @ Toyama Park @ Shinjuku (9379196138).jpg](https://commons.wikimedia.org/wiki/File:Sleeping_taxi_driver_@_Toyama_Park_@_Shinjuku_(9379196138).jpg) | Guilhem Vellut from Annecy, France | CC BY 2.0 |
+| v-hannin.jpg | [ICE.XCheckII.3cops1arrest.jpg](https://commons.wikimedia.org/wiki/File:ICE.XCheckII.3cops1arrest.jpg) | U.S. Immigration and Customs Enforcement (Department of Home | Public domain |
 | v-gohho.jpg | [Vincent van Gogh - Sunflowers (Metropolitan Museum of Art).jpg](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sunflowers_(Metropolitan_Museum_of_Art).jpg) | Vincent van Gogh | Public domain |
 | v-tanabatamatsuri.jpg | [Vegalta SENDAI Tanabata, the decorations of Sendai Star Festival.JPG](https://commons.wikimedia.org/wiki/File:Vegalta_SENDAI_Tanabata,_the_decorations_of_Sendai_Star_Festival.JPG) | neuropower | Public domain |
 | v-nagasaki.jpg | [20190202 Nagasaki harbor-2.jpg](https://commons.wikimedia.org/wiki/File:20190202_Nagasaki_harbor-2.jpg) | Balon Greyjoy | CC0 |
+| v-sendai.jpg | [211028 Sendai Airport Sendai Miyagi prefecture Japan01bs.jpg](https://commons.wikimedia.org/wiki/File:211028_Sendai_Airport_Sendai_Miyagi_prefecture_Japan01bs.jpg) | 663highland | CC BY-SA 4.0 |
 | v-saru.jpg | [Wildlife primate monkey-of-japan macaca-fuscata closeup 31-05-2010.jpg](https://commons.wikimedia.org/wiki/File:Wildlife_primate_monkey-of-japan_macaca-fuscata_closeup_31-05-2010.jpg) | Alfonsopazphoto | CC BY-SA 3.0 |
 | v-omocha.jpg | [P1171110 Ancient children toys in Kizhi.JPG](https://commons.wikimedia.org/wiki/File:P1171110_Ancient_children_toys_in_Kizhi.JPG) | English: Andrew Krizhanovsky Русский: Андрей Крижановский | Public domain |
 | v-ehon.jpg | [Mother reads an open picture book with two children at home.jpg](https://commons.wikimedia.org/wiki/File:Mother_reads_an_open_picture_book_with_two_children_at_home.jpg) | Shixart1985 | CC BY 2.0 |
@@ -438,6 +487,7 @@
 | v-tebukuro.jpg | [Leather gloves and ear warmers.jpg](https://commons.wikimedia.org/wiki/File:Leather_gloves_and_ear_warmers.jpg) | Kristin from Oslo, Norway | CC BY 2.0 |
 | v-youchien.jpg | [Kindergarten Sports Festival; September 2013 (12).jpeg](https://commons.wikimedia.org/wiki/File:Kindergarten_Sports_Festival;_September_2013_(12).jpeg) | MIKI Yoshihito from Sapporo City, Hokkaido, Japan | CC BY 2.0 |
 | v-kame.jpg | [Green sea turtle (Chelonia mydas) Moorea.jpg](https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg) | Charles J. Sharp | CC BY-SA 4.0 |
+| v-ohimesama.jpg | [HinaDolls-Emperor-Empress-topplatform2011.jpg](https://commons.wikimedia.org/wiki/File:HinaDolls-Emperor-Empress-topplatform2011.jpg) | Nesnad | CC BY-SA 3.0 |
 | v-kemuri.jpg | [Charcoal and smoke, crop.jpg](https://commons.wikimedia.org/wiki/File:Charcoal_and_smoke,_crop.jpg) | Tomascastelazo | CC BY-SA 4.0 |
 | v-baggu.jpg | [Handbags (ST660 5 03) - Kostuum Accessoire - MoMu Antwerp.jpg](https://commons.wikimedia.org/wiki/File:Handbags_(ST660_5_03)_-_Kostuum_Accessoire_-_MoMu_Antwerp.jpg) | không rõ | CC BY-SA 4.0 |
 | v-otoshidama.jpg | [Otoshidama. (2156745461).jpg](https://commons.wikimedia.org/wiki/File:Otoshidama._(2156745461).jpg) | John Nakamura Remy | CC BY-SA 2.0 |
@@ -447,52 +497,82 @@
 | v-sennuki.jpg | [Bottle opener keychain.jpg](https://commons.wikimedia.org/wiki/File:Bottle_opener_keychain.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
 | v-kankiri.jpg | [Kitchen-Modern-Can-Opener.jpg](https://commons.wikimedia.org/wiki/File:Kitchen-Modern-Can-Opener.jpg) | Evan-Amos | Public domain |
 | v-kanzume.jpg | [-2022-10-29 Tin Ham display, Morrisons, Cromer.JPG](https://commons.wikimedia.org/wiki/File:-2022-10-29_Tin_Ham_display,_Morrisons,_Cromer.JPG) | Kolforn (Kolforn) I'd appreciate if you could mail me (Kolfo | CC BY-SA 4.0 |
+| v-noshibukuro.jpg | [DihuaMarketRat.jpg](https://commons.wikimedia.org/wiki/File:DihuaMarketRat.jpg) | BCody80 | Public domain |
 | v-furoshiki.jpg | [Furoshiki, traditional japanese wrapping technique with cloths (3).jpg](https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(3).jpg) | Culture Japon | CC BY-SA 4.0 |
+| v-soroban.jpg | [چرتکه ژاپنی.jpg](https://commons.wikimedia.org/wiki/File:%DA%86%D8%B1%D8%AA%DA%A9%D9%87_%DA%98%D8%A7%D9%BE%D9%86%DB%8C.jpg) | Alisamadi60 | CC BY-SA 4.0 |
 | v-kappumen.jpg | [Cup Noodles.jpg](https://commons.wikimedia.org/wiki/File:Cup_Noodles.jpg) | Yumi Kimura from Yokohama, JAPAN | CC BY-SA 2.0 |
 | v-chikinraamen.jpg | [Instant noodles of Argentina.jpg](https://commons.wikimedia.org/wiki/File:Instant_noodles_of_Argentina.jpg) | Horacio Cambeiro | CC BY 3.0 |
 | v-piramiddo.jpg | [All Gizah Pyramids.jpg](https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg) | Ricardo Liberato | CC BY-SA 2.0 |
 | v-beetooben.jpg | [Scott Gentling, Ludwig van Beethoven.jpg](https://commons.wikimedia.org/wiki/File:Scott_Gentling,_Ludwig_van_Beethoven.jpg) | Scott Gentling | CC BY-SA 4.0 |
 | v-poorando.jpg | [Old Town Market Square., 2026, Warsaw, Poland.jpg](https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square.,_2026,_Warsaw,_Poland.jpg) | Igor123121 | CC BY 4.0 |
+| v-roon.jpg | [Petrevene 18.jpg](https://commons.wikimedia.org/wiki/File:Petrevene_18.jpg) | Ibovec | CC BY-SA 3.0 |
+| v-ronbun.jpg | [Licentiate thesis from Chalmers, Sweden.jpg](https://commons.wikimedia.org/wiki/File:Licentiate_thesis_from_Chalmers,_Sweden.jpg) | Netha Hussain | CC BY-SA 4.0 |
 | v-gasorin.jpg | [Race Trac gas pump Louisiana 14 May 2025.jpg](https://commons.wikimedia.org/wiki/File:Race_Trac_gas_pump_Louisiana_14_May_2025.jpg) | Infrogmation | CC BY-SA 4.0 |
+| v-panfuretto.jpg | [Arizona Limited brochure 1940.jpg](https://commons.wikimedia.org/wiki/File:Arizona_Limited_brochure_1940.jpg) | Rock Island and Southern Pacific Railroads | Public domain |
 | v-bara.jpg | [Comestible rose in the Laquenexy orchard garden, Moselle, France (01).jpg](https://commons.wikimedia.org/wiki/File:Comestible_rose_in_the_Laquenexy_orchard_garden,_Moselle,_France_(01).jpg) | M0tty | CC BY-SA 4.0 |
 | v-doraibu.jpg | [Scenic drive Theodore Roosevelt NP north unit ND2.jpg](https://commons.wikimedia.org/wiki/File:Scenic_drive_Theodore_Roosevelt_NP_north_unit_ND2.jpg) | Acroterion | CC BY-SA 4.0 |
 | v-kaiin.jpg | [National Union of Journalists Membership Card Denis Pekarev.jpg](https://commons.wikimedia.org/wiki/File:National_Union_of_Journalists_Membership_Card_Denis_Pekarev.jpg) | Wavepainter | CC BY-SA 4.0 |
+| v-namida.jpg | [Tears .jpg](https://commons.wikimedia.org/wiki/File:Tears_.jpg) | Reji Jacob | CC BY-SA 3.0 |
 | v-kuuki.jpg | [Sky Forest Clouds.jpg](https://commons.wikimedia.org/wiki/File:Sky_Forest_Clouds.jpg) | Unknown authorUnknown author | CC0 |
+| v-washoku.jpg | [Breakfast at Tamahan Ryokan, Kyoto.jpg](https://commons.wikimedia.org/wiki/File:Breakfast_at_Tamahan_Ryokan,_Kyoto.jpg) | MichaelMaggs | CC BY-SA 3.0 |
+| v-youshoku.jpg | [Omurice by Taimeiken.jpg](https://commons.wikimedia.org/wiki/File:Omurice_by_Taimeiken.jpg) | Kanesue | CC BY 2.0 |
+| v-okazu.jpg | [Makunouchi bento.jpg](https://commons.wikimedia.org/wiki/File:Makunouchi_bento.jpg) | Kanko* | CC BY 2.0 |
 | v-shinguru.jpg | [Single room in Victoria hotel in Minsk.jpg](https://commons.wikimedia.org/wiki/File:Single_room_in_Victoria_hotel_in_Minsk.jpg) | Наталья Бутрим | CC0 |
 | v-tsuin.jpg | [Deluxe Room - Twin beds.jpg](https://commons.wikimedia.org/wiki/File:Deluxe_Room_-_Twin_beds.jpg) | Holidayinnklg | CC BY-SA 3.0 |
 | v-sentakumono.jpg | [Drying laundry, Umag, Istria, Croatia.jpg](https://commons.wikimedia.org/wiki/File:Drying_laundry,_Umag,_Istria,_Croatia.jpg) | Michal Klajban | CC BY-SA 4.0 |
 | v-dibuidii.jpg | [Lazos&Qriom DVD&BD.jpg](https://commons.wikimedia.org/wiki/File:Lazos%26Qriom_DVD%26BD.jpg) | Mr.ちゅらさん | CC BY-SA 4.0 |
+| v-katto.jpg | [Haircut in ISS ISS026-E-017736 (15 Jan. 2011).jpg](https://commons.wikimedia.org/wiki/File:Haircut_in_ISS_ISS026-E-017736_(15_Jan._2011).jpg) | NASA | Public domain |
 | v-shanpuu.jpg | [Best Ways to Wash Your Hair - 50888163892.jpg](https://commons.wikimedia.org/wiki/File:Best_Ways_to_Wash_Your_Hair_-_50888163892.jpg) | geehairimages | CC BY 2.0 |
+| v-shooto.jpg | [Black bob haircut.jpg](https://commons.wikimedia.org/wiki/File:Black_bob_haircut.jpg) | Alex Neman | CC0 |
 | v-tansu.jpg | [Miniature Chest of Drawers.jpg](https://commons.wikimedia.org/wiki/File:Miniature_Chest_of_Drawers.jpg) | Claire H. from New York City, USA | CC BY-SA 2.0 |
 | v-hoshousho.jpg | [Tatung TAC-11C-MBI warranty card 6A4W23900134.jpg](https://commons.wikimedia.org/wiki/File:Tatung_TAC-11C-MBI_warranty_card_6A4W23900134.jpg) | Solomon203 | CC BY-SA 4.0 |
+| v-ryoushuusho.jpg | [ReceiptSwiss.jpg](https://commons.wikimedia.org/wiki/File:ReceiptSwiss.jpg) | Audrius Meskauskas (Audriusa) | CC BY-SA 3.0 |
 | v-kyanpu.jpg | [Zagedan Ridge, Camping tent, Caucasus Mountains.jpg](https://commons.wikimedia.org/wiki/File:Zagedan_Ridge,_Camping_tent,_Caucasus_Mountains.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
 | v-ume.jpg | [Ume (plum) Blossoms (110506857).jpg](https://commons.wikimedia.org/wiki/File:Ume_(plum)_Blossoms_(110506857).jpg) | rumpleteaser from Nagoya, Japan | CC BY 2.0 |
 | v-mezamashidokei.jpg | [Classic alarm clock 20180513.jpg](https://commons.wikimedia.org/wiki/File:Classic_alarm_clock_20180513.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
+| v-kakariin.jpg | [Kalauz.jpg](https://commons.wikimedia.org/wiki/File:Kalauz.jpg) | Ciladis | CC0 |
 | v-okurimono.jpg | [Doll Toy Foil Wrapped Package - DPLA - 22650c4d556e6a06c179b2547de37cc0 (page 2).jpg](https://commons.wikimedia.org/wiki/File:Doll_Toy_Foil_Wrapped_Package_-_DPLA_-_22650c4d556e6a06c179b2547de37cc0_(page_2).jpg) | không rõ | Public domain |
+| v-rebaa.jpg | [RollsRoyceGearStick.jpg](https://commons.wikimedia.org/wiki/File:RollsRoyceGearStick.jpg) | Etan J. Tal | CC BY-SA 4.0 |
+| v-takuhaibin.jpg | [Toyota QD200 201.JPG](https://commons.wikimedia.org/wiki/File:Toyota_QD200_201.JPG) | 天然ガス | CC BY-SA 3.0 |
 | v-gasurenji.jpg | [Gas stove flame.jpg](https://commons.wikimedia.org/wiki/File:Gas_stove_flame.jpg) | Ivan Radic | CC BY 2.0 |
 | v-sutereo.jpg | [Sony TC-K670 CDP-212 und TA-F220 (cleaned).jpg](https://commons.wikimedia.org/wiki/File:Sony_TC-K670_CDP-212_und_TA-F220_(cleaned).jpg) | Sony_TC-K670_CDP-212_und_TA-F220.jpg: Norbert Schnitzler der | CC BY-SA 3.0 |
 | v-chuusha.jpg | [Syringe (NIH BioArt 505).png](https://commons.wikimedia.org/wiki/File:Syringe_(NIH_BioArt_505).png) | Courtesy of NIAID Ryan Kissinger | Public domain |
 | v-yuka.jpg | [Wooden floor by Henry Söderlund.jpg](https://commons.wikimedia.org/wiki/File:Wooden_floor_by_Henry_S%C3%B6derlund.jpg) | Henry Söderlund | CC BY 2.0 |
+| v-beru.jpg | [Bienenkorbglocke.jpg](https://commons.wikimedia.org/wiki/File:Bienenkorbglocke.jpg) | Membeth | CC0 |
+| v-shisutemu.jpg | [IBM System360 Mainframe.jpg](https://commons.wikimedia.org/wiki/File:IBM_System360_Mainframe.jpg) | Erik Pitti | CC BY 2.0 |
 | v-patokaa.jpg | [Toyota CROWN 2.0 TURBO S 2WD (3BA-ARS220) used as a patrol car of Nara Prefectural Police with winter tires.jpg](https://commons.wikimedia.org/wiki/File:Toyota_CROWN_2.0_TURBO_S_2WD_(3BA-ARS220)_used_as_a_patrol_car_of_Nara_Prefectural_Police_with_winter_tires.jpg) | Tokumeigakarinoaoshima | CC0 |
 | v-kyuukyuusha.jpg | [Nago Okinawa Ambulance-01.jpg](https://commons.wikimedia.org/wiki/File:Nago_Okinawa_Ambulance-01.jpg) | CEphoto, Uwe Aranas | CC BY-SA 3.0 |
+| v-daitouryou.jpg | [Stuart-george-washington-constable-1797.jpg](https://commons.wikimedia.org/wiki/File:Stuart-george-washington-constable-1797.jpg) | Gilbert Stuart | Public domain |
 | v-nou.jpg | [Brain model 12.jpg](https://commons.wikimedia.org/wiki/File:Brain_model_12.jpg) | John Campbell | CC BY 2.0 |
 | v-keshouhin.jpg | [Various makeup brushes.jpg](https://commons.wikimedia.org/wiki/File:Various_makeup_brushes.jpg) | Shixart1985 | CC BY 2.0 |
+| v-hakase.jpg | [Columbia University PhD.jpg](https://commons.wikimedia.org/wiki/File:Columbia_University_PhD.jpg) | Jjazz76 | CC0 |
 | v-guamu.jpg | [Asan Invasion Beach, Guam - Flickr - kla4067.jpg](https://commons.wikimedia.org/wiki/File:Asan_Invasion_Beach,_Guam_-_Flickr_-_kla4067.jpg) | Ron Reiring from Inland Empire of Southern California, USA | CC BY 2.0 |
 | v-kariforunia.jpg | [Golden Gate Bridge Yang Ming Line.jpg](https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_Yang_Ming_Line.jpg) | Cary Bass | CC BY-SA 3.0 |
 | v-iran.jpg | [Shah Mosque (Isfahan).jpg](https://commons.wikimedia.org/wiki/File:Shah_Mosque_(Isfahan).jpg) | Amir Pashaei | CC BY-SA 4.0 |
+| v-jinkou.jpg | [Shibuya Crossing in July 2026.jpg](https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_in_July_2026.jpg) | Gatorfan252525 | CC BY-SA 4.0 |
+| v-juku.jpg | [Yoyogi Seminer Nagoya.JPG](https://commons.wikimedia.org/wiki/File:Yoyogi_Seminer_Nagoya.JPG) | 次席補佐 | Public domain |
+| v-seito.jpg | [Indian schoolgirls 1.jpg](https://commons.wikimedia.org/wiki/File:Indian_schoolgirls_1.jpg) | Seriousprof | CC BY-SA 4.0 |
 | v-shougakusei.jpg | [Elementary school children at Izumo 2014-09-03.jpg](https://commons.wikimedia.org/wiki/File:Elementary_school_children_at_Izumo_2014-09-03.jpg) | Cheng-en Cheng | CC BY-SA 2.0 |
+| v-shuuji.jpg | [Japanese Calligraphy Brush.jpg](https://commons.wikimedia.org/wiki/File:Japanese_Calligraphy_Brush.jpg) | Ph0kin | CC BY-SA 3.0 |
 | v-saakasu.jpg | [Circus tent near Berlin Main Station.jpg](https://commons.wikimedia.org/wiki/File:Circus_tent_near_Berlin_Main_Station.jpg) | Андрей Романенко | CC BY-SA 4.0 |
 | v-supiido.jpg | [Speedometer (kmh).JPG](https://commons.wikimedia.org/wiki/File:Speedometer_(kmh).JPG) | Bluescan sv.wiki | Public domain |
+| v-sukejuuru.jpg | [WeeklySchedule.png](https://commons.wikimedia.org/wiki/File:WeeklySchedule.png) | không rõ | Public domain |
 | v-fairu.jpg | [Schnellhefter Kunststoff.jpg](https://commons.wikimedia.org/wiki/File:Schnellhefter_Kunststoff.jpg) | Rico Heil (silmaril) | CC BY-SA 3.0 |
 | v-basutei.jpg | [Fukumichi-Iriguchi Bus Stop, Echigo Kotsu, Japan 02.jpg](https://commons.wikimedia.org/wiki/File:Fukumichi-Iriguchi_Bus_Stop,_Echigo_Kotsu,_Japan_02.jpg) | Tomo | CC BY 2.0 |
 | v-haizara.jpg | [Ashtray ছাই পাত্র 2020-06-18.jpg](https://commons.wikimedia.org/wiki/File:Ashtray_%E0%A6%9B%E0%A6%BE%E0%A6%87_%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0_2020-06-18.jpg) | খাঁ শুভেন্দু | CC BY-SA 4.0 |
 | v-mausu.jpg | [Lab mouse mg 3263.jpg](https://commons.wikimedia.org/wiki/File:Lab_mouse_mg_3263.jpg) | Rama | CC BY-SA 2.0 fr |
 | v-nooberushou.jpg | [Nobel prize medal for medicine, Sweden, 1945, to Sir Alexander Fleming (1881-1955) who discovered Penicillin. On display at the National Museum of Scotland.jpg](https://commons.wikimedia.org/wiki/File:Nobel_prize_medal_for_medicine,_Sweden,_1945,_to_Sir_Alexander_Fleming_(1881-1955)_who_discovered_Penicillin._On_display_at_the_National_Museum_of_Scotland.jpg) | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 |
+| v-kouenkai.jpg | [ADFA Lecture Theatres.jpg](https://commons.wikimedia.org/wiki/File:ADFA_Lecture_Theatres.jpg) | Kurt Barnett | CC BY-SA 3.0 |
+| v-sakka.jpg | [Kusakabe Kimbei - Writing Letter (large).jpg](https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_Writing_Letter_(large).jpg) | Kusakabe_Kimbei | Public domain |
 | v-toukyoudaigaku.jpg | [Akamon University of Tokyo - historical - 2008 April 29 B.jpg](https://commons.wikimedia.org/wiki/File:Akamon_University_of_Tokyo_-_historical_-_2008_April_29_B.jpg) | Nesnad | CC BY 4.0 |
+| v-igakubu.jpg | [MMSA Checking Blood Pressure.JPG](https://commons.wikimedia.org/wiki/File:MMSA_Checking_Blood_Pressure.JPG) | Kilbosh | CC BY-SA 3.0 |
+| v-gaido.jpg | [Tour Guide.jpg](https://commons.wikimedia.org/wiki/File:Tour_Guide.jpg) | Si Griffiths | CC BY-SA 3.0 |
 | v-edotoukyouhakubutsukan.jpg | [Edo-Tokyo Museum.jpg](https://commons.wikimedia.org/wiki/File:Edo-Tokyo_Museum.jpg) | Wiiii | CC BY-SA 3.0 |
 | v-kirin.jpg | [Three giraffes 01.jpg](https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg) | Byrdyak | CC BY-SA 4.0 |
 | v-myunhen.jpg | [Munich Marienplatz Baustelle in July 2024 02.jpg](https://commons.wikimedia.org/wiki/File:Munich_Marienplatz_Baustelle_in_July_2024_02.jpg) | Srihari Thalla | CC BY-SA 4.0 |
 | v-arubamu.jpg | [Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768 (2).jpg](https://commons.wikimedia.org/wiki/File:Ur_Photografiskt_Album_f%C3%B6r_%C3%A5r_1861_%C3%B6fver_f%C3%A5ngar_f%C3%B6rvarade_%C3%A5_Landskrona_f%C3%A4stning_-_NMA.0056768_(2).jpg) | Mats Landin | CC0 |
+| v-kougai.jpg | [Bangsar.JPG](https://commons.wikimedia.org/wiki/File:Bangsar.JPG) | Melancholia i at en.wikipedia | Public domain |
+| v-shoukin.jpg | [110512-F-PO994-029 Annual Volunteer Recognition Ceremony 2011 Moody Air Force Base.jpg](https://commons.wikimedia.org/wiki/File:110512-F-PO994-029_Annual_Volunteer_Recognition_Ceremony_2011_Moody_Air_Force_Base.jpg) | không rõ | Public domain |
 | v-amerika.jpg | [Statue of Liberty, NY.jpg](https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg) | William Warby | CC BY 2.0 |
 | v-igirisu.jpg | [Big Ben at sunset - 2014-10-27 17-30.jpg](https://commons.wikimedia.org/wiki/File:Big_Ben_at_sunset_-_2014-10-27_17-30.jpg) | Colin | CC BY-SA 4.0 |
 | v-indo.jpg | [Taj Mahal in March 2004.jpg](https://commons.wikimedia.org/wiki/File:Taj_Mahal_in_March_2004.jpg) | Dhirad, picture edited by J. A. Knudsen | CC BY-SA 3.0 |
@@ -507,6 +587,7 @@
 | v-kaado.jpg | [Credit-cards.jpg](https://commons.wikimedia.org/wiki/File:Credit-cards.jpg) | Lotus Head from Johannesburg, Gauteng, South Africa | CC BY-SA 2.5 |
 | v-shaapupenshiru.jpg | [Rotring 600 mechanical pencil 0.5 mm silver.jpg](https://commons.wikimedia.org/wiki/File:Rotring_600_mechanical_pencil_0.5_mm_silver.jpg) | Alex P. Kok | CC BY-SA 4.0 |
 | v-shiidii.jpg | [8 cd-da disc-to-1 mini mp3-cd.jpg](https://commons.wikimedia.org/wiki/File:8_cd-da_disc-to-1_mini_mp3-cd.jpg) | Toshi sanyoshi | CC BY-SA 4.0 |
+| v-rajio.jpg | [Sanyo Transistor.jpg](https://commons.wikimedia.org/wiki/File:Sanyo_Transistor.jpg) | Jorge Barrios | Public domain |
 | v-kamera.jpg | [Sony A77.jpg](https://commons.wikimedia.org/wiki/File:Sony_A77.jpg) | SkywalkerPL | CC BY 3.0 |
 | v-konpyuutaa.jpg | [Classic desktop computer.jpg](https://commons.wikimedia.org/wiki/File:Classic_desktop_computer.jpg) | Microrao | CC BY-SA 4.0 |
 | v-kuruma.jpg | [Google street view car Japan.JPG](https://commons.wikimedia.org/wiki/File:Google_street_view_car_Japan.JPG) | Gavin Brock | CC BY-SA 2.1 jp |
@@ -521,6 +602,7 @@
 | v-robii.jpg | [Lobby of The Clyde Hotel, Albuquerque.jpg](https://commons.wikimedia.org/wiki/File:Lobby_of_The_Clyde_Hotel,_Albuquerque.jpg) | Kenneth C. Zirkel | CC BY 4.0 |
 | v-heya.jpg | [Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil.jpg](https://commons.wikimedia.org/wiki/File:Living_room_in_apartment_of_Condom%C3%ADnio_do_Edif%C3%ADcio_Zaher,_Le_Blond,_Rio_de_Janeiro,_Brazil.jpg) | Wilfredor | CC0 |
 | v-erebeetaa.jpg | [Interior of a vintage Montgomery elevator with a modified controller.jpg](https://commons.wikimedia.org/wiki/File:Interior_of_a_vintage_Montgomery_elevator_with_a_modified_controller.jpg) | Baron Maddock | CC BY 4.0 |
+| v-nekutai.jpg | [Andover ties.JPG](https://commons.wikimedia.org/wiki/File:Andover_ties.JPG) | Jfg284 at English Wikipedia | Public domain |
 | v-tabako.jpg | [Bonus Cigarettes.jpg](https://commons.wikimedia.org/wiki/File:Bonus_Cigarettes.jpg) | Antonio Kless | CC BY-SA 4.0 |
 | v-nyuuyooku.jpg | [Lower Manhattan, New York skyline from Liberty Island 2021.jpg](https://commons.wikimedia.org/wiki/File:Lower_Manhattan,_New_York_skyline_from_Liberty_Island_2021.jpg) | Percival Kestreltail | CC BY-SA 3.0 |
 | v-rondon.jpg | [Tower Bridge London Feb 2006.jpg](https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Feb_2006.jpg) | Diliff | CC BY-SA 3.0 |
@@ -539,9 +621,13 @@
 | v-keshigomu.jpg | [Suna rubber eraser (MONO).jpg](https://commons.wikimedia.org/wiki/File:Suna_rubber_eraser_(MONO).jpg) | Hakatanoshio117117 | CC BY-SA 4.0 |
 | v-kurisumasu.jpg | [Christmas Tree and Presents.jpg](https://commons.wikimedia.org/wiki/File:Christmas_Tree_and_Presents.jpg) | Alhill42 | CC BY-SA 4.0 |
 | v-fakusu.jpg | [Panasonic KX-F90 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Panasonic_KX-F90_(cropped).jpg) | File:Panasonic KX-F90.jpg: Pittigrilli derivative work: Geor | CC BY-SA 4.0 |
+| v-waapuro.jpg | [TOSHIBA JW-P22.jpg](https://commons.wikimedia.org/wiki/File:TOSHIBA_JW-P22.jpg) | 濟藤もえぎ | CC BY-SA 4.0 |
 | v-supein.jpg | [Sagrada Familia Barcelona 2.jpg](https://commons.wikimedia.org/wiki/File:Sagrada_Familia_Barcelona_2.jpg) | kallerna | CC BY-SA 4.0 |
+| v-yooroppa.jpg | [1916 political map of Europe.jpg](https://commons.wikimedia.org/wiki/File:1916_political_map_of_Europe.jpg) | Ralph Stockman Tarr / Frank Morton McMurry | Public domain |
 | v-sakura.jpg | [Rail tracks and cherry trees in Ashino Park.jpg](https://commons.wikimedia.org/wiki/File:Rail_tracks_and_cherry_trees_in_Ashino_Park.jpg) | 掬茶 | CC BY-SA 4.0 |
+| v-yama.jpg | [080103 hakkai fuji.jpg](https://commons.wikimedia.org/wiki/File:080103_hakkai_fuji.jpg) | 名古屋太郎 | CC BY-SA 3.0 |
 | v-machi.jpg | [Small snowman and Ginzan Onsen town.jpg](https://commons.wikimedia.org/wiki/File:Small_snowman_and_Ginzan_Onsen_town.jpg) | さかおり | CC BY-SA 4.0 |
+| v-ryou.jpg | [Sharp Hall Dorm Room.jpg](https://commons.wikimedia.org/wiki/File:Sharp_Hall_Dorm_Room.jpg) | User Raul654 on en.wikipedia | CC BY-SA 3.0 |
 | v-shanhai.jpg | [Pudong Shanghai November 2017 HDR panorama.jpg](https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_HDR_panorama.jpg) | King of Hearts | CC BY-SA 4.0 |
 | v-kinkakuji.jpg | [Japan Kyoto Kinkakuji DSC00117.jpg](https://commons.wikimedia.org/wiki/File:Japan_Kyoto_Kinkakuji_DSC00117.jpg) | David Monniaux | CC BY-SA 3.0 |
 | v-narakouen.jpg | [2008-10-11 deer near a stand selling deer cookies in Nara.jpg](https://commons.wikimedia.org/wiki/File:2008-10-11_deer_near_a_stand_selling_deer_cookies_in_Nara.jpg) | merec0 | CC BY 2.0 |
@@ -550,12 +636,15 @@
 | v-jazu.jpg | [World Saxophone Quartet.jpg](https://commons.wikimedia.org/wiki/File:World_Saxophone_Quartet.jpg) | Andy Newcombe Farnborough, UK | CC BY-SA 2.0 |
 | v-zou.jpg | [African elephant (Loxodonta africana) 2.jpg](https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_2.jpg) | Charles J. Sharp | CC BY-SA 4.0 |
 | v-suicchi.jpg | [White light switch.jpg](https://commons.wikimedia.org/wiki/File:White_light_switch.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
+| v-eetiiemu.jpg | [ATM 750x1300.jpg](https://commons.wikimedia.org/wiki/File:ATM_750x1300.jpg) | Rfc1394 at English Wikipedia Later versions were uploaded by | Public domain |
 | v-firumu.jpg | [Ensign Midget - model 22 camera in comparison to a type 135 film roll.jpg](https://commons.wikimedia.org/wiki/File:Ensign_Midget_-_model_22_camera_in_comparison_to_a_type_135_film_roll.jpg) | Franz van Duns | CC BY-SA 4.0 |
 | v-honya.jpg | [Interior of bookstore in Japan. 02.jpg](https://commons.wikimedia.org/wiki/File:Interior_of_bookstore_in_Japan._02.jpg) | Corpse Reviver | CC BY-SA 3.0 |
 | v-chirisoosu.jpg | [Sriracha Hot Sauce Bottles Freshii Restaurant Family Dinner Downtown Grand Rapids June 27, 2014 1 (14552677466).jpg](https://commons.wikimedia.org/wiki/File:Sriracha_Hot_Sauce_Bottles_Freshii_Restaurant_Family_Dinner_Downtown_Grand_Rapids_June_27,_2014_1_(14552677466).jpg) | Steven Depolo from Grand Rapids, MI, USA | CC BY 2.0 |
+| v-nanpuraa.jpg | [Sauce de poisson.jpg](https://commons.wikimedia.org/wiki/File:Sauce_de_poisson.jpg) | Assassas77 | CC BY-SA 4.0 |
 | v-toukyoudizuniirando.jpg | [Tokyo Disneyland Cinderella Castle (53441923868).jpg](https://commons.wikimedia.org/wiki/File:Tokyo_Disneyland_Cinderella_Castle_(53441923868).jpg) | Dick Thomas Johnson from Tokyo, Japan | CC BY 2.0 |
 | v-ringo.jpg | [Red apple on black background.jpg](https://commons.wikimedia.org/wiki/File:Red_apple_on_black_background.jpg) | Filo gèn' | CC BY-SA 4.0 |
 | v-aisukuriimu.jpg | [Ice cream in cones.jpg](https://commons.wikimedia.org/wiki/File:Ice_cream_in_cones.jpg) | AlphaLemur | CC BY-SA 4.0 |
+| v-kitte.jpg | [US stamp 1918 24c Curtiss Jenny -C3.jpg](https://commons.wikimedia.org/wiki/File:US_stamp_1918_24c_Curtiss_Jenny_-C3.jpg) | Bureau of Engraving and Printing; Imaging by Gwillhickers | Public domain |
 | v-oosutoraria.jpg | [Sydneyoperahouse at night.jpg](https://commons.wikimedia.org/wiki/File:Sydneyoperahouse_at_night.jpg) | Thomas Adams | CC BY-SA 4.0 |
 | v-haru.jpg | [Spring cherry blossoms in Hagley Park.jpg](https://commons.wikimedia.org/wiki/File:Spring_cherry_blossoms_in_Hagley_Park.jpg) | Bernard Spragg. NZ from Christchurch, New Zealand | Public domain |
 | v-natsu.jpg | [Takeno-hama Beach Toyooka Hyogo.jpg](https://commons.wikimedia.org/wiki/File:Takeno-hama_Beach_Toyooka_Hyogo.jpg) | Hashi photo | CC BY 3.0 |
@@ -581,7 +670,9 @@
 | v-roshia.jpg | [Red Square in Moscow (general view in 2025).jpg](https://commons.wikimedia.org/wiki/File:Red_Square_in_Moscow_(general_view_in_2025).jpg) | Юрий Д.К. | CC BY 4.0 |
 | v-denshijisho.jpg | [Casio EX-word Dataplus 4 XD-SF6200 and fx-CG50.jpg](https://commons.wikimedia.org/wiki/File:Casio_EX-word_Dataplus_4_XD-SF6200_and_fx-CG50.jpg) | Z. Patterson | CC BY 4.0 |
 | v-koukou.jpg | [Japanese junior high school students in Kyomizu, Japan; April 2009.jpg](https://commons.wikimedia.org/wiki/File:Japanese_junior_high_school_students_in_Kyomizu,_Japan;_April_2009.jpg) | RageZ | CC BY 2.0 |
+| v-pureigaido.jpg | [Box-office-6692.JPG](https://commons.wikimedia.org/wiki/File:Box-office-6692.JPG) | Myke2020 (talk) (Uploads) | Public domain |
 | v-yukimatsuri.jpg | [71th Sapporo Snow Festival Tube Sliders.jpg](https://commons.wikimedia.org/wiki/File:71th_Sapporo_Snow_Festival_Tube_Sliders.jpg) | 禁樹なずな | CC BY-SA 4.0 |
+| v-fue.jpg | [Forbidden Purple City, Hue - panoramio - Colin W.jpg](https://commons.wikimedia.org/wiki/File:Forbidden_Purple_City,_Hue_-_panoramio_-_Colin_W.jpg) | Colin W | CC BY-SA 3.0 |
 | v-piano.jpg | [Two pianos - grand piano and upright piano.jpg](https://commons.wikimedia.org/wiki/File:Two_pianos_-_grand_piano_and_upright_piano.jpg) | The original photos of the grand piano and the upright piano | CC BY-SA 3.0 |
 | v-intaanetto.jpg | [Alshabaab Mobile Phone Internet Ban (11947228294).jpg](https://commons.wikimedia.org/wiki/File:Alshabaab_Mobile_Phone_Internet_Ban_(11947228294).jpg) | AMISOM Public Information | CC0 |
 | v-akihabara.jpg | [Sotokanda, Akihabara Electric Town at night 20231114.png](https://commons.wikimedia.org/wiki/File:Sotokanda,_Akihabara_Electric_Town_at_night_20231114.png) | Phineyes | CC0 |
@@ -593,22 +684,35 @@
 | v-bentou.jpg | [Sassy Box bento lunch - robot crackers and mini sandwiches (8696769411).jpg](https://commons.wikimedia.org/wiki/File:Sassy_Box_bento_lunch_-_robot_crackers_and_mini_sandwiches_(8696769411).jpg) | Melissa | CC BY 2.0 |
 | v-robotto.jpg | [UBTECH Alpha 1PRO Humanoid Robot - hack4no 2016.jpg](https://commons.wikimedia.org/wiki/File:UBTECH_Alpha_1PRO_Humanoid_Robot_-_hack4no_2016.jpg) | Kartverket | CC BY 2.0 |
 | v-pari.jpg | [Eiffel Tower and Pont Alexandre III at night.jpg](https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg) | Getfunky Paris | CC BY 2.0 |
+| v-oyu.jpg | [Bernadotte Wasserkessel.jpg](https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg) | Holger Ellgaard | CC BY-SA 3.0 |
+| v-kikai.jpg | [Woman operator operating milling machine - DPLA - 34dc4b36bfa1d73f44c4d6983b12f77c (cropped).jpg](https://commons.wikimedia.org/wiki/File:Woman_operator_operating_milling_machine_-_DPLA_-_34dc4b36bfa1d73f44c4d6983b12f77c_(cropped).jpg) | Watertown Arsenal (Mass.) | Public domain |
+| v-tsumami.jpg | [Electronic-Component-Potentiometer.jpg](https://commons.wikimedia.org/wiki/File:Electronic-Component-Potentiometer.jpg) | Evan-Amos | Public domain |
 | v-denkiya.jpg | [Washing machine aisle in a Japanese electronics store.jpg](https://commons.wikimedia.org/wiki/File:Washing_machine_aisle_in_a_Japanese_electronics_store.jpg) | Tokyo538 | CC0 |
+| v-houryuuji.jpg | [Horyu-ji11s3200.jpg](https://commons.wikimedia.org/wiki/File:Horyu-ji11s3200.jpg) | 663highland | CC BY-SA 4.0 |
 | v-wagonsha.jpg | [1998-2000 Ford Falcon (AU) Forté station wagon (2009-02-05) 02.jpg](https://commons.wikimedia.org/wiki/File:1998-2000_Ford_Falcon_(AU)_Fort%C3%A9_station_wagon_(2009-02-05)_02.jpg) | OSX | Public domain |
+| v-undoukai.jpg | [Undoukai.jpg](https://commons.wikimedia.org/wiki/File:Undoukai.jpg) | Ishikawa Ken from Kamakura, Japan | CC BY-SA 2.0 |
 | v-bonodori.jpg | [Bon Odori Dancer 2024Summer at Imazu Osaka3.jpg](https://commons.wikimedia.org/wiki/File:Bon_Odori_Dancer_2024Summer_at_Imazu_Osaka3.jpg) | Mr.ちゅらさん | CC0 |
 | v-furiimaaketto.jpg | [Flea Market at Frespo Nagata 2025-03 (2).jpg](https://commons.wikimedia.org/wiki/File:Flea_Market_at_Frespo_Nagata_2025-03_(2).jpg) | Mr.ちゅらさん | CC BY 4.0 |
 | v-kokkaigijidou.jpg | [Diet of Japan Kokkai 2009.jpg](https://commons.wikimedia.org/wiki/File:Diet_of_Japan_Kokkai_2009.jpg) | Wiiii | CC BY-SA 3.0 |
 | v-uchuusen.jpg | [STS-133 Space Shuttle Discovery after undocking 3 (cropped).jpg](https://commons.wikimedia.org/wiki/File:STS-133_Space_Shuttle_Discovery_after_undocking_3_(cropped).jpg) | NASA | Public domain |
 | v-juudou.jpg | [231000 - Judo Anthony Clarke fights Ian Rose 2 - 3b - Sydney 2000 match photo.jpg](https://commons.wikimedia.org/wiki/File:231000_-_Judo_Anthony_Clarke_fights_Ian_Rose_2_-_3b_-_Sydney_2000_match_photo.jpg) | Sport the library | CC BY-SA 3.0 |
+| v-shinbunsha.jpg | [Newspapers of Japan 20090831.jpg](https://commons.wikimedia.org/wiki/File:Newspapers_of_Japan_20090831.jpg) | Corpse Reviver | CC BY-SA 3.0 |
 | v-nami.jpg | [2010 mavericks competition edit1.jpg](https://commons.wikimedia.org/wiki/File:2010_mavericks_competition_edit1.jpg) | 2010_mavericks_competition.jpg: Shalom Jacobovitz derivative | CC BY-SA 2.0 |
 | v-manshon.jpg | [Renai Mansion Konoike-shinden1.jpg](https://commons.wikimedia.org/wiki/File:Renai_Mansion_Konoike-shinden1.jpg) | Mr.ちゅらさん | CC BY 4.0 |
+| v-doraemon.jpg | [Doraemon at National Museum of Singapore..jpg](https://commons.wikimedia.org/wiki/File:Doraemon_at_National_Museum_of_Singapore..jpg) | ScribblingGeek | CC BY-SA 4.0 |
 | v-poketto.jpg | [Denim Jacket Pocket - Macro (49851869231).jpg](https://commons.wikimedia.org/wiki/File:Denim_Jacket_Pocket_-_Macro_(49851869231).jpg) | Ajay Suresh from New York, NY, USA | CC BY 2.0 |
+| v-manga.jpg | [MangaStoreJapan.jpg](https://commons.wikimedia.org/wiki/File:MangaStoreJapan.jpg) | Doc Sleeve at German Wikipedia | CC BY-SA 3.0 |
 | v-gamu.jpg | [Mistelgau chewing gum machine 4010561.jpg](https://commons.wikimedia.org/wiki/File:Mistelgau_chewing_gum_machine_4010561.jpg) | Ermell | CC BY-SA 4.0 |
 | v-geemu.jpg | [Xbox-360-Controller-Black.jpg](https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg) | Evan-Amos | Public domain |
 | v-biyouin.jpg | [Beauty salon 20211024 171434.jpg](https://commons.wikimedia.org/wiki/File:Beauty_salon_20211024_171434.jpg) | Ka23 13 | CC BY-SA 4.0 |
+| v-taiikukan.jpg | [Crypto.com Arena interior - Lakers 2022.jpg](https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_-_Lakers_2022.jpg) | Troutfarm27 | CC BY-SA 4.0 |
 | v-garasu.jpg | [Shattered light fixture 3.jpg](https://commons.wikimedia.org/wiki/File:Shattered_light_fixture_3.jpg) | W.carter | CC0 |
 | v-eda.jpg | [Münster, Park Sentmaring -- 2015 -- 9923.jpg](https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Park_Sentmaring_--_2015_--_9923.jpg) | Dietmar Rabich | CC BY-SA 4.0 |
 | v-chawan.jpg | [Japanese rice in Wajima-nuri lacquerware.jpg](https://commons.wikimedia.org/wiki/File:Japanese_rice_in_Wajima-nuri_lacquerware.jpg) | yuuki ゆうき(金野裕希) | CC BY-SA 4.0 |
+| v-amidana.jpg | [C751A, Unrefurbished.jpg](https://commons.wikimedia.org/wiki/File:C751A,_Unrefurbished.jpg) | Fans018 | CC BY-SA 4.0 |
+| v-kabin.jpg | [The David Vases.jpg](https://commons.wikimedia.org/wiki/File:The_David_Vases.jpg) | Unknown authorUnknown author | Public domain |
+| v-kagami.jpg | [Mirror.jpg](https://commons.wikimedia.org/wiki/File:Mirror.jpg) | Cgs | CC BY-SA 3.0 |
 | v-ningyou.jpg | [A doll displayed at the Girls' Festival,hina-ningyo,katori-city,japan.jpg](https://commons.wikimedia.org/wiki/File:A_doll_displayed_at_the_Girls%27_Festival,hina-ningyo,katori-city,japan.jpg) | katorisi | CC BY 3.0 |
 | v-ryukku.jpg | [Plecak Hiker 50 L HiMountain.jpg](https://commons.wikimedia.org/wiki/File:Plecak_Hiker_50_L_HiMountain.jpg) | WrS.tm.pl | CC0 |
 | v-kaichuudentou.jpg | [Fenix P1D LED flashlight (2739718566).jpg](https://commons.wikimedia.org/wiki/File:Fenix_P1D_LED_flashlight_(2739718566).jpg) | Darron Birgenheier from Reno, NV, USA | CC BY 2.0 |
+| v-myuujikaru.jpg | [Paris Sette-Takarazuka1930.jpg](https://commons.wikimedia.org/wiki/File:Paris_Sette-Takarazuka1930.jpg) | 投稿者がスキャン | Public domain |
