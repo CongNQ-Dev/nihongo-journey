@@ -18,7 +18,6 @@ def _clean_word(w):
 
 
 from tatoeba_apply import ruby
-from taekim_map import html as tk_html
 
 
 def vocab_cards(images):
