@@ -37,7 +37,46 @@
   }
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
-  document.addEventListener("click", e => { const b = e.target.closest("[data-say]"); if (b) speak(b.dataset.say); });
+  /* Trọng âm kiểu OJAD: mora cao có vạch trên, chỗ hạ giọng có vạch bên phải. acc: 0 bằng, 1 hạ sau mora đầu, n hạ sau mora n. */
+  const SMALL_KANA = /[ゃゅょぁぃぅぇぉャュョァィゥェォ]/;
+  const AC_NAME = a => a === 0 ? "bằng" : a === 1 ? "đầu cao" : "giữa cao";
+  function pitch(word, acc) {
+    if (Array.isArray(acc)) return acc.map(a => pitch(word, a)).join('<span class="pn"> / </span>');
+    const ms = []; for (const ch of String(word).replace(/[～〜\s。、？！]/g, "")) { if (SMALL_KANA.test(ch) && ms.length) ms[ms.length - 1] += ch; else ms.push(ch); }
+    if (typeof acc === "string") {   /* cờ từng mora L/H/T do Suzuki-kun (OJAD) ước lượng, không phải mục từ điển */
+      if (ms.length !== acc.length) return "";
+      return `<span class="pt est" title="Trọng âm do OJAD Suzuki-kun ước lượng tự động (không phải mục từ điển)">${ms.map((m, i) => `<span class="m${acc[i] !== "L" ? " h" : ""}${acc[i] === "T" ? " d" : ""}">${m}</span>`).join("")}</span>`;
+    }
+    if (!ms.length || acc > ms.length) return "";
+    const n = ms.length, nuc = acc === 0 ? 0 : acc;
+    return `<span class="pt" title="Trọng âm ${acc} (${AC_NAME(acc)}) · OJAD">${ms.map((m, i) => {
+      const k = i + 1, high = acc === 1 ? k === 1 : k > 1 && (acc === 0 || k <= acc);
+      return `<span class="m${high ? " h" : ""}${nuc && k === nuc ? " d" : ""}">${m}</span>`;
+    }).join("")}</span><sup class="pn">${acc}</sup>`;
+  }
+  /* Thẻ nhiều phần ngăn bằng ／ (しろい／くろい): ps là trọng âm từng phần, null = OJAD không có phần đó. */
+  function pitchParts(word, ps) {
+    let any = false;
+    const html = String(word).split(/[／/]/).map((w, i) => {
+      const p = ps[i], h = p === null || p === undefined ? "" : pitch(w, p);
+      if (h) any = true;
+      return h || esc(w);
+    }).join('<span class="pn"> ／ </span>');
+    return any ? html : "";
+  }
+  const pitchOf = c => c.p ? pitchParts(c.word, c.p) : c.acc !== undefined ? pitch(c.word, c.acc) : "";
+  const ojadUrl = (id, g) => `https://www.gavo.t.u-tokyo.ac.jp/ojad/sound4/mp3/${g}/${("00" + Math.floor(parseInt(id) / 100)).slice(-3)}/${id}_${g}.mp3?20121005`;
+  let ojadAudio = null;
+  function playOjad(id, g, fallback) {
+    if (ojadAudio) ojadAudio.pause(); speechSynthesis && speechSynthesis.cancel();
+    ojadAudio = new Audio(ojadUrl(id, g || "female"));
+    ojadAudio.onerror = () => { if (fallback) speak(fallback); };
+    ojadAudio.play().catch(() => { if (fallback) speak(fallback); });
+  }
+  document.addEventListener("click", e => {
+    const o = e.target.closest("[data-ojad]"); if (o) { playOjad(o.dataset.ojad, o.dataset.voice, o.dataset.say); return; }
+    const b = e.target.closest("[data-say]"); if (b) speak(b.dataset.say);
+  });
   /* Đọc nối tiếp: <button data-say-seq='["えき","えきは あそこです。"]'> — dừng giữa các phần để nhại theo. */
   let seqRun = 0;
   function speakSeq(list, token) {
@@ -145,7 +184,8 @@
         <p class="fc-tap">Chạm vào thẻ để lật${vocab ? ` <button class="say" data-say="${c.word}">nghe</button>` : ""}</p>`;
       const back = (vocab
         ? `<p class="fc-answer"><span class="sound">${c.meaning}</span><span class="hint">${c.romaji}${c.kanji ? ` · <span class="jp">${c.kanji}</span>` : ""}</span>
-            <button class="say" data-say="${c.word}">nghe lại</button></p>
+            ${pitchOf(c) ? `<span class="jp pitch">${pitchOf(c)}</span>` : ""}
+            <button class="say" data-say="${c.word}"${c.ojad ? ` data-ojad="${c.ojad}"` : ""}>nghe lại</button>${c.ojad ? ` <button class="say" data-say="${c.word}" data-ojad="${c.ojad}" data-voice="male">♂</button>` : ""}</p>
           <p class="fc-word"><span class="jp">${c.exf || c.ex}</span> <button class="say" data-say="${esc(c.ex)}">nghe câu</button><br><span class="hint">${c.exvn}</span></p>`
         : `<p class="fc-answer"><span class="sound">${c.sound}</span><span class="hint">${c.vn || ""}</span>
             <button class="say" data-say="${c.say || c.glyph}">nghe lại</button>${videoFor(c.glyph) ? ` <button class="say" data-video="${videoFor(c.glyph).id}">▶ xem khẩu hình</button>` : ""}</p>
@@ -156,7 +196,7 @@
       el.append(wrap);
       /* Kiểu Quizlet: chạm vào thẻ để lật qua lại; nút chấm và nút nghe không làm thẻ lật. */
       wrap.tabIndex = 0; wrap.setAttribute("role", "button"); wrap.setAttribute("aria-label", "Lật thẻ");
-      const flip = () => { const on = wrap.classList.toggle("flipped"); if (on) speak(c.say || big); };
+      const flip = () => { const on = wrap.classList.toggle("flipped"); if (on) { if (c.ojad) playOjad(c.ojad, "female", c.say || big); else speak(c.say || big); } };
       wrap.addEventListener("click", e => {
         const act = e.target.closest("[data-act]");
         if (act) { mark(c, act.dataset.act === "yes"); return; }
@@ -900,6 +940,13 @@
   }
 
   function init() {
+    document.querySelectorAll("[data-pitch]").forEach(el => {
+      let h = "";
+      if (el.dataset.parts) { try { h = pitchParts(el.dataset.pitch, JSON.parse(el.dataset.parts)); } catch {} }
+      else if (/^[LHT]+$/.test(el.dataset.acc || "")) h = pitch(el.dataset.pitch, el.dataset.acc);
+      else if (el.dataset.acc) { const a = el.dataset.acc.split(",").map(Number); h = pitch(el.dataset.pitch, a.length > 1 ? a : a[0]); }
+      if (h) el.innerHTML = h;
+    });
     document.querySelectorAll("[data-deck]").forEach(deck);
     document.querySelectorAll("[data-listen]").forEach(listen);
     document.querySelectorAll(".quiz[data-answer]").forEach(quiz);
@@ -917,5 +964,5 @@
     document.querySelectorAll("[data-due-count]").forEach(e => e.textContent = (window.CARDS || []).filter(c => isDue(c.id)).length);
   }
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", init) : init();
-  window.Nihongo = { speak, stats, dictation, modes, cardItem, newToday, deck, reader, listen, rewrite, recognize, shuffle, esc, grade, isDue };
+  window.Nihongo = { speak, pitch, pitchOf, playOjad, stats, dictation, modes, cardItem, newToday, deck, reader, listen, rewrite, recognize, shuffle, esc, grade, isDue };
 })();

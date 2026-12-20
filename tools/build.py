@@ -107,6 +107,15 @@ def all_cards():
     if missing:
         print("CHƯA CÓ ẢNH (dùng thẻ chữ):", " ".join(missing))
     out += minna_pages.vocab_cards(IMAGES)
+    for c in out:                # trọng âm + mã âm thanh từ OJAD (tools/ojad.py); thẻ không có trong file thì không hiện
+        o = minna_pages.OJAD.get(c["id"])
+        if o:
+            if "p" in o:
+                c["p"] = o["p"]
+            else:
+                c["acc"] = o["a"]
+            if "s" in o:
+                c["ojad"] = o["s"]
     out += kanji_cards()
     return out
 
@@ -169,7 +178,7 @@ def write_cards(cards):
 
 # ---------- trang ----------
 # Số phiên bản ?v= của file dùng chung. Tăng khi sửa file đó; sync_versions() đồng bộ sang các trang viết tay.
-V_CSS, V_CARDS, V_JS = 17, 13, 18
+V_CSS, V_CARDS, V_JS = 19, 16, 21
 HAND_PAGES = ["practice.html", "flashcards.html", "notebook.html", "search.html", "jlpt.html",
               "lessons/0001-hiragana-a-i-u-e-o.html", "reference/roadmap.html"]
 
@@ -404,6 +413,7 @@ def credits_html(cards):
 <div class="table-wrap"><table><thead><tr><th>Thẻ</th><th>Tác giả</th><th>Giấy phép</th><th></th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>
 <p class="hint">Thứ tự nét chữ: KanjiVG (CC BY-SA 3.0, kanjivg.tagaini.net).</p>
 <p class="hint">Cách đọc, nghĩa và âm Hán Việt của các chữ Hán, cùng cách đọc và chữ viết của từ vựng, được đối chiếu với KANJIDIC2 và JMdict của Electronic Dictionary Research and Development Group (EDRDG, CC BY-SA 4.0, edrdg.org). Chỉ dùng để kiểm tra; nghĩa tiếng Việt do người soạn tự viết.</p>
+<p class="hint">Trọng âm (vạch trên chữ, chỗ hạ giọng) và giọng đọc nữ ♀ / nam ♂ ở những từ có nút nghe riêng lấy từ <a href="https://www.gavo.t.u-tokyo.ac.jp/ojad/vie/pages/home">OJAD — Từ điển trọng âm tiếng Nhật trực tuyến</a> (Đại học Tokyo; dùng cho học tập, giáo dục, không thương mại). Trang chỉ lưu số trọng âm và mã âm thanh; file mp3 phát trực tiếp từ máy chủ OJAD, không chép vào đây. Từ OJAD (từ điển) không có thì dùng ước lượng tự động của công cụ Suzuki-kun, cũng của OJAD — hiện bằng vạch nét đứt, độ tin cậy thấp hơn; còn lại không hiện trọng âm.</p>
 <p class="hint">Âm Hán Việt của chữ 着 (“trước”) lấy từ mục tiếng Việt của <a href="https://en.wiktionary.org/wiki/%E7%9D%80">Wiktionary</a> (CC BY-SA). Các link “Đọc thêm” ở bài 11–50 trỏ tới <a href="https://guidetojapanese.org/learn/grammar">Tae Kim’s Guide to Japanese Grammar</a> (CC BY-NC-SA 3.0); chỉ dẫn link, không chép nội dung.</p>
 <p class="hint">Nhiều câu ví dụ lấy từ <a href="https://tatoeba.org">Tatoeba</a> (CC BY 2.0 FR), kèm bản dịch tiếng Anh; số câu và tác giả được ghi ngay sau từng câu. Furigana trên các câu này cũng do Tatoeba tạo tự động (cộng đồng, không có chuyên gia duyệt), chỉ là gợi ý cách đọc. Các câu ví dụ không có số Tatoeba do người soạn tự viết.</p>
 <nav class="next"><a href="index.html">Mục lục</a><a href="flashcards.html">Ôn hằng ngày</a><a href="practice.html">Luyện tự chọn</a><a href="jlpt.html">Đề thử JLPT</a></nav>"""
