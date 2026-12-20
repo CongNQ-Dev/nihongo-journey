@@ -1895,6 +1895,15 @@
   "artist": "Ocdp",
   "file": "img/v-karee.jpg"
  },
+ "v-hagaki": {
+  "title": "File:Burns on Ayr Postcard 1899.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Burns_on_Ayr_Postcard_1899.jpg/330px-Burns_on_Ayr_Postcard_1899.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burns_on_Ayr_Postcard_1899.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author.",
+  "lead": true,
+  "file": "img/v-hagaki.jpg"
+ },
  "v-fuutou": {
   "title": "File:Convert ru kosmos065.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Convert_ru_kosmos065.jpg/330px-Convert_ru_kosmos065.jpg",
@@ -2071,6 +2080,15 @@
   "artist": "Gpkp",
   "file": "img/v-pasupooto.jpg"
  },
+ "v-chizu": {
+  "title": "File:Atlas de Wit 1698-pl044-Utrecht-KB PPN 145205088.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Atlas_de_Wit_1698-pl044-Utrecht-KB_PPN_145205088.jpg/330px-Atlas_de_Wit_1698-pl044-Utrecht-KB_PPN_145205088.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Atlas_de_Wit_1698-pl044-Utrecht-KB_PPN_145205088.jpg",
+  "license": "Public domain",
+  "artist": "Frederik de Wit",
+  "lead": false,
+  "file": "img/v-chizu.jpg"
+ },
  "v-shio": {
   "title": "File:Salt, sugar and pepper shakers.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Salt%2C_sugar_and_pepper_shakers.jpg/330px-Salt%2C_sugar_and_pepper_shakers.jpg",
@@ -2111,6 +2129,15 @@
   "artist": "Svetlov Artem",
   "file": "img/v-terebi.jpg"
  },
+ "v-katarogu": {
+  "title": "File:Sears, Robuck & Co. letterhead 1907.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sears%2C_Robuck_%26_Co._letterhead_1907.jpg/330px-Sears%2C_Robuck_%26_Co._letterhead_1907.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sears,_Robuck_%26_Co._letterhead_1907.jpg",
+  "license": "Public domain",
+  "artist": "Sears, Roebuck &amp; Co.",
+  "lead": false,
+  "file": "img/v-katarogu.jpg"
+ },
  "v-jikokuhyou": {
   "title": "File:202506 Last train timetable in Kyoto-Kawaramachi Station.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/202506_Last_train_timetable_in_Kyoto-Kawaramachi_Station.jpg/330px-202506_Last_train_timetable_in_Kyoto-Kawaramachi_Station.jpg",
@@ -2142,6 +2169,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Motokoka",
   "file": "img/v-tokoya.jpg"
+ },
+ "v-chuushajou": {
+  "title": "File:Car park sensor.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Car_park_sensor.jpg/330px-Car_park_sensor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Car_park_sensor.jpg",
+  "license": "CC0",
+  "artist": "ProjectManhattan",
+  "lead": false,
+  "file": "img/v-chuushajou.jpg"
  },
  "v-tatemono": {
   "title": "File:TOKYO PORTCITY TAKESHIBA OFFICE TOWER 01.jpg",
@@ -2231,6 +2267,24 @@
   "artist": "Jacek Halicki",
   "file": "img/v-taionkei.jpg"
  },
+ "v-hokenshou": {
+  "title": "File:Health Expenditure per capita OECD 2013.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Health_Expenditure_per_capita_OECD_2013.png/330px-Health_Expenditure_per_capita_OECD_2013.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Health_Expenditure_per_capita_OECD_2013.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "ZH8000",
+  "lead": false,
+  "file": "img/v-hokenshou.jpg"
+ },
+ "v-repooto": {
+  "title": "File:President Trump and First Lady Melania Trump's Trip to the United Kingdom (47995720426).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/President_Trump_and_First_Lady_Melania_Trump%27s_Trip_to_the_United_Kingdom_%2847995720426%29.jpg/330px-President_Trump_and_First_Lady_Melania_Trump%27s_Trip_to_the_United_Kingdom_%2847995720426%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_First_Lady_Melania_Trump%27s_Trip_to_the_United_Kingdom_(47995720426).jpg",
+  "license": "Public domain",
+  "artist": "The White House from Washington, DC",
+  "lead": false,
+  "file": "img/v-repooto.jpg"
+ },
  "v-uma": {
   "title": "File:Horse standing on the Beach.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Horse_standing_on_the_Beach.jpg/330px-Horse_standing_on_the_Beach.jpg",
@@ -2246,6 +2300,15 @@
   "license": "CC BY 2.0",
   "artist": "Spiegel さん https://www.flickr.com/photos/spiegel/",
   "file": "img/v-doubutsuen.jpg"
+ },
+ "v-nikki": {
+  "title": "File:The Diary of a Young Girl at the Anne Frank Zentrum.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Diary_of_a_Young_Girl_at_the_Anne_Frank_Zentrum.jpg/330px-The_Diary_of_a_Young_Girl_at_the_Anne_Frank_Zentrum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Diary_of_a_Young_Girl_at_the_Anne_Frank_Zentrum.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Rodrigo Galindez",
+  "lead": true,
+  "file": "img/v-nikki.jpg"
  },
  "v-genkin": {
   "title": "File:10 Yen (Japan).jpg",
@@ -2295,6 +2358,15 @@
   "artist": "Gryffindor",
   "file": "img/v-ikebana.jpg"
  },
+ "v-biza": {
+  "title": "File:ROC National Without Registration Passport Datapage.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/ROC_National_Without_Registration_Passport_Datapage.jpg/330px-ROC_National_Without_Registration_Passport_Datapage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ROC_National_Without_Registration_Passport_Datapage.jpg",
+  "license": "Public domain",
+  "artist": "National Immigration Agency, Republic of China",
+  "lead": false,
+  "file": "img/v-biza.jpg"
+ },
  "v-kimono": {
   "title": "File:Woman in kimono (52291892512).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Woman_in_kimono_%2852291892512%29.jpg/330px-Woman_in_kimono_%2852291892512%29.jpg",
@@ -2302,6 +2374,15 @@
   "license": "CC BY-SA 2.0",
   "artist": "Sergiy Galyonkin from Raleigh, USA",
   "file": "img/v-kimono.jpg"
+ },
+ "v-sarariiman": {
+  "title": "File:Rush hour Tokyo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rush_hour_Tokyo.jpg/330px-Rush_hour_Tokyo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rush_hour_Tokyo.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Chris 73",
+  "lead": true,
+  "file": "img/v-sarariiman.jpg"
  },
  "v-sakkaa": {
   "title": "File:Championship-Soccer-Stadium-SW-View-2024-08-03.jpg",
@@ -2335,6 +2416,33 @@
   "artist": "U.S. Department of State",
   "file": "img/v-supiichi.jpg"
  },
+ "v-shushou": {
+  "title": "File:Emblem of the Prime Minister of Japan (Red).png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Prime_Minister_of_Japan_%28Red%29.png/330px-Emblem_of_the_Prime_Minister_of_Japan_%28Red%29.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Prime_Minister_of_Japan_(Red).png",
+  "license": "Public domain",
+  "artist": "Zagyoso, Barryob, DerFuchs, and Ayumu Ozaki / Prime Minister",
+  "lead": false,
+  "file": "img/v-shushou.jpg"
+ },
+ "v-kooto": {
+  "title": "File:Covert Coat.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Covert_Coat.jpg/330px-Covert_Coat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Covert_Coat.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Toxophilus",
+  "lead": false,
+  "file": "img/v-kooto.jpg"
+ },
+ "v-suutsu": {
+  "title": "File:Three Piece (SBW) Tweed – Yellow-Olive-Taupe Windowpane Harris Tweed Suit.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Three_Piece_%28SBW%29_Tweed_%E2%80%93_Yellow-Olive-Taupe_Windowpane_Harris_Tweed_Suit.jpg/330px-Three_Piece_%28SBW%29_Tweed_%E2%80%93_Yellow-Olive-Taupe_Windowpane_Harris_Tweed_Suit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Piece_(SBW)_Tweed_%E2%80%93_Yellow-Olive-Taupe_Windowpane_Harris_Tweed_Suit.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "BNTailor",
+  "lead": false,
+  "file": "img/v-suutsu.jpg"
+ },
  "v-boushi": {
   "title": "File:Sun hat caps.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Sun_hat_caps.jpg/330px-Sun_hat_caps.jpg",
@@ -2359,6 +2467,15 @@
   "artist": "David McKelvey",
   "file": "img/v-futon.jpg"
  },
+ "v-oshiire": {
+  "title": "File:Futons ranges.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Futons_ranges.jpg/330px-Futons_ranges.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Futons_ranges.jpg",
+  "license": "Public domain",
+  "artist": "Ruizo at French Wikipedia",
+  "lead": false,
+  "file": "img/v-oshiire.jpg"
+ },
  "v-apaato": {
   "title": "File:Apartment building in unidentified location in Japan - 画像 022.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Apartment_building_in_unidentified_location_in_Japan_-_%E7%94%BB%E5%83%8F_022.jpg/330px-Apartment_building_in_unidentified_location_in_Japan_-_%E7%94%BB%E5%83%8F_022.jpg",
@@ -2366,6 +2483,15 @@
   "license": "CC BY-SA 3.0",
   "artist": "ぶーーーーーた",
   "file": "img/v-apaato.jpg"
+ },
+ "v-shingou": {
+  "title": "File:Japanese signal aokibashi.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Japanese_signal_aokibashi.jpg/330px-Japanese_signal_aokibashi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_signal_aokibashi.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "わいはま",
+  "lead": false,
+  "file": "img/v-shingou.jpg"
  },
  "v-kousaten": {
   "title": "File:Tokyo Shibuya Scramble Crossing 2018-10-09.jpg",
@@ -2407,6 +2533,33 @@
   "artist": "Dwight Burdette",
   "file": "img/v-hikkoshi.jpg"
  },
+ "v-hoomusutei": {
+  "title": "File:Family eating meal.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Family_eating_meal.jpg/330px-Family_eating_meal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Family_eating_meal.jpg",
+  "license": "Public domain",
+  "artist": "National Cancer Institute",
+  "lead": false,
+  "file": "img/v-hoomusutei.jpg"
+ },
+ "v-ojiisan": {
+  "title": "File:My Grandfather Photo from January 17.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/My_Grandfather_Photo_from_January_17.JPG/330px-My_Grandfather_Photo_from_January_17.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:My_Grandfather_Photo_from_January_17.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Diego Grez",
+  "lead": true,
+  "file": "img/v-ojiisan.jpg"
+ },
+ "v-obaasan": {
+  "title": "File:Grandmother and granddaughter＿taiwan.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Grandmother_and_granddaughter%EF%BC%BFtaiwan.jpg/330px-Grandmother_and_granddaughter%EF%BC%BFtaiwan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grandmother_and_granddaughter%EF%BC%BFtaiwan.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "邱鈺鋒",
+  "lead": false,
+  "file": "img/v-obaasan.jpg"
+ },
  "v-inaka": {
   "title": "File:Field of green (6088657138).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Field_of_green_%286088657138%29.jpg/330px-Field_of_green_%286088657138%29.jpg",
@@ -2431,6 +2584,15 @@
   "artist": "Pittigrilli",
   "file": "img/v-kagi.jpg"
  },
+ "v-gomi": {
+  "title": "File:Lixo-reciclável-UFRN.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lixo-recicl%C3%A1vel-UFRN.jpg/330px-Lixo-recicl%C3%A1vel-UFRN.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lixo-recicl%C3%A1vel-UFRN.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Patrick – Patrick",
+  "lead": false,
+  "file": "img/v-gomi.jpg"
+ },
  "v-bin": {
   "title": "File:Glass bottles next to glass recycling containers, Hillegersberg, Rotterdam (2021) 05.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Glass_bottles_next_to_glass_recycling_containers%2C_Hillegersberg%2C_Rotterdam_%282021%29_05.jpg/330px-Glass_bottles_next_to_glass_recycling_containers%2C_Hillegersberg%2C_Rotterdam_%282021%29_05.jpg",
@@ -2454,6 +2616,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Ibrahim Husain Meraj",
   "file": "img/v-koosu.jpg"
+ },
+ "v-chikoku": {
+  "title": "File:2010-07-20 Black windup alarm clock face.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2010-07-20_Black_windup_alarm_clock_face.jpg/330px-2010-07-20_Black_windup_alarm_clock_face.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Sun Ladder",
+  "lead": true,
+  "file": "img/v-chikoku.jpg"
  },
  "v-petto": {
   "title": "File:Cat and Dog Cuddling.jpg",
@@ -2495,6 +2666,15 @@
   "artist": "Rieul Techer",
   "file": "img/v-dougu.jpg"
  },
+ "v-dorama": {
+  "title": "File:RCA 630-TS Television.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/RCA_630-TS_Television.jpg/330px-RCA_630-TS_Television.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RCA_630-TS_Television.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Fletcher6",
+  "lead": false,
+  "file": "img/v-dorama.jpg"
+ },
  "v-kashu": {
   "title": "File:DSC 7919 A singer performs on stage at the Central Pattaya Beach Food Festival holding a microphone and delivering a song under the event lights.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/DSC_7919_A_singer_performs_on_stage_at_the_Central_Pattaya_Beach_Food_Festival_holding_a_microphone_and_delivering_a_song_under_the_event_lights.jpg/330px-DSC_7919_A_singer_performs_on_stage_at_the_Central_Pattaya_Beach_Food_Festival_holding_a_microphone_and_delivering_a_song_under_the_event_lights.jpg",
@@ -2502,6 +2682,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "PattayaPatrol",
   "file": "img/v-kashu.jpg"
+ },
+ "v-kyuuryou": {
+  "title": "File:10000 Yenes (Anverso).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/10000_Yenes_%28Anverso%29.jpg/330px-10000_Yenes_%28Anverso%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:10000_Yenes_(Anverso).jpg",
+  "license": "Public domain",
+  "artist": "Fer1997",
+  "lead": false,
+  "file": "img/v-kyuuryou.jpg"
  },
  "v-memo": {
   "title": "File:Giấy ghi việc in sẵn-Preprinted Post it notes.JPG",
@@ -2511,6 +2700,15 @@
   "artist": "Newone",
   "file": "img/v-memo.jpg"
  },
+ "v-bangumi": {
+  "title": "File:MDR Kripo live.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/MDR_Kripo_live.jpg/330px-MDR_Kripo_live.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MDR_Kripo_live.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "không rõ",
+  "lead": true,
+  "file": "img/v-bangumi.jpg"
+ },
  "v-saifu": {
   "title": "File:Leather bi-fold wallet by Eugene Pik (2021) 04.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_04.jpg/330px-Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_04.jpg",
@@ -2518,6 +2716,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Eugenepik",
   "file": "img/v-saifu.jpg"
+ },
+ "v-koppu": {
+  "title": "File:Drinkware.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Drinkware.jpg/330px-Drinkware.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drinkware.jpg",
+  "license": "CC0",
+  "artist": "rawpixel.com",
+  "lead": true,
+  "file": "img/v-koppu.jpg"
  },
  "v-fukuro": {
   "title": "File:Hemdchentuete.jpg",
@@ -2527,6 +2734,15 @@
   "artist": "Phrontis",
   "file": "img/v-fukuro.jpg"
  },
+ "v-wasuremono": {
+  "title": "File:TfL lost property office on Baker Street - geograph.org.uk - 1404542.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/TfL_lost_property_office_on_Baker_Street_-_geograph.org.uk_-_1404542.jpg/330px-TfL_lost_property_office_on_Baker_Street_-_geograph.org.uk_-_1404542.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TfL_lost_property_office_on_Baker_Street_-_geograph.org.uk_-_1404542.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Andy F",
+  "lead": false,
+  "file": "img/v-wasuremono.jpg"
+ },
  "v-kasa": {
   "title": "File:M0354 000727-005 1.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/M0354_000727-005_1.jpg/330px-M0354_000727-005_1.jpg",
@@ -2534,6 +2750,15 @@
   "license": "CC BY-SA 3.0",
   "artist": "MONNIN Jacques",
   "file": "img/v-kasa.jpg"
+ },
+ "v-posutaa": {
+  "title": "File:Chemin de fer du Midi - Tauzin Louis (1910).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Chemin_de_fer_du_Midi_-_Tauzin_Louis_%281910%29.jpg/330px-Chemin_de_fer_du_Midi_-_Tauzin_Louis_%281910%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chemin_de_fer_du_Midi_-_Tauzin_Louis_(1910).jpg",
+  "license": "Public domain",
+  "artist": "Louis Tauzin",
+  "lead": false,
+  "file": "img/v-posutaa.jpg"
  },
  "v-karendaa": {
   "title": "File:WallCalendar.jpg",
@@ -2550,6 +2775,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Roman Eisele",
   "file": "img/v-hondana.jpg"
+ },
+ "v-kabe": {
+  "title": "File:Dry Stone Wall - Blackmile Lane, Grendon, Northamptonshire.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dry_Stone_Wall_-_Blackmile_Lane%2C_Grendon%2C_Northamptonshire.jpg/330px-Dry_Stone_Wall_-_Blackmile_Lane%2C_Grendon%2C_Northamptonshire.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dry_Stone_Wall_-_Blackmile_Lane,_Grendon,_Northamptonshire.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "The original uploader was Brookie at English Wikipedia.",
+  "lead": false,
+  "file": "img/v-kabe.jpg"
  },
  "v-reizouko": {
   "title": "File:Freezer door open on refrigerator in home kitchen in New Orleans, March 2025.jpg",
@@ -2583,6 +2817,15 @@
   "artist": "Acroterion",
   "file": "img/v-kyoukai.jpg"
  },
+ "v-daigakuin": {
+  "title": "File:2024 Yasuda Auditorium - Tokyo University.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2024_Yasuda_Auditorium_-_Tokyo_University.jpg/330px-2024_Yasuda_Auditorium_-_Tokyo_University.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2024_Yasuda_Auditorium_-_Tokyo_University.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kakidai",
+  "lead": false,
+  "file": "img/v-daigakuin.jpg"
+ },
  "v-eigakan": {
   "title": "File:Tengis Movie Theater - Screen.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Tengis_Movie_Theater_-_Screen.jpg/330px-Tengis_Movie_Theater_-_Screen.jpg",
@@ -2590,6 +2833,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Fred Cherrygarden",
   "file": "img/v-eigakan.jpg"
+ },
+ "v-mura": {
+  "title": "File:Bourton-on-the-Water 2010 PD 09.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bourton-on-the-Water_2010_PD_09.JPG/330px-Bourton-on-the-Water_2010_PD_09.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Bourton-on-the-Water_2010_PD_09.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bin im Garten",
+  "lead": true,
+  "file": "img/v-mura.jpg"
  },
  "v-tokai": {
   "title": "File:The Big Apple.jpg",
@@ -2671,6 +2923,15 @@
   "artist": "Ronald Saunders from Warrington, UK",
   "file": "img/v-kaze.jpg"
  },
+ "v-infuruenza": {
+  "title": "File:Defense.gov News Photo 041028-N-9864S-021.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Defense.gov_News_Photo_041028-N-9864S-021.jpg/330px-Defense.gov_News_Photo_041028-N-9864S-021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_041028-N-9864S-021.jpg",
+  "license": "Public domain",
+  "artist": "Airman Joseph R Schmitt, U.S. Navy",
+  "lead": false,
+  "file": "img/v-infuruenza.jpg"
+ },
  "v-enjin": {
   "title": "File:Двигатель ВАЗ-2108, вид сверху, экземпляр музея АвтоВАЗ.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%D0%94%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C_%D0%92%D0%90%D0%97-2108%2C_%D0%B2%D0%B8%D0%B4_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83%2C_%D1%8D%D0%BA%D0%B7%D0%B5%D0%BC%D0%BF%D0%BB%D1%8F%D1%80_%D0%BC%D1%83%D0%B7%D0%B5%D1%8F_%D0%90%D0%B2%D1%82%D0%BE%D0%92%D0%90%D0%97.jpg/330px-%D0%94%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C_%D0%92%D0%90%D0%97-2108%2C_%D0%B2%D0%B8%D0%B4_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83%2C_%D1%8D%D0%BA%D0%B7%D0%B5%D0%BC%D0%BF%D0%BB%D1%8F%D1%80_%D0%BC%D1%83%D0%B7%D0%B5%D1%8F_%D0%90%D0%B2%D1%82%D0%BE%D0%92%D0%90%D0%97.jpg",
@@ -2711,6 +2972,15 @@
   "artist": "Humphrey Bolton",
   "file": "img/v-ishi.jpg"
  },
+ "v-oushiza": {
+  "title": "File:Sidney Hall - Urania's Mirror - Taurus.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sidney_Hall_-_Urania%27s_Mirror_-_Taurus.jpg/330px-Sidney_Hall_-_Urania%27s_Mirror_-_Taurus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Taurus.jpg",
+  "license": "Public domain",
+  "artist": "Sidney Hall / Adam Cuerden",
+  "lead": false,
+  "file": "img/v-oushiza.jpg"
+ },
  "v-koibito": {
   "title": "File:Couple holding hands in Kauai (7635480262).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Couple_holding_hands_in_Kauai_%287635480262%29.jpg/330px-Couple_holding_hands_in_Kauai_%287635480262%29.jpg",
@@ -2726,6 +2996,24 @@
   "license": "CC0",
   "artist": "Andreas Lischka",
   "file": "img/v-suidou.jpg"
+ },
+ "v-keisatsu": {
+  "title": "File:HH Polizeihauptmeister MZ.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/HH_Polizeihauptmeister_MZ.jpg/330px-HH_Polizeihauptmeister_MZ.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HH_Polizeihauptmeister_MZ.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Daniel Schwen",
+  "lead": true,
+  "file": "img/v-keisatsu.jpg"
+ },
+ "v-iriguchi": {
+  "title": "File:Entrance to Tsurugaoka Hachiman Shrine.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Entrance_to_Tsurugaoka_Hachiman_Shrine.jpg/330px-Entrance_to_Tsurugaoka_Hachiman_Shrine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Tsurugaoka_Hachiman_Shrine.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Chris 73",
+  "lead": false,
+  "file": "img/v-iriguchi.jpg"
  },
  "v-deguchi": {
   "title": "File:Aomori station exit guide sign.jpg",
@@ -2790,6 +3078,15 @@
   "license": "CC BY-SA 2.0",
   "artist": "James Petts from London, England",
   "file": "img/v-soosu.jpg"
+ },
+ "v-tamanegi": {
+  "title": "File:Mixed onions.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/330px-Mixed_onions.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Colin",
+  "lead": true,
+  "file": "img/v-tamanegi.jpg"
  },
  "v-nabe": {
   "title": "File:Yukihira Nabe - Nakao Alumi.jpg",
@@ -2871,6 +3168,15 @@
   "artist": "Gordon Leggett",
   "file": "img/v-minato.jpg"
  },
+ "v-okujou": {
+  "title": "File:30 Rockefeller Center rooftop.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/30_Rockefeller_Center_rooftop.jpg/330px-30_Rockefeller_Center_rooftop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:30_Rockefeller_Center_rooftop.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Jwilly77",
+  "lead": true,
+  "file": "img/v-okujou.jpg"
+ },
  "v-rekishi": {
   "title": "File:Ancient Egyptian Bronze Spears in Cairo Egyptian Museum 2.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ancient_Egyptian_Bronze_Spears_in_Cairo_Egyptian_Museum_2.jpg/330px-Ancient_Egyptian_Bronze_Spears_in_Cairo_Egyptian_Museum_2.jpg",
@@ -2943,6 +3249,15 @@
   "artist": "Syced",
   "file": "img/v-sukiijou.jpg"
  },
+ "v-haikingu": {
+  "title": "File:Hiking to the Ice Lakes. San Juan National Forest, Colorado.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hiking_to_the_Ice_Lakes._San_Juan_National_Forest%2C_Colorado.jpg/330px-Hiking_to_the_Ice_Lakes._San_Juan_National_Forest%2C_Colorado.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Paxson Woelber",
+  "lead": true,
+  "file": "img/v-haikingu.jpg"
+ },
  "v-kendou": {
   "title": "File:Kendo Jigeiko Dasma 03.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kendo_Jigeiko_Dasma_03.jpg/330px-Kendo_Jigeiko_Dasma_03.jpg",
@@ -2991,6 +3306,15 @@
   "artist": "Manticora87",
   "file": "img/v-tango.jpg"
  },
+ "v-shopan": {
+  "title": "File:Chopin, by Wodzinska.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chopin%2C_by_Wodzinska.JPG/330px-Chopin%2C_by_Wodzinska.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Chopin,_by_Wodzinska.JPG",
+  "license": "Public domain",
+  "artist": "Maria Wodzińska",
+  "lead": false,
+  "file": "img/v-shopan.jpg"
+ },
  "v-raitokyoudai": {
   "title": "File:First flight3.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/First_flight3.jpg/330px-First_flight3.jpg",
@@ -3030,6 +3354,15 @@
   "license": "CC BY 3.0",
   "artist": "Corpse Reviver",
   "file": "img/v-insutantoraamen.jpg"
+ },
+ "v-dorobou": {
+  "title": "File:Burglar.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Burglar.jpg/330px-Burglar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burglar.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "lead": true,
+  "file": "img/v-dorobou.jpg"
  },
  "v-keikan": {
   "title": "File:USMC-090403-M-2577D-031.jpg",
@@ -3135,6 +3468,15 @@
   "artist": "Tosa Mitsuoki (1617 - 1691)",
   "file": "img/v-murasakishikibu.jpg"
  },
+ "v-sekaiisan": {
+  "title": "File:Himeji castle in may 2015.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/330px-Himeji_castle_in_may_2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Nikos Kitsakis",
+  "lead": true,
+  "file": "img/v-sekaiisan.jpg"
+ },
  "v-akachan": {
   "title": "File:A smiling baby.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/A_smiling_baby.jpg/330px-A_smiling_baby.jpg",
@@ -3174,6 +3516,15 @@
   "license": "CC BY 4.0",
   "artist": "W.carter",
   "file": "img/v-yubiwa.jpg"
+ },
+ "v-hanko": {
+  "title": "File:A East Asian Seal used to belong to a merchant in the 1930s and 40s.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/A_East_Asian_Seal_used_to_belong_to_a_merchant_in_the_1930s_and_40s.jpg/330px-A_East_Asian_Seal_used_to_belong_to_a_merchant_in_the_1930s_and_40s.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_East_Asian_Seal_used_to_belong_to_a_merchant_in_the_1930s_and_40s.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "損齋",
+  "lead": false,
+  "file": "img/v-hanko.jpg"
  },
  "v-futago": {
   "title": "File:Twins 2004.jpg",
@@ -3255,6 +3606,24 @@
   "artist": "Shuets Udono",
   "file": "img/v-jiko.jpg"
  },
+ "v-omiai": {
+  "title": "File:Aisin-Gioro Pǔjié and Lady Hiro Saga 1937 wedding photo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aisin-Gioro_P%C7%94ji%C3%A9_and_Lady_Hiro_Saga_1937_wedding_photo.jpg/330px-Aisin-Gioro_P%C7%94ji%C3%A9_and_Lady_Hiro_Saga_1937_wedding_photo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aisin-Gioro_P%C7%94ji%C3%A9_and_Lady_Hiro_Saga_1937_wedding_photo.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "lead": false,
+  "file": "img/v-omiai.jpg"
+ },
+ "v-kaijou": {
+  "title": "File:AICC Arusha.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/AICC_Arusha.jpg/330px-AICC_Arusha.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AICC_Arusha.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Vince Smith",
+  "lead": false,
+  "file": "img/v-kaijou.jpg"
+ },
  "v-furonto": {
   "title": "File:Reception, front desk 1 - Paris Opera Cadet Hotel.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Reception%2C_front_desk_1_-_Paris_Opera_Cadet_Hotel.jpg/330px-Reception%2C_front_desk_1_-_Paris_Opera_Cadet_Hotel.jpg",
@@ -3287,6 +3656,15 @@
   "artist": "katorisi",
   "file": "img/v-torakku.jpg"
  },
+ "v-otona": {
+  "title": "File:Outdoors-man-portrait (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Outdoors-man-portrait_%28cropped%29.jpg/330px-Outdoors-man-portrait_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Outdoors-man-portrait_(cropped).jpg",
+  "license": "CC0",
+  "artist": "Abhi Puthenpurackal",
+  "lead": true,
+  "file": "img/v-otona.jpg"
+ },
  "v-seijinshiki": {
   "title": "File:Coming of Age Day 成人の日 5.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Coming_of_Age_Day_%E6%88%90%E4%BA%BA%E3%81%AE%E6%97%A5_5.jpg/330px-Coming_of_Age_Day_%E6%88%90%E4%BA%BA%E3%81%AE%E6%97%A5_5.jpg",
@@ -3295,6 +3673,33 @@
   "artist": "AshleyBrownPix",
   "file": "img/v-seijinshiki.jpg"
  },
+ "v-ase": {
+  "title": "File:Sweaty runner.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sweaty_runner.jpg/330px-Sweaty_runner.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweaty_runner.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Chris Hunkeler",
+  "lead": false,
+  "file": "img/v-ase.jpg"
+ },
+ "v-tenkiyohou": {
+  "title": "File:Weather chart example RMetS 2021.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Weather_chart_example_RMetS_2021.png/330px-Weather_chart_example_RMetS_2021.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Weather_chart_example_RMetS_2021.png",
+  "license": "Public domain",
+  "artist": "RMetS",
+  "lead": false,
+  "file": "img/v-tenkiyohou.jpg"
+ },
+ "v-bounenkai": {
+  "title": "File:Robatayaki.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Robatayaki.jpg/330px-Robatayaki.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robatayaki.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Schellack",
+  "lead": false,
+  "file": "img/v-bounenkai.jpg"
+ },
  "v-marason": {
   "title": "File:Runners during marathon Rotterdam.JPG",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Runners_during_marathon_Rotterdam.JPG/330px-Runners_during_marathon_Rotterdam.JPG",
@@ -3302,6 +3707,15 @@
   "license": "CC BY-SA 3.0",
   "artist": "Peter van der Sluijs",
   "file": "img/v-marason.jpg"
+ },
+ "v-kontesuto": {
+  "title": "File:Celebración del 7 Festival de Tradiciones Canarias en Cuba (2010), princesa dácil.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Celebraci%C3%B3n_del_7_Festival_de_Tradiciones_Canarias_en_Cuba_%282010%29%2C_princesa_d%C3%A1cil.jpg/330px-Celebraci%C3%B3n_del_7_Festival_de_Tradiciones_Canarias_en_Cuba_%282010%29%2C_princesa_d%C3%A1cil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Celebraci%C3%B3n_del_7_Festival_de_Tradiciones_Canarias_en_Cuba_(2010),_princesa_d%C3%A1cil.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tomas Fernando Camargo",
+  "lead": false,
+  "file": "img/v-kontesuto.jpg"
  },
  "v-zubon": {
   "title": "File:Cotton Trousers of salem.jpg",
@@ -3319,6 +3733,15 @@
   "artist": "Basile Morin",
   "file": "img/v-ootobai.jpg"
  },
+ "v-bakudan": {
+  "title": "File:B-61 bomb.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/B-61_bomb.jpg/330px-B-61_bomb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:B-61_bomb.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "lead": false,
+  "file": "img/v-bakudan.jpg"
+ },
  "v-untenshu": {
   "title": "File:Sleeping taxi driver @ Toyama Park @ Shinjuku (9379196138).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sleeping_taxi_driver_%40_Toyama_Park_%40_Shinjuku_%289379196138%29.jpg/330px-Sleeping_taxi_driver_%40_Toyama_Park_%40_Shinjuku_%289379196138%29.jpg",
@@ -3326,6 +3749,15 @@
   "license": "CC BY 2.0",
   "artist": "Guilhem Vellut from Annecy, France",
   "file": "img/v-untenshu.jpg"
+ },
+ "v-hannin": {
+  "title": "File:ICE.XCheckII.3cops1arrest.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/ICE.XCheckII.3cops1arrest.jpg/330px-ICE.XCheckII.3cops1arrest.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ICE.XCheckII.3cops1arrest.jpg",
+  "license": "Public domain",
+  "artist": "U.S. Immigration and Customs Enforcement (Department of Home",
+  "lead": true,
+  "file": "img/v-hannin.jpg"
  },
  "v-gohho": {
   "title": "File:Vincent van Gogh - Sunflowers (Metropolitan Museum of Art).jpg",
@@ -3350,6 +3782,15 @@
   "license": "CC0",
   "artist": "Balon Greyjoy",
   "file": "img/v-nagasaki.jpg"
+ },
+ "v-sendai": {
+  "title": "File:211028 Sendai Airport Sendai Miyagi prefecture Japan01bs.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/211028_Sendai_Airport_Sendai_Miyagi_prefecture_Japan01bs.jpg/330px-211028_Sendai_Airport_Sendai_Miyagi_prefecture_Japan01bs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:211028_Sendai_Airport_Sendai_Miyagi_prefecture_Japan01bs.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "663highland",
+  "lead": false,
+  "file": "img/v-sendai.jpg"
  },
  "v-saru": {
   "title": "File:Wildlife primate monkey-of-japan macaca-fuscata closeup 31-05-2010.jpg",
@@ -3431,6 +3872,15 @@
   "artist": "Charles J. Sharp",
   "file": "img/v-kame.jpg"
  },
+ "v-ohimesama": {
+  "title": "File:HinaDolls-Emperor-Empress-topplatform2011.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/HinaDolls-Emperor-Empress-topplatform2011.jpg/330px-HinaDolls-Emperor-Empress-topplatform2011.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HinaDolls-Emperor-Empress-topplatform2011.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Nesnad",
+  "lead": false,
+  "file": "img/v-ohimesama.jpg"
+ },
  "v-kemuri": {
   "title": "File:Charcoal and smoke, crop.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Charcoal_and_smoke%2C_crop.jpg/330px-Charcoal_and_smoke%2C_crop.jpg",
@@ -3503,6 +3953,15 @@
   "artist": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolfo",
   "file": "img/v-kanzume.jpg"
  },
+ "v-noshibukuro": {
+  "title": "File:DihuaMarketRat.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/DihuaMarketRat.jpg/330px-DihuaMarketRat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DihuaMarketRat.jpg",
+  "license": "Public domain",
+  "artist": "BCody80",
+  "lead": false,
+  "file": "img/v-noshibukuro.jpg"
+ },
  "v-furoshiki": {
   "title": "File:Furoshiki, traditional japanese wrapping technique with cloths (3).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Furoshiki%2C_traditional_japanese_wrapping_technique_with_cloths_%283%29.jpg/330px-Furoshiki%2C_traditional_japanese_wrapping_technique_with_cloths_%283%29.jpg",
@@ -3510,6 +3969,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Culture Japon",
   "file": "img/v-furoshiki.jpg"
+ },
+ "v-soroban": {
+  "title": "File:چرتکه ژاپنی.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%DA%86%D8%B1%D8%AA%DA%A9%D9%87_%DA%98%D8%A7%D9%BE%D9%86%DB%8C.jpg/330px-%DA%86%D8%B1%D8%AA%DA%A9%D9%87_%DA%98%D8%A7%D9%BE%D9%86%DB%8C.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%DA%86%D8%B1%D8%AA%DA%A9%D9%87_%DA%98%D8%A7%D9%BE%D9%86%DB%8C.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Alisamadi60",
+  "lead": false,
+  "file": "img/v-soroban.jpg"
  },
  "v-kappumen": {
   "title": "File:Cup Noodles.jpg",
@@ -3551,6 +4019,24 @@
   "artist": "Igor123121",
   "file": "img/v-poorando.jpg"
  },
+ "v-roon": {
+  "title": "File:Petrevene 18.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Petrevene_18.jpg/330px-Petrevene_18.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Petrevene_18.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ibovec",
+  "lead": true,
+  "file": "img/v-roon.jpg"
+ },
+ "v-ronbun": {
+  "title": "File:Licentiate thesis from Chalmers, Sweden.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Licentiate_thesis_from_Chalmers%2C_Sweden.jpg/330px-Licentiate_thesis_from_Chalmers%2C_Sweden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Licentiate_thesis_from_Chalmers,_Sweden.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Netha Hussain",
+  "lead": false,
+  "file": "img/v-ronbun.jpg"
+ },
  "v-gasorin": {
   "title": "File:Race Trac gas pump Louisiana 14 May 2025.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Race_Trac_gas_pump_Louisiana_14_May_2025.jpg/330px-Race_Trac_gas_pump_Louisiana_14_May_2025.jpg",
@@ -3558,6 +4044,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Infrogmation",
   "file": "img/v-gasorin.jpg"
+ },
+ "v-panfuretto": {
+  "title": "File:Arizona Limited brochure 1940.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Arizona_Limited_brochure_1940.jpg/330px-Arizona_Limited_brochure_1940.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arizona_Limited_brochure_1940.jpg",
+  "license": "Public domain",
+  "artist": "Rock Island and Southern Pacific Railroads",
+  "lead": false,
+  "file": "img/v-panfuretto.jpg"
  },
  "v-bara": {
   "title": "File:Comestible rose in the Laquenexy orchard garden, Moselle, France (01).jpg",
@@ -3583,6 +4078,15 @@
   "artist": "Wavepainter",
   "file": "img/v-kaiin.jpg"
  },
+ "v-namida": {
+  "title": "File:Tears .jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tears_.jpg/330px-Tears_.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tears_.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Reji Jacob",
+  "lead": false,
+  "file": "img/v-namida.jpg"
+ },
  "v-kuuki": {
   "title": "File:Sky Forest Clouds.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sky_Forest_Clouds.jpg/330px-Sky_Forest_Clouds.jpg",
@@ -3590,6 +4094,33 @@
   "license": "CC0",
   "artist": "Unknown authorUnknown author",
   "file": "img/v-kuuki.jpg"
+ },
+ "v-washoku": {
+  "title": "File:Breakfast at Tamahan Ryokan, Kyoto.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/330px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Breakfast_at_Tamahan_Ryokan,_Kyoto.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "MichaelMaggs",
+  "lead": false,
+  "file": "img/v-washoku.jpg"
+ },
+ "v-youshoku": {
+  "title": "File:Omurice by Taimeiken.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Omurice_by_Taimeiken.jpg/330px-Omurice_by_Taimeiken.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Omurice_by_Taimeiken.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Kanesue",
+  "lead": true,
+  "file": "img/v-youshoku.jpg"
+ },
+ "v-okazu": {
+  "title": "File:Makunouchi bento.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Makunouchi_bento.jpg/330px-Makunouchi_bento.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Makunouchi_bento.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Kanko*",
+  "lead": false,
+  "file": "img/v-okazu.jpg"
  },
  "v-shinguru": {
   "title": "File:Single room in Victoria hotel in Minsk.jpg",
@@ -3623,6 +4154,15 @@
   "artist": "Mr.ちゅらさん",
   "file": "img/v-dibuidii.jpg"
  },
+ "v-katto": {
+  "title": "File:Haircut in ISS ISS026-E-017736 (15 Jan. 2011).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Haircut_in_ISS_ISS026-E-017736_%2815_Jan._2011%29.jpg/330px-Haircut_in_ISS_ISS026-E-017736_%2815_Jan._2011%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Haircut_in_ISS_ISS026-E-017736_(15_Jan._2011).jpg",
+  "license": "Public domain",
+  "artist": "NASA",
+  "lead": false,
+  "file": "img/v-katto.jpg"
+ },
  "v-shanpuu": {
   "title": "File:Best Ways to Wash Your Hair - 50888163892.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Best_Ways_to_Wash_Your_Hair_-_50888163892.jpg/330px-Best_Ways_to_Wash_Your_Hair_-_50888163892.jpg",
@@ -3630,6 +4170,15 @@
   "license": "CC BY 2.0",
   "artist": "geehairimages",
   "file": "img/v-shanpuu.jpg"
+ },
+ "v-shooto": {
+  "title": "File:Black bob haircut.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Black_bob_haircut.jpg/330px-Black_bob_haircut.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_bob_haircut.jpg",
+  "license": "CC0",
+  "artist": "Alex Neman",
+  "lead": false,
+  "file": "img/v-shooto.jpg"
  },
  "v-tansu": {
   "title": "File:Miniature Chest of Drawers.jpg",
@@ -3646,6 +4195,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "Solomon203",
   "file": "img/v-hoshousho.jpg"
+ },
+ "v-ryoushuusho": {
+  "title": "File:ReceiptSwiss.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/ReceiptSwiss.jpg/330px-ReceiptSwiss.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ReceiptSwiss.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Audrius Meskauskas (Audriusa)",
+  "lead": false,
+  "file": "img/v-ryoushuusho.jpg"
  },
  "v-kyanpu": {
   "title": "File:Zagedan Ridge, Camping tent, Caucasus Mountains.jpg",
@@ -3671,6 +4229,15 @@
   "artist": "Santeri Viinamäki",
   "file": "img/v-mezamashidokei.jpg"
  },
+ "v-kakariin": {
+  "title": "File:Kalauz.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kalauz.jpg/330px-Kalauz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalauz.jpg",
+  "license": "CC0",
+  "artist": "Ciladis",
+  "lead": false,
+  "file": "img/v-kakariin.jpg"
+ },
  "v-okurimono": {
   "title": "File:Doll Toy Foil Wrapped Package - DPLA - 22650c4d556e6a06c179b2547de37cc0 (page 2).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Doll_Toy_Foil_Wrapped_Package_-_DPLA_-_22650c4d556e6a06c179b2547de37cc0_%28page_2%29.jpg/330px-Doll_Toy_Foil_Wrapped_Package_-_DPLA_-_22650c4d556e6a06c179b2547de37cc0_%28page_2%29.jpg",
@@ -3678,6 +4245,24 @@
   "license": "Public domain",
   "artist": "không rõ",
   "file": "img/v-okurimono.jpg"
+ },
+ "v-rebaa": {
+  "title": "File:RollsRoyceGearStick.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/RollsRoyceGearStick.jpg/330px-RollsRoyceGearStick.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RollsRoyceGearStick.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Etan J. Tal",
+  "lead": false,
+  "file": "img/v-rebaa.jpg"
+ },
+ "v-takuhaibin": {
+  "title": "File:Toyota QD200 201.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Toyota_QD200_201.JPG/330px-Toyota_QD200_201.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Toyota_QD200_201.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "天然ガス",
+  "lead": false,
+  "file": "img/v-takuhaibin.jpg"
  },
  "v-gasurenji": {
   "title": "File:Gas stove flame.jpg",
@@ -3711,6 +4296,24 @@
   "artist": "Henry Söderlund",
   "file": "img/v-yuka.jpg"
  },
+ "v-beru": {
+  "title": "File:Bienenkorbglocke.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bienenkorbglocke.jpg/330px-Bienenkorbglocke.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bienenkorbglocke.jpg",
+  "license": "CC0",
+  "artist": "Membeth",
+  "lead": false,
+  "file": "img/v-beru.jpg"
+ },
+ "v-shisutemu": {
+  "title": "File:IBM System360 Mainframe.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IBM_System360_Mainframe.jpg/330px-IBM_System360_Mainframe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:IBM_System360_Mainframe.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Erik Pitti",
+  "lead": false,
+  "file": "img/v-shisutemu.jpg"
+ },
  "v-patokaa": {
   "title": "File:Toyota CROWN 2.0 TURBO S 2WD (3BA-ARS220) used as a patrol car of Nara Prefectural Police with winter tires.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Toyota_CROWN_2.0_TURBO_S_2WD_%283BA-ARS220%29_used_as_a_patrol_car_of_Nara_Prefectural_Police_with_winter_tires.jpg/330px-Toyota_CROWN_2.0_TURBO_S_2WD_%283BA-ARS220%29_used_as_a_patrol_car_of_Nara_Prefectural_Police_with_winter_tires.jpg",
@@ -3727,6 +4330,15 @@
   "artist": "CEphoto, Uwe Aranas",
   "file": "img/v-kyuukyuusha.jpg"
  },
+ "v-daitouryou": {
+  "title": "File:Stuart-george-washington-constable-1797.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Stuart-george-washington-constable-1797.jpg/330px-Stuart-george-washington-constable-1797.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stuart-george-washington-constable-1797.jpg",
+  "license": "Public domain",
+  "artist": "Gilbert Stuart",
+  "lead": false,
+  "file": "img/v-daitouryou.jpg"
+ },
  "v-nou": {
   "title": "File:Brain model 12.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Brain_model_12.jpg/330px-Brain_model_12.jpg",
@@ -3742,6 +4354,15 @@
   "license": "CC BY 2.0",
   "artist": "Shixart1985",
   "file": "img/v-keshouhin.jpg"
+ },
+ "v-hakase": {
+  "title": "File:Columbia University PhD.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Columbia_University_PhD.jpg/330px-Columbia_University_PhD.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Columbia_University_PhD.jpg",
+  "license": "CC0",
+  "artist": "Jjazz76",
+  "lead": true,
+  "file": "img/v-hakase.jpg"
  },
  "v-guamu": {
   "title": "File:Asan Invasion Beach, Guam - Flickr - kla4067.jpg",
@@ -3767,6 +4388,33 @@
   "artist": "Amir Pashaei",
   "file": "img/v-iran.jpg"
  },
+ "v-jinkou": {
+  "title": "File:Shibuya Crossing in July 2026.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Shibuya_Crossing_in_July_2026.jpg/330px-Shibuya_Crossing_in_July_2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_in_July_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Gatorfan252525",
+  "lead": false,
+  "file": "img/v-jinkou.jpg"
+ },
+ "v-juku": {
+  "title": "File:Yoyogi Seminer Nagoya.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Yoyogi_Seminer_Nagoya.JPG/330px-Yoyogi_Seminer_Nagoya.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Yoyogi_Seminer_Nagoya.JPG",
+  "license": "Public domain",
+  "artist": "次席補佐",
+  "lead": false,
+  "file": "img/v-juku.jpg"
+ },
+ "v-seito": {
+  "title": "File:Indian schoolgirls 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Indian_schoolgirls_1.jpg/330px-Indian_schoolgirls_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_schoolgirls_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Seriousprof",
+  "lead": false,
+  "file": "img/v-seito.jpg"
+ },
  "v-shougakusei": {
   "title": "File:Elementary school children at Izumo 2014-09-03.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Elementary_school_children_at_Izumo_2014-09-03.jpg/330px-Elementary_school_children_at_Izumo_2014-09-03.jpg",
@@ -3774,6 +4422,15 @@
   "license": "CC BY-SA 2.0",
   "artist": "Cheng-en Cheng",
   "file": "img/v-shougakusei.jpg"
+ },
+ "v-shuuji": {
+  "title": "File:Japanese Calligraphy Brush.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Japanese_Calligraphy_Brush.jpg/330px-Japanese_Calligraphy_Brush.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_Calligraphy_Brush.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ph0kin",
+  "lead": false,
+  "file": "img/v-shuuji.jpg"
  },
  "v-saakasu": {
   "title": "File:Circus tent near Berlin Main Station.jpg",
@@ -3790,6 +4447,15 @@
   "license": "Public domain",
   "artist": "Bluescan sv.wiki",
   "file": "img/v-supiido.jpg"
+ },
+ "v-sukejuuru": {
+  "title": "File:WeeklySchedule.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/WeeklySchedule.png/330px-WeeklySchedule.png",
+  "page": "https://commons.wikimedia.org/wiki/File:WeeklySchedule.png",
+  "license": "Public domain",
+  "artist": "không rõ",
+  "lead": false,
+  "file": "img/v-sukejuuru.jpg"
  },
  "v-fairu": {
   "title": "File:Schnellhefter Kunststoff.jpg",
@@ -3831,6 +4497,24 @@
   "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
   "file": "img/v-nooberushou.jpg"
  },
+ "v-kouenkai": {
+  "title": "File:ADFA Lecture Theatres.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/ADFA_Lecture_Theatres.jpg/330px-ADFA_Lecture_Theatres.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ADFA_Lecture_Theatres.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Kurt Barnett",
+  "lead": true,
+  "file": "img/v-kouenkai.jpg"
+ },
+ "v-sakka": {
+  "title": "File:Kusakabe Kimbei - Writing Letter (large).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Kusakabe_Kimbei_-_Writing_Letter_%28large%29.jpg/330px-Kusakabe_Kimbei_-_Writing_Letter_%28large%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_Writing_Letter_(large).jpg",
+  "license": "Public domain",
+  "artist": "Kusakabe_Kimbei",
+  "lead": false,
+  "file": "img/v-sakka.jpg"
+ },
  "v-toukyoudaigaku": {
   "title": "File:Akamon University of Tokyo - historical - 2008 April 29 B.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Akamon_University_of_Tokyo_-_historical_-_2008_April_29_B.jpg/330px-Akamon_University_of_Tokyo_-_historical_-_2008_April_29_B.jpg",
@@ -3838,6 +4522,24 @@
   "license": "CC BY 4.0",
   "artist": "Nesnad",
   "file": "img/v-toukyoudaigaku.jpg"
+ },
+ "v-igakubu": {
+  "title": "File:MMSA Checking Blood Pressure.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MMSA_Checking_Blood_Pressure.JPG/330px-MMSA_Checking_Blood_Pressure.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:MMSA_Checking_Blood_Pressure.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Kilbosh",
+  "lead": false,
+  "file": "img/v-igakubu.jpg"
+ },
+ "v-gaido": {
+  "title": "File:Tour Guide.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tour_Guide.jpg/330px-Tour_Guide.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tour_Guide.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Si Griffiths",
+  "lead": true,
+  "file": "img/v-gaido.jpg"
  },
  "v-edotoukyouhakubutsukan": {
   "title": "File:Edo-Tokyo Museum.jpg",
@@ -3870,6 +4572,24 @@
   "license": "CC0",
   "artist": "Mats Landin",
   "file": "img/v-arubamu.jpg"
+ },
+ "v-kougai": {
+  "title": "File:Bangsar.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bangsar.JPG/330px-Bangsar.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Bangsar.JPG",
+  "license": "Public domain",
+  "artist": "Melancholia i at en.wikipedia",
+  "lead": false,
+  "file": "img/v-kougai.jpg"
+ },
+ "v-shoukin": {
+  "title": "File:110512-F-PO994-029 Annual Volunteer Recognition Ceremony 2011 Moody Air Force Base.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/110512-F-PO994-029_Annual_Volunteer_Recognition_Ceremony_2011_Moody_Air_Force_Base.jpg/330px-110512-F-PO994-029_Annual_Volunteer_Recognition_Ceremony_2011_Moody_Air_Force_Base.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:110512-F-PO994-029_Annual_Volunteer_Recognition_Ceremony_2011_Moody_Air_Force_Base.jpg",
+  "license": "Public domain",
+  "artist": "không rõ",
+  "lead": false,
+  "file": "img/v-shoukin.jpg"
  },
  "v-amerika": {
   "title": "File:Statue of Liberty, NY.jpg",
@@ -3983,6 +4703,15 @@
   "artist": "Toshi sanyoshi",
   "file": "img/v-shiidii.jpg"
  },
+ "v-rajio": {
+  "title": "File:Sanyo Transistor.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sanyo_Transistor.jpg/330px-Sanyo_Transistor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sanyo_Transistor.jpg",
+  "license": "Public domain",
+  "artist": "Jorge Barrios",
+  "lead": false,
+  "file": "img/v-rajio.jpg"
+ },
  "v-kamera": {
   "title": "File:Sony A77.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sony_A77.jpg/330px-Sony_A77.jpg",
@@ -4094,6 +4823,15 @@
   "license": "CC BY 4.0",
   "artist": "Baron Maddock",
   "file": "img/v-erebeetaa.jpg"
+ },
+ "v-nekutai": {
+  "title": "File:Andover ties.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Andover_ties.JPG/330px-Andover_ties.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Andover_ties.JPG",
+  "license": "Public domain",
+  "artist": "Jfg284 at English Wikipedia",
+  "lead": false,
+  "file": "img/v-nekutai.jpg"
  },
  "v-tabako": {
   "title": "File:Bonus Cigarettes.jpg",
@@ -4239,6 +4977,15 @@
   "artist": "File:Panasonic KX-F90.jpg: Pittigrilli derivative work: Geor",
   "file": "img/v-fakusu.jpg"
  },
+ "v-waapuro": {
+  "title": "File:TOSHIBA JW-P22.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/TOSHIBA_JW-P22.jpg/330px-TOSHIBA_JW-P22.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TOSHIBA_JW-P22.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "濟藤もえぎ",
+  "lead": false,
+  "file": "img/v-waapuro.jpg"
+ },
  "v-supein": {
   "title": "File:Sagrada Familia Barcelona 2.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sagrada_Familia_Barcelona_2.jpg/330px-Sagrada_Familia_Barcelona_2.jpg",
@@ -4246,6 +4993,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "kallerna",
   "file": "img/v-supein.jpg"
+ },
+ "v-yooroppa": {
+  "title": "File:1916 political map of Europe.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/1916_political_map_of_Europe.jpg/330px-1916_political_map_of_Europe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1916_political_map_of_Europe.jpg",
+  "license": "Public domain",
+  "artist": "Ralph Stockman Tarr / Frank Morton McMurry",
+  "lead": false,
+  "file": "img/v-yooroppa.jpg"
  },
  "v-sakura": {
   "title": "File:Rail tracks and cherry trees in Ashino Park.jpg",
@@ -4255,6 +5011,15 @@
   "artist": "掬茶",
   "file": "img/v-sakura.jpg"
  },
+ "v-yama": {
+  "title": "File:080103 hakkai fuji.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/080103_hakkai_fuji.jpg/330px-080103_hakkai_fuji.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:080103_hakkai_fuji.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "名古屋太郎",
+  "lead": false,
+  "file": "img/v-yama.jpg"
+ },
  "v-machi": {
   "title": "File:Small snowman and Ginzan Onsen town.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Small_snowman_and_Ginzan_Onsen_town.jpg/330px-Small_snowman_and_Ginzan_Onsen_town.jpg",
@@ -4262,6 +5027,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "さかおり",
   "file": "img/v-machi.jpg"
+ },
+ "v-ryou": {
+  "title": "File:Sharp Hall Dorm Room.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sharp_Hall_Dorm_Room.jpg/330px-Sharp_Hall_Dorm_Room.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sharp_Hall_Dorm_Room.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "User Raul654 on en.wikipedia",
+  "lead": true,
+  "file": "img/v-ryou.jpg"
  },
  "v-shanhai": {
   "title": "File:Pudong Shanghai November 2017 HDR panorama.jpg",
@@ -4327,6 +5101,15 @@
   "artist": "Santeri Viinamäki",
   "file": "img/v-suicchi.jpg"
  },
+ "v-eetiiemu": {
+  "title": "File:ATM 750x1300.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/ATM_750x1300.jpg/330px-ATM_750x1300.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ATM_750x1300.jpg",
+  "license": "Public domain",
+  "artist": "Rfc1394 at English Wikipedia Later versions were uploaded by",
+  "lead": false,
+  "file": "img/v-eetiiemu.jpg"
+ },
  "v-firumu": {
   "title": "File:Ensign Midget - model 22 camera in comparison to a type 135 film roll.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ensign_Midget_-_model_22_camera_in_comparison_to_a_type_135_film_roll.jpg/330px-Ensign_Midget_-_model_22_camera_in_comparison_to_a_type_135_film_roll.jpg",
@@ -4351,6 +5134,15 @@
   "artist": "Steven Depolo from Grand Rapids, MI, USA",
   "file": "img/v-chirisoosu.jpg"
  },
+ "v-nanpuraa": {
+  "title": "File:Sauce de poisson.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sauce_de_poisson.jpg/330px-Sauce_de_poisson.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sauce_de_poisson.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Assassas77",
+  "lead": true,
+  "file": "img/v-nanpuraa.jpg"
+ },
  "v-toukyoudizuniirando": {
   "title": "File:Tokyo Disneyland Cinderella Castle (53441923868).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tokyo_Disneyland_Cinderella_Castle_%2853441923868%29.jpg/330px-Tokyo_Disneyland_Cinderella_Castle_%2853441923868%29.jpg",
@@ -4374,6 +5166,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "AlphaLemur",
   "file": "img/v-aisukuriimu.jpg"
+ },
+ "v-kitte": {
+  "title": "File:US stamp 1918 24c Curtiss Jenny -C3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/US_stamp_1918_24c_Curtiss_Jenny_-C3.jpg/330px-US_stamp_1918_24c_Curtiss_Jenny_-C3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:US_stamp_1918_24c_Curtiss_Jenny_-C3.jpg",
+  "license": "Public domain",
+  "artist": "Bureau of Engraving and Printing; Imaging by Gwillhickers",
+  "lead": false,
+  "file": "img/v-kitte.jpg"
  },
  "v-oosutoraria": {
   "title": "File:Sydneyoperahouse at night.jpg",
@@ -4575,6 +5376,15 @@
   "artist": "RageZ",
   "file": "img/v-koukou.jpg"
  },
+ "v-pureigaido": {
+  "title": "File:Box-office-6692.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Box-office-6692.JPG/330px-Box-office-6692.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Box-office-6692.JPG",
+  "license": "Public domain",
+  "artist": "Myke2020 (talk) (Uploads)",
+  "lead": false,
+  "file": "img/v-pureigaido.jpg"
+ },
  "v-yukimatsuri": {
   "title": "File:71th Sapporo Snow Festival Tube Sliders.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/71th_Sapporo_Snow_Festival_Tube_Sliders.jpg/330px-71th_Sapporo_Snow_Festival_Tube_Sliders.jpg",
@@ -4582,6 +5392,15 @@
   "license": "CC BY-SA 4.0",
   "artist": "禁樹なずな",
   "file": "img/v-yukimatsuri.jpg"
+ },
+ "v-fue": {
+  "title": "File:Forbidden Purple City, Hue - panoramio - Colin W.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Forbidden_Purple_City%2C_Hue_-_panoramio_-_Colin_W.jpg/330px-Forbidden_Purple_City%2C_Hue_-_panoramio_-_Colin_W.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Forbidden_Purple_City,_Hue_-_panoramio_-_Colin_W.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Colin W",
+  "lead": false,
+  "file": "img/v-fue.jpg"
  },
  "v-piano": {
   "title": "File:Two pianos - grand piano and upright piano.jpg",
@@ -4671,6 +5490,33 @@
   "artist": "Getfunky Paris",
   "file": "img/v-pari.jpg"
  },
+ "v-oyu": {
+  "title": "File:Bernadotte Wasserkessel.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bernadotte_Wasserkessel.jpg/330px-Bernadotte_Wasserkessel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Holger Ellgaard",
+  "lead": true,
+  "file": "img/v-oyu.jpg"
+ },
+ "v-kikai": {
+  "title": "File:Woman operator operating milling machine - DPLA - 34dc4b36bfa1d73f44c4d6983b12f77c (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Woman_operator_operating_milling_machine_-_DPLA_-_34dc4b36bfa1d73f44c4d6983b12f77c_%28cropped%29.jpg/330px-Woman_operator_operating_milling_machine_-_DPLA_-_34dc4b36bfa1d73f44c4d6983b12f77c_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_operator_operating_milling_machine_-_DPLA_-_34dc4b36bfa1d73f44c4d6983b12f77c_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Watertown Arsenal (Mass.)",
+  "lead": true,
+  "file": "img/v-kikai.jpg"
+ },
+ "v-tsumami": {
+  "title": "File:Electronic-Component-Potentiometer.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Electronic-Component-Potentiometer.jpg/330px-Electronic-Component-Potentiometer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Electronic-Component-Potentiometer.jpg",
+  "license": "Public domain",
+  "artist": "Evan-Amos",
+  "lead": true,
+  "file": "img/v-tsumami.jpg"
+ },
  "v-denkiya": {
   "title": "File:Washing machine aisle in a Japanese electronics store.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Washing_machine_aisle_in_a_Japanese_electronics_store.jpg/330px-Washing_machine_aisle_in_a_Japanese_electronics_store.jpg",
@@ -4679,6 +5525,15 @@
   "artist": "Tokyo538",
   "file": "img/v-denkiya.jpg"
  },
+ "v-houryuuji": {
+  "title": "File:Horyu-ji11s3200.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Horyu-ji11s3200.jpg/330px-Horyu-ji11s3200.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Horyu-ji11s3200.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "663highland",
+  "lead": true,
+  "file": "img/v-houryuuji.jpg"
+ },
  "v-wagonsha": {
   "title": "File:1998-2000 Ford Falcon (AU) Forté station wagon (2009-02-05) 02.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1998-2000_Ford_Falcon_%28AU%29_Fort%C3%A9_station_wagon_%282009-02-05%29_02.jpg/330px-1998-2000_Ford_Falcon_%28AU%29_Fort%C3%A9_station_wagon_%282009-02-05%29_02.jpg",
@@ -4686,6 +5541,15 @@
   "license": "Public domain",
   "artist": "OSX",
   "file": "img/v-wagonsha.jpg"
+ },
+ "v-undoukai": {
+  "title": "File:Undoukai.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Undoukai.jpg/330px-Undoukai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Undoukai.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Ishikawa Ken from Kamakura, Japan",
+  "lead": false,
+  "file": "img/v-undoukai.jpg"
  },
  "v-bonodori": {
   "title": "File:Bon Odori Dancer 2024Summer at Imazu Osaka3.jpg",
@@ -4727,6 +5591,15 @@
   "artist": "Sport the library",
   "file": "img/v-juudou.jpg"
  },
+ "v-shinbunsha": {
+  "title": "File:Newspapers of Japan 20090831.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Newspapers_of_Japan_20090831.jpg/330px-Newspapers_of_Japan_20090831.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Newspapers_of_Japan_20090831.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Corpse Reviver",
+  "lead": false,
+  "file": "img/v-shinbunsha.jpg"
+ },
  "v-nami": {
   "title": "File:2010 mavericks competition edit1.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2010_mavericks_competition_edit1.jpg/330px-2010_mavericks_competition_edit1.jpg",
@@ -4743,6 +5616,15 @@
   "artist": "Mr.ちゅらさん",
   "file": "img/v-manshon.jpg"
  },
+ "v-doraemon": {
+  "title": "File:Doraemon at National Museum of Singapore..jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Doraemon_at_National_Museum_of_Singapore..jpg/330px-Doraemon_at_National_Museum_of_Singapore..jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Doraemon_at_National_Museum_of_Singapore..jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "ScribblingGeek",
+  "lead": false,
+  "file": "img/v-doraemon.jpg"
+ },
  "v-poketto": {
   "title": "File:Denim Jacket Pocket - Macro (49851869231).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Denim_Jacket_Pocket_-_Macro_%2849851869231%29.jpg/330px-Denim_Jacket_Pocket_-_Macro_%2849851869231%29.jpg",
@@ -4750,6 +5632,15 @@
   "license": "CC BY 2.0",
   "artist": "Ajay Suresh from New York, NY, USA",
   "file": "img/v-poketto.jpg"
+ },
+ "v-manga": {
+  "title": "File:MangaStoreJapan.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/MangaStoreJapan.jpg/330px-MangaStoreJapan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MangaStoreJapan.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Doc Sleeve at German Wikipedia",
+  "lead": false,
+  "file": "img/v-manga.jpg"
  },
  "v-gamu": {
   "title": "File:Mistelgau chewing gum machine 4010561.jpg",
@@ -4775,6 +5666,15 @@
   "artist": "Ka23 13",
   "file": "img/v-biyouin.jpg"
  },
+ "v-taiikukan": {
+  "title": "File:Crypto.com Arena interior - Lakers 2022.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Crypto.com_Arena_interior_-_Lakers_2022.jpg/330px-Crypto.com_Arena_interior_-_Lakers_2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_-_Lakers_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Troutfarm27",
+  "lead": false,
+  "file": "img/v-taiikukan.jpg"
+ },
  "v-garasu": {
   "title": "File:Shattered light fixture 3.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Shattered_light_fixture_3.jpg/330px-Shattered_light_fixture_3.jpg",
@@ -4799,6 +5699,33 @@
   "artist": "yuuki ゆうき(金野裕希)",
   "file": "img/v-chawan.jpg"
  },
+ "v-amidana": {
+  "title": "File:C751A, Unrefurbished.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/C751A%2C_Unrefurbished.jpg/330px-C751A%2C_Unrefurbished.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:C751A,_Unrefurbished.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Fans018",
+  "lead": false,
+  "file": "img/v-amidana.jpg"
+ },
+ "v-kabin": {
+  "title": "File:The David Vases.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_David_Vases.jpg/330px-The_David_Vases.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_David_Vases.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "lead": false,
+  "file": "img/v-kabin.jpg"
+ },
+ "v-kagami": {
+  "title": "File:Mirror.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mirror.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mirror.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Cgs",
+  "lead": true,
+  "file": "img/v-kagami.jpg"
+ },
  "v-ningyou": {
   "title": "File:A doll displayed at the Girls' Festival,hina-ningyo,katori-city,japan.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/A_doll_displayed_at_the_Girls%27_Festival%2China-ningyo%2Ckatori-city%2Cjapan.jpg/330px-A_doll_displayed_at_the_Girls%27_Festival%2China-ningyo%2Ckatori-city%2Cjapan.jpg",
@@ -4822,5 +5749,14 @@
   "license": "CC BY 2.0",
   "artist": "Darron Birgenheier from Reno, NV, USA",
   "file": "img/v-kaichuudentou.jpg"
+ },
+ "v-myuujikaru": {
+  "title": "File:Paris Sette-Takarazuka1930.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Paris_Sette-Takarazuka1930.jpg/330px-Paris_Sette-Takarazuka1930.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_Sette-Takarazuka1930.jpg",
+  "license": "Public domain",
+  "artist": "投稿者がスキャン",
+  "lead": false,
+  "file": "img/v-myuujikaru.jpg"
  }
 }
