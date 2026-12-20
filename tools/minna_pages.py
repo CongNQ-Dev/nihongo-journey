@@ -173,7 +173,7 @@ def lesson_html(n, files, page):
     rows = "".join(
         f'<tr><td>{pitch_cell(ROW_ID.get((n, i)), _clean_word(w[0])) or jp_cell(w[0])}<br><small>{w[1] + " · " if w[1] else ""}{w[2]}</small></td><td>{w[3]}</td>'
         f'<td>{jp_cell(ex[0])}<br><small>{ex[1]}</small></td>'
-        f'<td><button class="say" data-say="{E(say_word(w[0]))}">từ</button><br><button class="say" data-say="{E(ex[0])}">câu</button><br>'
+        f'<td>{say_btn(ROW_ID.get((n, i)), E(say_word(w[0])))}<br><button class="say" data-say="{E(ex[0])}">câu</button><br>'
         f'<button class="say" data-say-seq="{J([say_word(w[0]), ex[0]])}">từ + câu</button></td></tr>' for i, (w, ex) in enumerate(zip(L["words"], wex)))
     out.append(f'<div class="table-wrap"><table class="vocab-table"><tr><th>Từ</th><th>Nghĩa</th><th>Câu ví dụ</th><th>Nghe</th></tr>{rows}</table></div>')
     read = [[v[1], v[3], v[4]] for v in vocab] + [[re.sub(r"\[.*?\]", "", w[0]), w[2], w[3]] for w in L["words"] if "／" not in w[0] and "～" not in w[0]]
