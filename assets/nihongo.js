@@ -181,7 +181,7 @@
       };
       const hl = !vocab && c.word ? c.word.replace(c.glyph, `<b>${c.glyph}</b>`) : "";
       const front = `<p class="fc-prompt">${vocab ? "Đọc to từ này, nói nghĩa tiếng Việt." : "Chữ này đọc là gì? Đọc to lên."}</p>
-        <p class="fc-tap">Chạm vào thẻ để lật${vocab ? ` <button class="say" data-say="${c.word}">nghe</button>` : ""}</p>`;
+        <p class="fc-tap">Chạm vào thẻ để lật${vocab ? ` <button class="say" data-say="${c.word}"${c.ojad ? ` data-ojad="${c.ojad}"` : ""}>nghe</button>` : ""}</p>`;
       const back = (vocab
         ? `<p class="fc-answer"><span class="sound">${c.meaning}</span><span class="hint">${c.romaji}${c.kanji ? ` · <span class="jp">${c.kanji}</span>` : ""}</span>
             ${pitchOf(c) ? `<span class="jp pitch">${pitchOf(c)}</span>` : ""}

@@ -178,7 +178,7 @@ def write_cards(cards):
 
 # ---------- trang ----------
 # Số phiên bản ?v= của file dùng chung. Tăng khi sửa file đó; sync_versions() đồng bộ sang các trang viết tay.
-V_CSS, V_CARDS, V_JS = 19, 16, 21
+V_CSS, V_CARDS, V_JS = 19, 16, 22
 HAND_PAGES = ["practice.html", "flashcards.html", "notebook.html", "search.html", "jlpt.html",
               "lessons/0001-hiragana-a-i-u-e-o.html", "reference/roadmap.html"]
 
