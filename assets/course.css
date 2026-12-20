@@ -333,3 +333,16 @@ details.answers summary { cursor: pointer; color: var(--accent); }
 
 /* Furigana (ruby) cho câu ví dụ lấy từ Tatoeba */
 .fc-word rt { font-size: .55em; opacity: .85; }
+
+/* Trọng âm (OJAD): vạch trên = âm cao; vạch phải = chỗ hạ giọng */
+.pt { font-family: var(--font-jp); letter-spacing: .04em; }
+.pt .m { display: inline-block; padding: 0 .06em; border-top: 2px solid transparent; }
+.pt .m.h { border-top-color: var(--shu); background: color-mix(in srgb, var(--shu) 10%, transparent); }
+.pt .m.d { border-right: 2px solid var(--shu); }
+.pn { color: var(--muted); font-size: .65em; margin-left: .25em; }
+.pitch { display: block; margin: .15rem 0; font-size: 1.5rem; }
+td .pitch { display: inline; font-size: 1.1rem; }
+
+/* Trọng âm do Suzuki-kun ước lượng (không phải mục từ điển OJAD): vạch nét đứt */
+.pt.est .m.h { border-top-style: dashed; }
+.pt.est .m.d { border-right-style: dashed; }

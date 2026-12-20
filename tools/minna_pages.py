@@ -20,6 +20,39 @@ def _clean_word(w):
 from tatoeba_apply import ruby
 
 
+def _load_ojad():
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ojad.json")
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+
+
+OJAD = _load_ojad()    # {id thẻ: {"a": trọng âm, "s": mã âm thanh}} — xem tools/ojad.py
+
+
+ROW_ID = {}    # (số bài, thứ tự dòng trong words) -> id thẻ chữ của dòng đó, điền khi tạo thẻ (vocab_cards)
+
+
+def _acc(a):
+    return ",".join(map(str, a)) if isinstance(a, list) else str(a)
+
+
+def pitch_cell(vid, word):
+    """Dòng trọng âm của từ (JS tô nhấn theo data-acc / data-parts); trống nếu OJAD chưa có từ này.
+    Thẻ nhiều phần (しろい／くろい): data-parts là danh sách trọng âm từng phần, null nếu phần đó OJAD không có."""
+    o = OJAD.get(vid)
+    if not o:
+        return ""
+    w = E(word)
+    if "p" in o:
+        return f'<span class="jp pitch" data-pitch="{w}" data-parts=\'{json.dumps(o["p"], separators=(",", ":"))}\'>{w}</span>'
+    return f'<span class="jp pitch" data-pitch="{w}" data-acc="{_acc(o["a"])}">{w}</span>'
+
+
+def say_btn(vid, word, label="từ"):
+    o = OJAD.get(vid, {})
+    return (f'<button class="say" data-say="{word}" data-ojad="{o["s"]}" title="Giọng OJAD">{label}</button>' if "s" in o
+            else f'<button class="say" data-say="{word}">{label}</button>')
+
+
 def vocab_cards(images):
     """Thẻ ảnh cho từ có ảnh; THẺ CHỮ (không ảnh) cho từ chưa có ảnh và cho từ chức năng / câu cố định.
     Id thẻ chữ của từ có trong VOCAB giữ nguyên (v-...), nên khi sau này có ảnh thì thẻ tự có ảnh mà không mất tiến độ ôn."""
@@ -39,7 +72,7 @@ def vocab_cards(images):
     for n in sorted(LESSONS):
         L = LESSONS[n]
         used = set()
-        for w, ex in zip(L["words"], WORD_EX[n]):
+        for i, (w, ex) in enumerate(zip(L["words"], WORD_EX[n])):
             word = _clean_word(w[0])
             if not word or word in seen:      # từ đã có thẻ ở bài trước thì không lặp lại
                 continue
@@ -49,6 +82,7 @@ def vocab_cards(images):
             while cid in used:
                 cid, k = f"w{n}-{slug}{k}", k + 1
             used.add(cid)
+            ROW_ID[(n, i)] = cid
             ro = re.sub(r"[～〜]", "", w[2].split("/")[0]).strip()
             out.append(dict(id=cid, lesson=n, type="vocab", word=word, kanji=(w[1] or "").split("／")[0] if w[1] else "",
                             romaji=ro, meaning=w[3], ex=ex[0], exvn=ex[1]))
@@ -120,9 +154,9 @@ def lesson_html(n, files, page):
     seq_all = [x for v in vocab for x in (v[1], v[6])]
     out.append(f'<p><button class="btn primary" data-say-seq="{J(seq_all)}">▶ Nghe cả danh sách (từ → câu)</button> <button class="btn" data-say-stop>Dừng</button></p>')
     rows = "".join(
-        f'<tr><td>{jp_cell(v[1])}<br><small>{v[2] + " · " if v[2] else ""}{v[3]}</small></td><td>{v[4]}</td>'
+        f'<tr><td>{pitch_cell(vocab_id(v), v[1]) or jp_cell(v[1])}<br><small>{v[2] + " · " if v[2] else ""}{v[3]}</small></td><td>{v[4]}</td>'
         f'<td>{jp_cell(v[6])}<br><small>{v[7]}</small></td>'
-        f'<td><button class="say" data-say="{v[1]}">từ</button><br><button class="say" data-say="{E(v[6])}">câu</button><br>'
+        f'<td>{say_btn(vocab_id(v), v[1])}<br><button class="say" data-say="{E(v[6])}">câu</button><br>'
         f'<button class="say" data-say-seq="{J([v[1], v[6]])}">từ + câu</button></td></tr>' for v in vocab)
     out.append(f'<div class="table-wrap"><table class="vocab-table"><tr><th>Từ</th><th>Nghĩa</th><th>Câu ví dụ</th><th>Nghe</th></tr>{rows}</table></div>')
     out.append('<h3>Nghe từ — chọn đúng</h3><p>Máy đọc một từ, bạn chọn từ vừa nghe. Mục tiêu 9/10.</p>'
@@ -137,10 +171,10 @@ def lesson_html(n, files, page):
     seq_w = [x for w, ex in zip(L["words"], wex) for x in (say_word(w[0]), ex[0])]
     out.append(f'<p><button class="btn primary" data-say-seq="{J(seq_w)}">▶ Nghe cả danh sách (từ → câu)</button> <button class="btn" data-say-stop>Dừng</button></p>')
     rows = "".join(
-        f'<tr><td>{jp_cell(w[0])}<br><small>{w[1] + " · " if w[1] else ""}{w[2]}</small></td><td>{w[3]}</td>'
+        f'<tr><td>{pitch_cell(ROW_ID.get((n, i)), _clean_word(w[0])) or jp_cell(w[0])}<br><small>{w[1] + " · " if w[1] else ""}{w[2]}</small></td><td>{w[3]}</td>'
         f'<td>{jp_cell(ex[0])}<br><small>{ex[1]}</small></td>'
         f'<td><button class="say" data-say="{E(say_word(w[0]))}">từ</button><br><button class="say" data-say="{E(ex[0])}">câu</button><br>'
-        f'<button class="say" data-say-seq="{J([say_word(w[0]), ex[0]])}">từ + câu</button></td></tr>' for w, ex in zip(L["words"], wex))
+        f'<button class="say" data-say-seq="{J([say_word(w[0]), ex[0]])}">từ + câu</button></td></tr>' for i, (w, ex) in enumerate(zip(L["words"], wex)))
     out.append(f'<div class="table-wrap"><table class="vocab-table"><tr><th>Từ</th><th>Nghĩa</th><th>Câu ví dụ</th><th>Nghe</th></tr>{rows}</table></div>')
     read = [[v[1], v[3], v[4]] for v in vocab] + [[re.sub(r"\[.*?\]", "", w[0]), w[2], w[3]] for w in L["words"] if "／" not in w[0] and "～" not in w[0]]
     out.append('<h3>Luyện đọc từ vựng</h3><p>Từ của bài được xáo trộn. <strong>Đọc to trước</strong>, rồi gõ cách đọc bằng romaji — máy đọc lại để bạn so phát âm. Mục tiêu: 90% trở lên. Làm lại vào hôm sau trước khi sang bài mới.</p>'
